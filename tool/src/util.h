@@ -32,6 +32,7 @@ public:
     void read(uint64_t offset, void* data, size_t n);
     void write(uint64_t offset, const void* data, size_t n);
     void flush();
+    void close();
 private:
     FILE* f_;
     std::string name_;

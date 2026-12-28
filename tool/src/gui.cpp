@@ -256,6 +256,7 @@ static std::wstring browse(bool save) {
 
 static std::wstring stageName(const std::string& s) {
     if (s == "check") return L"Checking your files...";
+    if (s.rfind("download ", 0) == 0) return L"Downloading the voices: " + wide(s.substr(9));
     if (s == "download") return L"Downloading the voices...";
     if (s == "connect") return L"Connection lost. Trying again...";
     if (s == "copy") return L"Copying the disc image...";

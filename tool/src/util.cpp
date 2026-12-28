@@ -50,6 +50,12 @@ void File::flush() {
     if (fflush(f_)) throw Error("Could not write the file. Is the disk full?\n" + name_);
 }
 
+void File::close() {
+    FILE* f = f_;
+    f_ = nullptr;
+    if (f && fclose(f)) throw Error("Could not write the file. Is the disk full?\n" + name_);
+}
+
 Bytes readFile(const fs::path& path) {
     File f(path, "rb");
     Bytes b(size_t(f.size()));
