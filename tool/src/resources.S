@@ -1,0 +1,21 @@
+/* Project data compiled into the program. Paths come from CMake. */
+#if defined(__ELF__)
+.section .rodata
+#else
+.section .rdata,"dr"
+#endif
+.macro embed name, file
+.globl \name\()_begin
+.globl \name\()_end
+.balign 16
+\name\()_begin:
+.incbin "\file"
+\name\()_end:
+.byte 0
+.endm
+embed fc_lines, FC_LINES
+embed fc_battle, FC_BATTLE
+embed fc_eboot, FC_EBOOT
+#if defined(__ELF__)
+.section .note.GNU-stack,"",%progbits
+#endif

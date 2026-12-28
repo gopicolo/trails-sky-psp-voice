@@ -1,0 +1,22 @@
+name: Voice problem
+description: A line with the wrong voice, no voice, or bad sound
+labels: [voice]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options: [Wrong voice, No voice, Voice cuts off, Bad sound, Other]
+    validations: {required: true}
+  - type: input
+    id: place
+    attributes: {label: "Where in the game?", placeholder: "Chapter 1, Bose Market"}
+    validations: {required: true}
+  - type: textarea
+    id: line
+    attributes: {label: "Who speaks, and the first words of the line"}
+    validations: {required: true}
+  - type: input
+    id: system
+    attributes: {label: "PPSSPP version, or PSP model and firmware"}
+    validations: {required: true}

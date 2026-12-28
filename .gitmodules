@@ -1,0 +1,3 @@
+[submodule "third_party/atracdenc"]
+	path = third_party/atracdenc
+	url = https://github.com/dcherednik/atracdenc

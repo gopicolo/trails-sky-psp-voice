@@ -1,0 +1,27 @@
+# Game data: never commit
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.pak
+*.ogg
+*.at3
+*.at9
+*.vag
+*.elf
+*.BIN
+*.PBP
+*.prx
+*.SFO
+*.dat
+*.dir
+
+# Save data and states
+SAVEDATA/
+*.ppst
+
+# Builds
+/build*/
+__pycache__/
+*.exe
+*.zip

@@ -1,0 +1,54 @@
+# How it works
+
+This describes Trails in the Sky FC, `ULUS10540`. Addresses are relative to the start of the game program.
+
+## Recognising a line
+
+The game shows dialogue through three script commands: ChrTalk, NpcTalk and Talk (narration). The code in [`games/fc/psp`](../games/fc/psp) redirects the calls they make to open a window, and computes a 32-bit FNV-1a checksum of:
+
+1. the text, up to its final zero, including the parameter byte that follows code `0x07` (color);
+2. the position of the command in its script, two bytes, low byte first.
+
+That key is looked up in a table inside `voice.pak`. Scripts stay untouched, so the same method works with other text by building another table.
+
+## Hooks
+
+| Address | Original call | Purpose |
+| --- | --- | --- |
+| `0x10EC7C` | open window | ChrTalk: a line is about to open |
+| `0x10ED84` | open window | NpcTalk: same |
+| `0x10E6D8` | open narration | Talk: same |
+| `0xB9E30` | draw text | First drawing starts the voice of page 1 |
+| `0xBA164` | clear text | Next page |
+| `0xBB410` | play sound | The player pressed advance: stop the voice |
+| `0xBB54C` | play sound | Text sound, skipped on voiced pages |
+
+## Playback
+
+A thread reads one voice at a time from the disc, decodes it with the ATRAC3+ library that the game already loads, and plays it on its own audio channel. All firmware functions come from the game's own import table.
+
+The new code goes right after the zeroed data of the program, whose data segment is extended. It needs about 3.5 MB of free memory to start, for the table, a 512 KB read buffer and some room to spare. The tool sets `MEMSIZE = 1` in `PARAM.SFO` to get the additional memory of the PSP-2000 and later. Without it the voices are meant to stay off while the game runs normally; that case has not been tested.
+
+## voice.pak
+
+All integers are little-endian and 32-bit unless noted.
+
+| Part | Contents |
+| --- | --- |
+| Sector 0 | Magic `0x4B50565A`, voice count, line count, item count, index size, version (2), two zeros |
+| Sector 1 | Lines: `{key, first item}`, sorted by key |
+| | Voices: `{sector, size}`, count + 1 entries, entry 0 unused |
+| | Items, 16-bit: voice numbers, `0xFFFF` ends a page, `0` ends the line |
+| Then | The voices, each starting at a sector |
+
+Voices are ATRAC3 LP4 (66 kbit/s, 44.1 kHz) in RIFF files. The sample count in the `fact` chunk must not exceed what the frames can give, or the firmware refuses the file with `0x80630008`.
+
+## Battle voices
+
+Battle voices are VAG files, found loose in `data/se`, inside the `.bcc` packs of `data/battle2`, and inside the packs stored in its `.bcm` maps. The tool replaces the 357 voices that differ between the languages and rebuilds the packs around them.
+
+`battle_voices.pak` uses the `.bcc` layout: the count four times, then `{name[16], offset, size, 0, 0}` for each file.
+
+## Disc image
+
+The game opens most files by sector through its own table, `data.lst`, so the tool updates both that table and the ISO 9660 directories. Files that no longer fit in place move to the end of the image.
