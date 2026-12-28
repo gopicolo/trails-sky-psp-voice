@@ -2,7 +2,7 @@
 
 Japanese voice acting for the English PSP version of **The Legend of Heroes: Trails in the Sky**.
 
-Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the same ones used by the PC voice mod, and battles use the original Japanese voices. The English text is unchanged.
+Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the same ones used by the PC voice mod, and battles use the Japanese battle voices of the PC mod. The English text is unchanged.
 
 | Game | Disc | Status |
 | --- | --- | --- |
@@ -17,22 +17,20 @@ This repository has no game data and no audio. The program builds the voiced ISO
 ## What you need
 
 - Your own ISO of the US version (`ULUS10540`), unmodified. CSO files must be converted to ISO first.
-- `battle_voices.pak` (6 MB), linked in the release notes.
 - Windows 7 or later, 64-bit, with 4.5 GB of free disk space while it works. The finished ISO has 2.4 GB.
-- An Internet connection. The voices (1.8 GB) are downloaded from the [Internet Archive](https://archive.org/details/trails-evo-voices), the same files that the PC voice mod uses.
+- An Internet connection. The [dialogue](https://archive.org/details/trails-evo-voices) (1.8 GB) and [battle](https://archive.org/details/trails-battle-voices-fc) (66 MB) voices are downloaded from the Internet Archive, the same files that the PC voice mod uses.
 
 You do not need the PC version of the game. If it is installed with the voice mod, the program finds it and skips the download.
 
 ## How to use
 
 1. Download the program from the Releases page and extract it to a folder.
-2. Put `battle_voices.pak` in the same folder.
-3. Open `TrailsVoice.exe` and choose your US ISO.
-4. Click **Create the voiced ISO**. About 29,000 voices are converted, which took 30 minutes on a 2-core computer; more cores make it faster. If the download stops, open the program again and it continues.
+2. Open `TrailsVoice.exe` and choose your US ISO.
+3. Click **Create the voiced ISO**. About 29,000 voices are converted, which took 30 minutes on a 2-core computer; more cores make it faster. If the download stops, open the program again and it continues.
 
 Your original ISO is never changed.
 
-If the download is slow, get `fc.7z` by hand from the Voice Files link in the [Falcom Mod Compendium](https://github.com/Red-BY/FalcomModCompendium) and put it next to the program.
+If the download is slow, get the files by hand: `fc.7z` from the Voice Files link in the [Falcom Mod Compendium](https://github.com/Red-BY/FalcomModCompendium) and `ED6_DT1A.dat` and `ED6_DT1A.dir` from the battle voices page. Put them next to the program.
 
 ## Compatibility
 
@@ -57,7 +55,6 @@ The game's scripts are not modified. A small piece of code added to the game pro
 - **Voice data and line identification:** the authors of the PC voice mod, [SoraVoice](https://github.com/ZhenjianYang/SoraVoice) and [SoraVoiceScripts](https://github.com/ZhenjianYang/SoraVoiceScripts). This project would not exist without their work.
 - **sky-vc-upload**, who keeps the voice files at the Internet Archive.
 - **[SkyInstaller](https://github.com/chyyran/skyinstaller)**, the PC mod installer that inspired this program, and the [Falcom Mod Compendium](https://github.com/Red-BY/FalcomModCompendium).
-- **The PSP undub**, source of the Japanese battle voices.
 - **[atracdenc](https://github.com/dcherednik/atracdenc)**, the ATRAC3 encoder; **[PPSSPP](https://github.com/hrydgard/ppsspp)**, for testing and for the program decryption code; **[stb](https://github.com/nothings/stb)**; **[LZMA SDK](https://github.com/ip7z/7zip)**; **[PSPDEV](https://github.com/pspdev)**.
 - Project layout inspired by [persona4-psp](https://github.com/dreikk91/persona4-psp).
 

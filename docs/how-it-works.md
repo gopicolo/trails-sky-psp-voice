@@ -47,7 +47,7 @@ Voices are ATRAC3 LP4 (66 kbit/s, 44.1 kHz) in RIFF files. The sample count in t
 
 Battle voices are VAG files, found loose in `data/se`, inside the `.bcc` packs of `data/battle2`, and inside the packs stored in its `.bcm` maps. The tool replaces the 357 voices that differ between the languages and rebuilds the packs around them.
 
-`battle_voices.pak` uses the `.bcc` layout: the count four times, then `{name[16], offset, size, 0, 0}` for each file.
+The recordings come from `ED6_DT1A`, the battle voice archive of the PC mod, whose file numbers match those of the PSP. They are resampled to 22.05 kHz. A `.bcc` pack has the file count four times, then `{name[16], offset, size, 0, 0}` for each file, then the files. Three of Joshua's entries (`ed6t1067` to `ed6t1069`) are empty in both the PC and US versions.
 
 ## Disc image
 

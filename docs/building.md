@@ -29,18 +29,10 @@ On Windows, use the same commands as on Linux inside an MSYS2 MinGW 64-bit shell
 The result is `TrailsVoice.exe`, with the window, and `trails-voice-cli`:
 
 ```
-trails-voice-cli build US.iso fc.7z battle_voices.pak output.iso
+trails-voice-cli build US.iso fc.7z "folder with ED6_DT1A" output.iso
 ```
 
-The voices can also come from a PC game folder with the voice mod. The command line version does not download them.
-
-## battle_voices.pak
-
-It is made from a US image with the Japanese battle voices ("undub"):
-
-```
-trails-voice-cli battle undub.iso battle_voices.pak
-```
+`fc.7z` and the two `ED6_DT1A` files are the voices of the PC mod; a PC game folder with the mod installed also works in place of `fc.7z`. The command line version does not download them.
 
 ## The PSP code
 

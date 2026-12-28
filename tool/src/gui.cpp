@@ -256,7 +256,7 @@ static std::wstring browse(bool save) {
 
 static std::wstring stageName(const std::string& s) {
     if (s == "check") return L"Checking your files...";
-    if (s == "download") return L"Downloading the voices (1.8 GB)...";
+    if (s == "download") return L"Downloading the voices...";
     if (s == "connect") return L"Connection lost. Trying again...";
     if (s == "copy") return L"Copying the disc image...";
     if (s == "battle") return L"Adding the Japanese battle voices...";
@@ -280,9 +280,8 @@ static void begin() {
     wchar_t self[32768];
     GetModuleFileNameW(nullptr, self, 32768);
     const fs::path here = fs::path(self).parent_path();
-    o.battle = here / L"battle_voices.pak";
     o.downloads = here;
-    // An archive downloaded by hand can be placed next to the program.
+    // Files downloaded by hand can be placed next to the program.
     if (!pcGame.empty() && usePc) o.voices = pcGame;
     else if (fs::exists(here / L"fc.7z")) o.voices = here / L"fc.7z";
     if (job.joinable()) job.join();

@@ -19,4 +19,4 @@ The project is distributed under the GNU GPL v3. It includes or uses the followi
 
 ## Not included
 
-The games, their programs, text and audio are not in this repository and are not covered by its license. The cover picture `games/fc/cover.jpg` belongs to its owners and is shown only to identify the game. `battle_voices.pak` is distributed separately and contains audio that belongs to Nihon Falcom.
+The games, their programs, text and audio are not in this repository and are not covered by its license. The cover picture `games/fc/cover.jpg` belongs to its owners and is shown only to identify the game.

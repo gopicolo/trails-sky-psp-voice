@@ -21,8 +21,9 @@ extern const uint8_t fc_lines_begin[], fc_lines_end[], fc_battle_begin[], fc_bat
 
 static const char* kDisc = "ULUS10540";
 static const char* kPak = "voice.pak";
-// The archive that the PC voice mod installer uses.
+// The same files that the PC voice mod installer uses.
 static const char* kVoicesUrl = "https://archive.org/download/trails-evo-voices/fc.7z";
+static const char* kBattleUrl = "https://archive.org/download/trails-battle-voices-fc/";
 static constexpr uint32_t kSector = Iso::kSector;
 
 // ---------------------------------------------------------------- embedded data
@@ -180,39 +181,42 @@ static Bytes rebuildMap(const Bytes& in, const VagMap& vags, bool& changed) {
 
 static bool endsWith(const std::string& s, const char* e) { const size_t n = strlen(e); return s.size() >= n && !s.compare(s.size() - n, n, e); }
 
-// battle_voices.pak has the same layout as a .bcc pack.
-void packBattleVoices(const fs::path& undubIso, const fs::path& output) {
-    Iso iso(undubIso, false);
-    const auto names = loadBattleNames();
-    const uint32_t n = uint32_t(names.size());
-    Bytes out(16 + 32 * size_t(n));
-    for (int i = 0; i < 4; i++) wr32(&out[size_t(4 * i)], n);
-    size_t e = 16;
-    for (const auto& name : names) {
-        const Bytes vag = iso.readListed("data/se/" + name + ".vag");
-        const std::string file = name + ".vag";
-        memcpy(&out[e], file.data(), file.size());
-        wr32(&out[e + 16], uint32_t(out.size())); wr32(&out[e + 20], uint32_t(vag.size()));
-        out.insert(out.end(), vag.begin(), vag.end());
-        e += 32;
-    }
-    File f(output, "wb");
-    f.write(0, out.data(), out.size());
-    f.flush();
+static bool isSilent(const Pcm& pcm) {
+    return std::all_of(pcm.samples.begin(), pcm.samples.end(), [](float v) { return v > -0.01f && v < 0.01f; });
 }
 
-static VagMap loadBattleVoices(const fs::path& path) {
-    std::error_code ec;
-    if (!fs::exists(path, ec)) throw Error("battle_voices.pak was not found. Download it from the project page and put it next to this program.");
-    const Bytes b = readFile(path);
-    if (!isPack(b.data(), b.size())) throw Error("battle_voices.pak is damaged. Download it again.");
-    VagMap out;
-    for (uint32_t i = 0; i < rd32(b.data()); i++) {
-        const uint8_t* e = &b[16 + 32 * size_t(i)];
-        const auto data = b.begin() + rd32(e + 16);
-        out[std::string(reinterpret_cast<const char*>(e), strnlen(reinterpret_cast<const char*>(e), 16))] = Bytes(data, data + rd32(e + 20));
+// ED6_DT1A, the PC archive of battle voices. The .dir file is "LB DIR\x1a\0", u64 count, then 36-byte records:
+// name[12], u32, size, size, size, time, offset in the .dat file.
+static VagMap loadBattleVoices(const fs::path& folder) {
+    const char* const damaged = "The battle voice files (ED6_DT1A) are damaged. Delete them and try again.";
+    const auto names = loadBattleNames();
+    const Bytes dir = readFile(folder / "ED6_DT1A.dir");
+    File dat(folder / "ED6_DT1A.dat", "rb");
+    const uint64_t size = dat.size();
+    if (dir.size() < 16 || memcmp(dir.data(), "LB DIR", 6)) throw Error(damaged);
+    VagMap out; size_t found = 0;
+    for (size_t o = 16; o + 36 <= dir.size(); o += 36) {
+        std::string name = lower(std::string(reinterpret_cast<const char*>(&dir[o]), strnlen(reinterpret_cast<const char*>(&dir[o]), 12)));
+        name = name.substr(0, name.find_first_of(". "));
+        if (!names.count(name)) continue;
+        const uint32_t n = rd32(&dir[o + 16]), at = rd32(&dir[o + 32]);
+        if (uint64_t(at) + n > size) throw Error(damaged);
+        Bytes wav(n);
+        dat.read(at, wav.data(), n);
+        const Pcm pcm = decodeWav(wav);
+        found++;
+        // Three of Joshua's entries are empty here and in the US version alike: leave those as they are.
+        if (!isSilent(pcm)) out[name + ".vag"] = encodeVag(pcm, name);
     }
+    if (found != names.size()) throw Error(damaged);
     return out;
+}
+
+// The PC game also has an ED6_DT1A with the English voices, so only the known Japanese one counts.
+static bool hasJapaneseBattleVoices(const fs::path& folder) {
+    std::error_code ec;
+    return fs::is_regular_file(folder / "ED6_DT1A.dir", ec) && fs::file_size(folder / "ED6_DT1A.dat", ec) == 69639246 &&
+           md5(readFile(folder / "ED6_DT1A.dir")) == "d23d71326ad6546ba9683d9506397f91";
 }
 
 // ---------------------------------------------------------------- dialogue voices
@@ -360,11 +364,13 @@ Report build(const Options& opt, const Progress& progress) {
     if (!ec && space.available < fs::file_size(opt.iso) + (1100ull << 20)) throw Error("There is not enough free disk space. The new image needs about 2.4 GB.");
 
     if (!progress("battle", 0)) throw Cancelled();
-    const VagMap vags = loadBattleVoices(opt.battle);
-    if (vags.size() != loadBattleNames().size()) throw Error("battle_voices.pak is from another version. Download it again.");
-
     const bool own = opt.voices.empty();
     const fs::path archive = own ? opt.downloads / "voices-fc.7z" : opt.voices;
+    // Battle voices: from the PC folder, from files placed next to the program, or downloaded.
+    const bool pcBattle = !own && hasJapaneseBattleVoices(opt.voices), ownBattle = !pcBattle && !hasJapaneseBattleVoices(opt.downloads);
+    const fs::path battle = pcBattle ? opt.voices : opt.downloads;
+    if (ownBattle) for (const char* file : {"ED6_DT1A.dir", "ED6_DT1A.dat"}) download(std::string(kBattleUrl) + file, battle / file, progress);
+    const VagMap vags = loadBattleVoices(battle);
     if (own) download(kVoicesUrl, archive, progress);
     auto source = openVoices(archive);
 
@@ -401,7 +407,9 @@ Report build(const Options& opt, const Progress& progress) {
     fs::rename(temp, opt.output, ec);
     if (ec) { fs::remove(opt.output, ec); fs::rename(temp, opt.output); }
     source.reset();
-    if (own) fs::remove(archive, ec);   // 1.8 GB that is no longer needed
+    // The downloaded files are no longer needed.
+    if (own) fs::remove(archive, ec);
+    if (ownBattle) for (const char* file : {"ED6_DT1A.dir", "ED6_DT1A.dat"}) fs::remove(battle / file, ec);
     progress("done", 1);
     return report;
 }

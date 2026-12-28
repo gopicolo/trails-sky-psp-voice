@@ -26,6 +26,33 @@ Pcm decodeOgg(const Bytes& ogg) {
     return out;
 }
 
+Pcm decodeWav(const Bytes& b) {
+    Pcm out; int channels = 0; size_t width = 0;
+    if (b.size() < 44 || memcmp(b.data(), "RIFF", 4) || memcmp(&b[8], "WAVE", 4)) throw Error("A battle voice is not a valid WAV file.");
+    for (size_t o = 12; o + 8 <= b.size();) {
+        const size_t n = std::min<size_t>(rd32(&b[o + 4]), b.size() - o - 8);
+        if (!memcmp(&b[o], "fmt ", 4) && n >= 16) {
+            width = rd16(&b[o + 22]) / 8u;
+            if (rd16(&b[o + 8]) != 1 || (width != 1 && width != 2)) throw Error("A battle voice is not a PCM WAV file.");
+            channels = rd16(&b[o + 10]); out.rate = int(rd32(&b[o + 12]));
+        } else if (!memcmp(&b[o], "data", 4) && channels) {
+            const size_t frames = n / width / size_t(channels);
+            out.samples.resize(frames);
+            for (size_t i = 0; i < frames; i++) {
+                int sum = 0;
+                for (int c = 0; c < channels; c++) {
+                    const uint8_t* p = &b[o + 8 + width * (i * size_t(channels) + size_t(c))];
+                    sum += width == 2 ? int16_t(rd16(p)) : (*p - 128) * 256;   // 8-bit WAV is unsigned
+                }
+                out.samples[i] = float(sum) / float(channels) / 32768.0f;
+            }
+            return out;
+        }
+        o += 8 + n + (n & 1);
+    }
+    throw Error("A battle voice is not a valid WAV file.");
+}
+
 // Rational resampling with a Kaiser-windowed sinc, one filter per output phase.
 namespace {
 struct Filter { int up, down, half; std::vector<float> taps; };
@@ -132,4 +159,51 @@ Bytes encodeAtrac3(const Pcm& input) {
     memcpy(&h[68], "data", 4); wr32(&h[72], uint32_t(frames.size()));
     h.insert(h.end(), frames.begin(), frames.end());
     return h;
+}
+
+Bytes encodeVag(const Pcm& input, const std::string& name) {
+    static const double filters[5][2] = {{0, 0}, {60, 0}, {115, -52}, {98, -55}, {122, -60}};
+    const Pcm pcm = resample(input, 22050);
+    const size_t blocks = (pcm.samples.size() + 27) / 28;
+    Bytes out(48 + 16 * (blocks + 2));   // an empty first block and an end block, as in the original files
+    memcpy(&out[0], "VAGp", 4); wr32be(&out[4], 6); wr32be(&out[12], uint32_t(out.size() - 48)); wr32be(&out[16], 22050);
+    std::string upper = name.substr(0, 15);
+    for (auto& c : upper) if (c >= 'a' && c <= 'z') c = char(c - 32);
+    memcpy(&out[32], upper.data(), upper.size());
+
+    double p1 = 0, p2 = 0;   // decoder history
+    for (size_t b = 0; b < blocks; b++) {
+        double x[28];
+        for (size_t i = 0; i < 28; i++) {
+            const size_t at = b * 28 + i;
+            x[i] = at < pcm.samples.size() ? std::clamp(double(pcm.samples[at]) * 32768.0, -32768.0, 32767.0) : 0;
+        }
+        // Try every predictor with the shifts around the one that just fits, and keep the closest result.
+        double bestError = 1e300, bestP1 = 0, bestP2 = 0; uint8_t best[16] = {};
+        for (int f = 0; f < 5; f++) {
+            double peak = 0, a = p1, c = p2;
+            for (double v : x) { peak = std::max(peak, std::fabs(v - (a * filters[f][0] + c * filters[f][1]) / 64)); c = a; a = v; }
+            int fit = 12;
+            while (fit > 0 && peak > 7.5 * double(1 << (12 - fit))) fit--;
+            for (int shift = std::max(0, fit - 1); shift <= std::min(12, fit + 1); shift++) {
+                const double step = double(1 << (12 - shift));
+                double h1 = p1, h2 = p2, error = 0; uint8_t block[16] = {uint8_t(f << 4 | shift), 0};
+                for (int i = 0; i < 28; i++) {
+                    const double guess = (h1 * filters[f][0] + h2 * filters[f][1]) / 64;
+                    const int q = int(std::clamp(std::lround((x[i] - guess) / step), -8L, 7L));
+                    const double y = std::clamp(guess + q * step, -32768.0, 32767.0);
+                    error += (x[i] - y) * (x[i] - y);
+                    h2 = h1; h1 = y;
+                    block[2 + i / 2] = uint8_t(block[2 + i / 2] | (q & 15) << (i % 2 * 4));
+                }
+                if (error < bestError) { bestError = error; bestP1 = h1; bestP2 = h2; memcpy(best, block, 16); }
+            }
+        }
+        p1 = bestP1; p2 = bestP2;
+        memcpy(&out[48 + 16 * (b + 1)], best, 16);
+    }
+    uint8_t* last = &out[out.size() - 16];
+    last[1] = 7; memset(last + 2, 0x77, 14);
+    if (blocks) out[out.size() - 31] = 1;
+    return out;
 }
