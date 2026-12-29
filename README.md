@@ -6,7 +6,7 @@ Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the 
 
 | Game | Disc | Status |
 | --- | --- | --- |
-| Trails in the Sky FC | `ULUS10540` | In testing |
+| Trails in the Sky FC | `ULUS10540` | Beta |
 | Trails in the Sky SC | | Planned |
 | Trails in the Sky the 3rd | | Planned |
 
@@ -17,7 +17,7 @@ This repository has no game data and no audio. The program builds the voiced ISO
 ## What you need
 
 - Your own ISO of the US version (`ULUS10540`), unmodified. CSO files must be converted to ISO first.
-- Windows 7 or later, 64-bit, with 4.5 GB of free disk space while it works. The finished ISO has 2.4 GB.
+- Windows 7 or later, 64-bit, with 4.5 GB of free disk space while it works. The finished ISO has 2.2 GB.
 - An Internet connection. The [dialogue](https://archive.org/details/trails-evo-voices) (1.8 GB) and [battle](https://archive.org/details/trails-battle-voices-fc) (66 MB) voices are downloaded from the Internet Archive, the same files that the PC voice mod uses.
 
 You do not need the PC version of the game. If it is installed with the voice mod, the program finds it and skips the download.
@@ -34,17 +34,22 @@ If the download is slow, get the files by hand: `fc.7z` from the Voice Files lin
 
 ## Compatibility
 
-**PPSSPP:** set *Settings > System > PSP model* to PSP-2000/3000. Tested on PPSSPP 2.0.1.
+**PPSSPP:** set *Settings > System > PSP model* to PSP-2000/3000. Tested on PPSSPP 2.0.1. If the game pauses for a moment when you advance the dialogue, your disk is slow to answer: close the game, turn on *Settings > System > Cache full ISO in RAM*, and open it again.
 
-**PSP-2000, PSP-3000 and PSP Go:** the voices use the additional memory of these models. This has **not been tested on real hardware yet**; reports are welcome.
+**PSP-2000, PSP-3000 and PSP Go:** the voices use the additional memory of these models, and custom firmware only gives it to a game ISO when you turn it on:
+
+- **ARK-4:** set *Use Extra Memory* to *Forced* in the custom firmware settings, or add the line `ULUS10540, highmem, on` to its `SETTINGS.TXT` to turn it on for this game only.
+- **PRO:** turn on *Force High Memory Layout* in the recovery menu.
+
+Without it the game runs with no story voices. This has **not been tested on real hardware yet**; reports are welcome.
 
 **PSP-1000:** not supported, because it does not have the additional memory.
 
 ## What is voiced
 
-22,908 lines have a voice, across the prologue and all chapters. Lines that were not voiced in *Evolution* stay silent, and so do a few that the English version never matched to a recording. The text sound is muted while a voiced page is on screen.
+22,908 lines have a voice, across the prologue and all chapters. Lines that were not voiced in *Evolution* stay silent.
 
-The whole game has not been played through yet. If a line has the wrong voice, no voice, or the game stops, please [open an issue](../../issues/new/choose) with the place and the text of the line.
+If a line has the wrong voice, no voice, or the game stops, please [open an issue](../../issues/new/choose) with the place and the text of the line.
 
 ## How it works
 

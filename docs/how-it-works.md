@@ -27,7 +27,7 @@ That key is looked up in a table inside `voice.pak`. Scripts stay untouched, so 
 
 A thread reads one voice at a time from the disc, decodes it with the ATRAC3+ library that the game already loads, and plays it on its own audio channel. All firmware functions come from the game's own import table.
 
-The new code goes right after the zeroed data of the program, whose data segment is extended. It needs about 3.5 MB of free memory to start, for the table, a 512 KB read buffer and some room to spare. The tool sets `MEMSIZE = 1` in `PARAM.SFO` to get the additional memory of the PSP-2000 and later. Without it the voices are meant to stay off while the game runs normally; that case has not been tested.
+The new code goes right after the zeroed data of the program, whose data segment is extended. It needs about 3.5 MB of free memory to start, for the table, a 512 KB read buffer and some room to spare. The original game leaves only about 150 KB free, so the additional memory of the PSP-2000 and later is required. The tool sets `MEMSIZE = 1` in `PARAM.SFO`, which PPSSPP follows. ARK-4 and PRO only read that value for homebrew, so on a real PSP the user has to turn the memory on in the firmware settings. Without it the voices stay off and the game runs normally (checked at the start of the game on PPSSPP).
 
 ## voice.pak
 

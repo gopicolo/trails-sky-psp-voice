@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-beta.1 - 2026-12-28
 
-First version, for Trails in the Sky FC.
+First public beta, for Trails in the Sky FC.
 
 - 22,908 story lines voiced with the *Evolution* recordings.
 - Japanese battle voices.
