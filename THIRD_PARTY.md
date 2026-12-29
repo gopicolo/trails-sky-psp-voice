@@ -19,4 +19,4 @@ The project is distributed under the GNU GPL v3. It includes or uses the followi
 
 ## Not included
 
-The games, their programs, text and audio are not in this repository and are not covered by its license. The cover picture `games/fc/cover.jpg` belongs to its owners and is shown only to identify the game.
+The games, their programs, text and audio are not in this repository and are not covered by its license. The cover picture `games/fc/cover.jpg` and the game scenes in the README video belong to their owners and are shown only to identify the game.

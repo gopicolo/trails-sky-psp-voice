@@ -51,6 +51,12 @@ Without it the game runs with no story voices. This has **not been tested on rea
 
 If a line has the wrong voice, no voice, or the game stops, please [open an issue](../../issues/new/choose) with the place and the text of the line.
 
+## Video
+
+https://github.com/user-attachments/assets/ff8336ae-42a1-4bc2-bc88-d72a874c794b
+
+[Watch the full opening on YouTube](https://youtu.be/3QZsoDIJFx8) (17 minutes).
+
 ## How it works
 
 The game's scripts are not modified. A small piece of code added to the game program recognises each line when its window opens and plays the matching recording from `PSP_GAME/USRDIR/voice.pak`. See [How it works](docs/how-it-works.md) and [Building from source](docs/building.md).
