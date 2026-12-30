@@ -4,6 +4,7 @@
 #include "download.h"
 #include "iso.h"
 #include "icon.h"
+#include "terms.h"
 #include "voices.h"
 #include <algorithm>
 #include <condition_variable>
@@ -353,12 +354,20 @@ Report build(const Options& opt, const Progress& progress) {
     if (!progress("check", 0)) throw Cancelled();
 
     // Check everything and prepare the small parts before writing 2 GB.
-    const auto lines = loadLines();
+    auto lines = loadLines();
+    const size_t originalLines = lines.size();
+    const Terms terms = opt.newTerms ? loadTerms() : Terms();
+    // A line with new words has a new key. The old one stays, as another script may have the same text.
+    for (size_t i = 0; i < originalLines; i++) {
+        const auto t = terms.keys.equal_range(lines[i].key);
+        for (auto k = t.first; k != t.second; ++k) { Line copy = lines[i]; copy.key = k->second; lines.push_back(std::move(copy)); }
+    }
     Bytes eboot;
     {
         Iso source(opt.iso, false);
         if (discId(source) != kDisc) throw Error("This is not the US version of Trails in the Sky FC (ULUS10540).");
         eboot = patchEboot(decryptEboot(source.read("PSP_GAME/SYSDIR/EBOOT.BIN")));
+        if (opt.newTerms) applyTermsToProgram(eboot);
     }
     const auto space = fs::space(fs::absolute(opt.output).parent_path(), ec);
     if (!ec && space.available < fs::file_size(opt.iso) + (1100ull << 20)) throw Error("There is not enough free disk space. The new image needs about 2.4 GB.");
@@ -394,6 +403,7 @@ Report build(const Options& opt, const Progress& progress) {
             if (changed) { iso.replaceListed(name, data); report.battleFiles++; }
             if (i % 20 == 0 && !progress("battle", double(i) / double(targets.size()))) throw Cancelled();
         }
+        if (opt.newTerms) applyTerms(iso, terms, progress);
         const int threads = opt.threads > 0 ? opt.threads : std::max(1u, std::thread::hardware_concurrency());
         iso.append("PSP_GAME/USRDIR", kPak, [&](File& f, uint64_t base) { return writePak(f, base, lines, *source, threads, report, progress); });
         iso.replace("PSP_GAME/SYSDIR/EBOOT.BIN", eboot);
@@ -406,6 +416,7 @@ Report build(const Options& opt, const Progress& progress) {
     }
     fs::rename(temp, opt.output, ec);
     if (ec) { fs::remove(opt.output, ec); fs::rename(temp, opt.output); }
+    report.lines -= lines.size() - originalLines;
     source.reset();
     // The downloaded files are no longer needed.
     if (own) fs::remove(archive, ec);

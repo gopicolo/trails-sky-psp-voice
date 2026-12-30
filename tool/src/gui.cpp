@@ -23,20 +23,20 @@ extern "C" const uint8_t fc_cover_begin[], fc_cover_end[];
 struct Game { const wchar_t *title, *series, *disc, *output; const uint8_t *cover, *coverEnd; };
 static const Game game = {L"Trails in the Sky FC", L"THE LEGEND OF HEROES", L"PSP \u00B7 US version \u00B7 ULUS10540", L"Trails in the Sky FC (Voice).iso", fc_cover_begin, fc_cover_end};
 
-enum { kIso = 100, kOutput, kBrowseIso, kBrowseOutput, kUsePc, kStart };
+enum { kIso = 100, kOutput, kBrowseIso, kBrowseOutput, kUsePc, kNewTerms, kStart };
 enum { WM_STAGE = WM_APP + 1, WM_FINISHED };
 
-static constexpr int kWidth = 760, kHeight = 424, kLeft = 272, kInner = 464;
+static constexpr int kWidth = 760, kHeight = 440, kLeft = 272, kInner = 464;
 static const COLORREF kField = RGB(22, 28, 44), kText = RGB(240, 243, 250);
 static const gp::Color kSoft(255, 172, 182, 204), kWhite(255, 240, 243, 250), kAccent(255, 74, 144, 226), kAccentHot(255, 98, 165, 242);
 
-static HWND window, edits[2], buttons[4];
+static HWND window, edits[2], buttons[5];   // the last button is the main one
 static HFONT font;
 static HBRUSH fieldBrush;
 static std::unique_ptr<gp::Image> cover;
 static std::unique_ptr<gp::Bitmap> scene;   // everything that does not change, already drawn
 static fs::path pcGame;
-static bool usePc = true;
+static bool usePc = true, newTerms = true;
 static HWND hot;
 static std::thread job;
 static std::atomic<bool> running{false}, cancel{false};
@@ -146,7 +146,7 @@ static void drawScene() {
     }
 
     // PSP covers are about 104 x 177 mm.
-    const gp::RectF card = rect(28, 28, 216, 368);
+    const gp::RectF card = rect(28, 36, 216, 368);
     for (int i = 8; i > 0; i--) {
         gp::GraphicsPath p; roundRect(p, {card.X - float(i), card.Y - float(i) + 4, card.Width + 2.0f * float(i), card.Height + 2.0f * float(i)}, float(px(14)));
         const gp::SolidBrush b(gp::Color(14, 0, 0, 0)); g.FillPath(&b, &p);
@@ -159,8 +159,8 @@ static void drawScene() {
     } else {
         const gp::LinearGradientBrush b(card, gp::Color(255, 58, 104, 172), gp::Color(255, 24, 38, 74), 70.0f);
         g.FillPath(&b, &p);
-        write(g, L"Trails in the Sky", rect(28, 180, 216, 30), 20, kWhite, gp::FontStyleBold, true);
-        write(g, L"FC", rect(28, 210, 216, 26), 17, kSoft, gp::FontStyleRegular, true);
+        write(g, L"Trails in the Sky", rect(28, 188, 216, 30), 20, kWhite, gp::FontStyleBold, true);
+        write(g, L"FC", rect(28, 218, 216, 26), 17, kSoft, gp::FontStyleRegular, true);
     }
     const gp::Pen edge(gp::Color(60, 255, 255, 255), 1); g.DrawPath(&edge, &p);
 
@@ -185,12 +185,12 @@ static void paint(HDC dc) {
         g.DrawImage(scene.get(), 0, 0, px(kWidth), px(kHeight));
         std::lock_guard<std::mutex> l(lock);
         if (!stageText.empty()) {
-            write(g, stageText, rect(kLeft, 352, kInner - 50, 20), 12.5f, kSoft);
-            write(g, std::to_wstring(int(fraction * 100)) + L"%", rect(kLeft + kInner - 50, 352, 50, 20), 12.5f, kWhite, gp::FontStyleBold, true);
+            write(g, stageText, rect(kLeft, 370, kInner - 50, 20), 12.5f, kSoft);
+            write(g, std::to_wstring(int(fraction * 100)) + L"%", rect(kLeft + kInner - 50, 370, 50, 20), 12.5f, kWhite, gp::FontStyleBold, true);
             const gp::SolidBrush back(gp::Color(70, 255, 255, 255)), fill(kAccent);
-            gp::GraphicsPath a; roundRect(a, rect(kLeft, 378, kInner, 8), float(px(8))); g.FillPath(&back, &a);
+            gp::GraphicsPath a; roundRect(a, rect(kLeft, 394, kInner, 8), float(px(8))); g.FillPath(&back, &a);
             const float w = float(px(kInner)) * float(fraction);
-            if (w >= float(px(8))) { gp::GraphicsPath b; roundRect(b, {float(px(kLeft)), float(px(378)), w, float(px(8))}, float(px(8))); g.FillPath(&fill, &b); }
+            if (w >= float(px(8))) { gp::GraphicsPath b; roundRect(b, {float(px(kLeft)), float(px(394)), w, float(px(8))}, float(px(8))); g.FillPath(&fill, &b); }
         }
     }
     gp::Graphics out(dc);
@@ -209,13 +209,14 @@ static void drawButton(const DRAWITEMSTRUCT& d) {
         const bool off = d.itemState & ODS_DISABLED, over = hot == d.hwndItem && !off, focus = d.itemState & ODS_FOCUS && !(d.itemState & ODS_NOFOCUSRECT);
         const gp::RectF r(0.5f, 0.5f, float(w) - 1.5f, float(h) - 1.5f);
         const std::wstring label = text(d.hwndItem);
-        if (d.CtlID == kUsePc) {
+        if (d.CtlID == kUsePc || d.CtlID == kNewTerms) {
+            const bool ticked = d.CtlID == kUsePc ? usePc : newTerms;
             const float s = float(px(16)), y = (float(h) - s) / 2;
             gp::GraphicsPath p; roundRect(p, {0.5f, y, s, s}, float(px(5)));
-            const gp::SolidBrush b(usePc ? kAccent : gp::Color(255, GetRValue(kField), GetGValue(kField), GetBValue(kField)));
+            const gp::SolidBrush b(ticked ? kAccent : gp::Color(255, GetRValue(kField), GetGValue(kField), GetBValue(kField)));
             const gp::Pen e(focus || over ? kWhite : gp::Color(110, 255, 255, 255), 1);
             g.FillPath(&b, &p); g.DrawPath(&e, &p);
-            if (usePc) {
+            if (ticked) {
                 const gp::Pen tick(kWhite, float(px(2)));
                 const gp::PointF t[3] = {{s * 0.24f, y + s * 0.52f}, {s * 0.44f, y + s * 0.72f}, {s * 0.78f, y + s * 0.30f}};
                 g.DrawLines(&tick, t, 3);
@@ -261,19 +262,20 @@ static std::wstring stageName(const std::string& s) {
     if (s == "connect") return L"Connection lost. Trying again...";
     if (s == "copy") return L"Copying the disc image...";
     if (s == "battle") return L"Adding the Japanese battle voices...";
+    if (s == "terms") return L"Updating the names and terms...";
     if (s == "voices") return L"Converting the dialogue voices...";
     return L"Done";
 }
 
 static void enable(bool on) {
     for (HWND e : edits) EnableWindow(e, on);
-    for (HWND b : buttons) if (b && b != buttons[3]) EnableWindow(b, on);
-    SetWindowTextW(buttons[3], on ? L"Create the voiced ISO" : L"Cancel");
+    for (HWND b : buttons) if (b && b != buttons[4]) EnableWindow(b, on);
+    SetWindowTextW(buttons[4], on ? L"Create the voiced ISO" : L"Cancel");
     for (HWND b : buttons) if (b) InvalidateRect(b, nullptr, FALSE);
 }
 
 static void begin() {
-    Options o; o.iso = text(edits[0]); o.output = text(edits[1]);
+    Options o; o.iso = text(edits[0]); o.output = text(edits[1]); o.newTerms = newTerms;
     if (o.iso.empty() || o.output.empty()) {
         MessageBoxW(window, L"Choose the original ISO and the new ISO first.", L"Trails Voice", MB_ICONINFORMATION);
         return;
@@ -303,7 +305,7 @@ static void begin() {
 }
 
 static void repaintProgress() {
-    const RECT r{px(kLeft), px(350), px(kLeft + kInner), px(390)};
+    const RECT r{px(kLeft), px(368), px(kLeft + kInner), px(406)};
     InvalidateRect(window, &r, FALSE);
 }
 
@@ -319,8 +321,10 @@ static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
             if (id == kBrowseIso && text(edits[1]).empty()) SetWindowTextW(edits[1], (fs::path(p).parent_path() / game.output).c_str());
         } else if (id == kUsePc) {
             usePc = !usePc; InvalidateRect(buttons[2], nullptr, FALSE);
+        } else if (id == kNewTerms) {
+            newTerms = !newTerms; InvalidateRect(buttons[3], nullptr, FALSE);
         } else if (id == kStart) {
-            if (running) { cancel = true; EnableWindow(buttons[3], FALSE); } else begin();
+            if (running) { cancel = true; EnableWindow(buttons[4], FALSE); } else begin();
         }
         return 0;
     }
@@ -335,7 +339,7 @@ static LRESULT CALLBACK proc(HWND h, UINT m, WPARAM w, LPARAM l) {
     case WM_STAGE: repaintProgress(); return 0;
     case WM_FINISHED: {
         std::unique_ptr<std::wstring> message(reinterpret_cast<std::wstring*>(l));
-        running = false; EnableWindow(buttons[3], TRUE); enable(true);
+        running = false; EnableWindow(buttons[4], TRUE); enable(true);
         { std::lock_guard<std::mutex> g(lock); if (!w) stageText.clear(); fraction = w ? 1 : 0; }
         repaintProgress();
         MessageBoxW(h, cancel && !w ? L"Cancelled. Your original ISO was not changed." : message->c_str(), L"Trails Voice", w ? MB_ICONINFORMATION : MB_ICONWARNING);
@@ -388,7 +392,8 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int show) {
     edits[1] = make(L"EDIT", L"", ES_AUTOHSCROLL, kLeft + 9, 226, 348, 19, kOutput);
     buttons[1] = make(L"BUTTON", L"Browse...", BS_OWNERDRAW, kLeft + 376, 220, 88, 31, kBrowseOutput);
     if (!pcGame.empty()) buttons[2] = make(L"BUTTON", L"Use the voices of the PC version on this computer (no download)", BS_OWNERDRAW, kLeft, 262, kInner, 22, kUsePc);
-    buttons[3] = make(L"BUTTON", L"Create the voiced ISO", BS_OWNERDRAW, kLeft, 298, kInner, 42, kStart);
+    buttons[3] = make(L"BUTTON", L"Use the names of the PC version (Zin, Sept-Terrion...)", BS_OWNERDRAW, kLeft, 288, kInner, 22, kNewTerms);
+    buttons[4] = make(L"BUTTON", L"Create the voiced ISO", BS_OWNERDRAW, kLeft, 318, kInner, 42, kStart);
 
     ShowWindow(window, show);
     MSG msg;

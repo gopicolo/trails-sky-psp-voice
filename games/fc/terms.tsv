@@ -1,0 +1,964 @@
+# Names and terms of the later PC release, applied to the files of the PSP version. See docs/how-it-works.md
+# @	file	size	checksum	new size	new checksum, then its changes: offset	bytes
+# =	old line key	new line key	(the keys of lines.tsv)
+@	data/scenario/0/c0403.bin	19730	941dd71b	20120	1e8e019e
+36a5	\03.7\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+372b	\03\a19[\0b\00#130FHas everyone heard the word,\01[Sept-Terrion] before?\02\00\03\e06\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03\11M[\0b\00#130FA part of the legend states that\01one of these Sept-Terrions slumbers\01somewhere within Liberl.\02\03#132F--Its name: the Aureole.\02\00\03":\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+399e	\03\957[\0c\00#012FYou mean the Sept-Terrions endowed\01with power and bestowed upon the\01ancients by Aidios, right?\02\00\03\917\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4cd1	in\00Gheist Bone\00Professor Alba\00Joshua\00Nial\00Dorothy\00Target Camera\00[\0b\00#130FThat's exactly what I'm referring to!\02\03#130FIt seems these ancients ruled\01the earth, seas, and skies using\01the powers of these treasures.\02\03#130FIt has also been written that\01they were even able to unlock\01the secrets of time and life...\02\03#130FApproximately 1200 years ago, when this ancient\01civilization was destroyed by a mysterious\01calamity, these Sept-Terrions were also lost.\02\00\03\149
+@	data/scenario/0/c1101.bin	17509	323a9f03	17505	232aed6a
+42f6	Royal Army Officer\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00 \00
+@	data/scenario/0/c1302.bin	8242	104aaead	8238	849ac646
+1f20	Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Officer\00Colonel Richard\00Captain Amalthea\00General Morgan\00Nial\00Dorothy\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00
+@	data/scenario/0/c1304.bin	17183	4f6cd85e	17183	308e8d47
+4210	ber Clare\00Parker\00Colton\00Timon\00Duncan\00Fine
+@	data/scenario/0/c3115.bin	8834	6e05e6aa	8841	3486f33d
+223d	ieutenant Lorence\00Colonel Richard\00Major Cid\00Professor Russell\00Black Orbment
+@	data/scenario/0/c4100.bin	2344	1c2cac95	2344	2a2f1096
+5e1	in. 
+@	data/scenario/0/c4101.bin	15973	83987690	16151	4e40f360
+174f	in?! 
+2a3c	in? 
+2e2b	\03i>T\07\05An ancient monument stands here.\01An engraved plate at its base reads,\01'Amberl Monument.'\02\00\03\a8<\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3c4c	\03..\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3d6b	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Avenue\00Erbe Royal Villa\00Royal Avenue\00\83_\83C\83\93\81E\83\8f\83j3\00\8f\c0\83`\83\85\83p\83J\83u\83\892\00\83\8f\83j4\00\83w\83\8b\83}\81[\83Y3\00\83v\83\8a\83\81\81[\83\893\00[\02\01#010FWell, this is the Amberl Monument\01rest area, so this should be the\01place.\02\03The only real issue is whether\01or not Lt. Schwarz and her men\01can get here undetected.\02\00\03\d5.
+@	data/scenario/0/c4102.bin	3572	d904f730	3572	e9a3ee05
+740	in. 
+@	data/scenario/0/c4103.bin	10381	eb4809a7	10398	76addec4
+26d8	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Chief Warrant Officer\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Mechanic Payton
+@	data/scenario/0/c4111.bin	14534	688064b7	14717	3a7dfe95
+1288	in?! 
+23d3	in? 
+2775	\03\ca8\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3833	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00[\02\01#010FWell, this is the Amberl Monument\01rest area, so this should be the\01place.\02\03#013FThe only real issue is whether\01or not Lt. Schwarz and her men\01can get here undetected.\02\00\03$(
+@	data/scenario/0/c4113.bin	10734	5a1e4744	10751	a1be29f1
+2837	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Chief Warrant Officer\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Mechanic Payton\00 
+@	data/scenario/0/c4200.bin	2550	44930aea	2550	fed25199
+4d9	in 
+@	data/scenario/0/c4202.bin	3263	d3772561	3263	f386b480
+621	in 
+@	data/scenario/0/c4300.bin	14127	52631cc8	14126	de8f379f
+8eb	in the Immovable will make 
+2de6	in] 
+2e3c	in] 
+2e92	in] 
+2ee8	in] 
+2f3e	in] 
+2f94	in] 
+2fdd	in] 
+35ef	in\00Professor Russell\00Sieg\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Colonel Richard\002nd Lieutenant Lorence\00Mech\00Mech\00Cassius\00Cassius\00Cassius\00Cassius\00Cassius\00Cassius\00Cassius\00Cassius\00
+@	data/scenario/0/c4301.bin	12302	b4a6c127	12301	c58ebc6f
+22a1	in] 
+22f7	in] 
+234d	in] 
+23a3	in] 
+23f9	in] 
+244f	in] 
+2498	in] 
+300a	in\00
+@	data/scenario/0/c4303.bin	42114	0431b11c	42475	f6912f1f
+daa	\03\81\a4\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1063	in 
+88e8	in. 
+a421	in\00Professor Russell\00Sieg\00Colonel Richard\00Cassius\00Mecha\00Mecha\00Mecha\00Mecha\00 \00 \00 \00 \00 \00 \00 \00 \00 \00 \00 \00[\10\00#5P#111FLong ago, the ancients were granted the power\01of the Sept-Terrions...the heavenly treasures,\01which could control the ground, sea and sky.\02\03One of those treasures was\01the Aureole, the Shining Ring.\02\03If it's true that it really existed\01and was no mere myth...\02\03...do you realize what it could\01mean for the country? Can you\01even begin to comprehend?\02\00\03\0f\0f
+@	data/scenario/0/e0000.bin	11086	3b02fd01	11086	3fc30dfb
+2aa8	Divine Blade--Cassius Bright   
+2b39	Royal Army Soldier
+@	data/scenario/0/e0001.bin	10260	be0c6597	10260	f6c36135
+2792	   \02\03The Divine Blade
+27ff	Royal Army Soldier
+@	data/scenario/0/e0011.bin	10260	c256bdac	10260	fcdd1d02
+2792	   \02\03The Divine Blade
+27ff	Royal Army Soldier
+@	data/scenario/0/r1101.bin	3018	840f884a	3161	ba130411
+944	\03\ca\0b\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+bca	[\01\01#505FFirst Mr. Ashton and now him... Everyone\01keeps hinting at something, but no one will\01just come out and say it. I wonder what's up.\02\00\03\cf\09
+@	data/scenario/0/r1300.bin	3777	94e3af61	3777	8b79ba19
+e7a	Royal Army Soldier\00Royal Army Soldier
+@	data/scenario/0/r1503.bin	4049	09ddaf65	4049	bd4c8c07
+fa0	Royal Army Soldier
+@	data/scenario/0/r3100.bin	6199	3f570b85	6199	205d4e20
+1365	 \02\03#070FI am Zin
+@	data/scenario/0/r3101.bin	12857	389ea4cf	12857	ff404f98
+26c1	    \02\03Mrs. Mao
+@	data/scenario/0/r3201.bin	2661	1e98ec28	2661	bda13a90
+a3b	Royal Army Soldier\00Royal Army Soldier
+@	data/scenario/0/r4100.bin	8467	3f27b26a	8471	4c2c1062
+1fd2	1st Lieutenant Schwarz\00Sieg\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Military K-9\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Sanktheim Gate\00Erbe Scenic Route\00Grancel City\00\83t\83\8c\83C\83\80\83v\83\89\83\93\83g\00\83t\83\8c\83C\83\80\83v\83\89\83\93\83g\00\83w\83\8b\83}\81[\83Y\00\83w\83\8b\83}\81[\83Y\00\8f\c0\83`\83\85\83p\83J\83u\83\89\00\8f\c0\83`\83\85\83p\83J\83u\83\89
+@	data/scenario/0/r4101.bin	7452	fe3156e9	7456	e97a564d
+1b93	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Special Ops Frigate Shadow\00Special Ops Frigate\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Sanktheim Gate\00Grancel\00Gurune Gate\00\8f\c0\83`\83\85\83p\83J\83u\83\89\00\8bu\97\cb\83r\81[\00\83v\83\8a\83\81\81[\83\89\00\83v\83\8a\83\81\81[\83\89\00\8f\c0\83`\83\85\83p\83J\83u\83\89\00\83`\83\85\83p\00\83r\81[\00\83v\83\8a\83\81\81[\83\89
+@	data/scenario/0/t0130.bin	11354	0201c7a6	11341	310b8aa3
+2c07	ylene\00Aryll\00Aryll\00Girl in Uniform\00Paddington\00Radford\00Mayor Klaus\00Lita\00
+@	data/scenario/0/t0130_1.bin	10339	f94d8306	10639	9f222021
+5e2	\03w\06\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+64e	\03\f9(T\07\00Handed over \07\02Savory Pinion\07\00.\02\00\030\16T\07\00Handed over \07\02Savory Pinion\07\00.\02\00\03\04\06\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+160e	\03Q\06\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+167a	\03c(\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2863	[\02\01#010FThe Bear Claw and Savory Pinion\01you were looking for. Please use\01them as medicinal ingredients.\02\03You requested these at the guild,\01right?\02\00\03\0c\17[\02\01#010FThe Bear Claw and Savory Pinion\01you were looking for. Please use\01them as medicinal ingredients.\02\03You requested these at the guild,\01right?\02\00\03\e0\06
+@	data/scenario/0/t0210.bin	31710	3edf1a96	31704	0d8998f9
+7ba7	ylene\00Lita\00Josette\00Scherazard\00Target Camera\00Leaf\00
+@	data/scenario/0/t0310.bin	29667	89b1100f	29667	cc80d49f
+654d	e
+65ad	e
+@	data/scenario/0/t0311.bin	30166	edc98764	30166	3808cfac
+677b	e
+67de	e
+@	data/scenario/0/t0500.bin	14818	48fcbee5	15131	6ad61f41
+96c	\03\b0:[\fe\00Warrant Officer Dyne, despite his\01appearance, does his job to the\01letter.\02\00\03\a5'\00\00\00\00\00\00
+1090	\03E:[\fe\00Especially the Warrant Officer, who does\01everything at his own pace...\02\00\03\bd-\00\00\00\00\00\00\00\00\00
+1142	\03\da9\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1370	chief seems to have been attached   
+1436	chief seems to have been attached   
+188c	chief.   
+193a	chief.   
+1a39	chief would be livid if   
+1d4f	chief almost blew his top   
+1e18	chief almost blew his top   
+1ec0	chief almost   
+275e	\03o\09\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+27cb	our CWO does        
+28bb	our CWO does        
+2cd6	of the higher ups here       
+2d79	\03\93\10\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2df1	of the higher ups here       
+3931	CWO Ashton\00Private Antose\00Private Lacos\00Sting\00Anelace\00Private Scott\00Private Harold\00Estelle\00Joshua\00Private Scott\00Private Harold\00Estelle\00Milch Main Road\00East Bose Highway\00[\fe\00If you want to go through here,\01you'll have to get a pass from\01the chief warrant officer next door.\02\00\03\9d\11[\fe\00If you want to go through here,\01you'll have to get a pass from\01the chief warrant officer next door.\02\00\03\eb\10[\fe\00If you want to go through here,\01you'll have to get a pass from\01the chief warrant officer next door.\02\00\03\c7\09
+@	data/scenario/0/t0500_1.bin	3752	7e214bec	3752	886e6863
+8ad	ir!     
+b0f	ir...     
+bf7	ir.     
+@	data/scenario/0/t0510.bin	10140	dbe76921	10142	847238d1
+338	Mr. Ashton.     
+562	sir.     
+777	sir.            
+ae8	Mr. Ashton.     
+17fc	Mr. Ashton.     
+2138	chief's gonna   
+21e7	chief's gonna   
+2770	CWO Ashton\00Warrant Officer Dyne\00Target Camera
+@	data/scenario/0/t0510_1.bin	3423	7dbffc7f	3423	ab4f22cd
+b9	Mr. Ashton.     
+6de	sir, but            
+@	data/scenario/0/t0600.bin	8574	621f2966	8571	cc02447e
+898	chief   
+9ba	chief is an extremely   
+2135	Private Thomas\00Private Ethan\00Private Logan\00Elize Highway\00Royal Avenue\00
+@	data/scenario/0/t0610.bin	16382	ecadbbb1	16381	e8ddb2a2
+2af6	chief.   
+39b5	the chief will      
+3fc4	CWO Robin\00Warrant Officer Graves\00Private Anden\00Sam\00Emily\00
+@	data/scenario/0/t0700.bin	28902	657801e5	29089	606201a1
+b0d	\03Hq\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1553	\03\e6p\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+70e6	[\fe\00One of the Liberl Orbalship Corporation's\01airliners completely vanishing is\01unprecedented.\02\00\03\ae\15[\08\00The Liberl Orbalship Corporation has\01paid particularly close attention to\01safety.\02\00\03_\0b
+@	data/scenario/0/t1100.bin	12661	5816c5ef	12657	2670c79c
+30c3	Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Officer\00Officer in Black\00Female Officer\00Nial\00Dorothy\00New Ansel Path\00Bose - North Block\00
+@	data/scenario/0/t1110.bin	27931	9a3cf203	27931	77976055
+6cdc	Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier
+@	data/scenario/0/t1121.bin	31973	2c971d4e	31979	d68cb9a2
+7cc1	or Maybelle\00Lila\00Receptionist Ted\00Package
+@	data/scenario/0/t1122.bin	47604	52534744	47602	c31c4006
+b9e5	inel\00Olivier\00
+@	data/scenario/0/t1131.bin	58927	75817513	58933	770d8527
+e530	or Maybelle\00Warner\00Platina\00Cornelius\00Lyndon\00Simon\00Nial\00Manager Lechter\00Head Chef Ross\00Gwen\00Citron\00Lenore\00Marian\00Norche\00Horrace\00Alta\00Caron\00Shaque\00Letta\00Fannie\00Dessert\00Dessert\00Soup Bowl\00Spoon\00Fork\00Fork\00Knife\00Knife\00Food\00Wine\00Teapot\00Teapot\00Teapot\00Bottle\00Wine Glass
+@	data/scenario/0/t1300.bin	11025	d6565428	11256	cc33f634
+823	chief.   
+86e	chief.   
+1177	\03\aa+\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+11f4	\03\5c+\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1987	\03@&\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1a75	chief, I think   
+263d	\03\0b+[\fe\00The warrant officer loves to cook.\02\00\03\a7\19\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2ace	Private Usher\00Private Mikey\00Manoria Byroad\00West Bose Highway\00[\08\00Just talk to the chief warrant officer when\01you're ready to hit the sack.\02\00\03~&[\fe\00The warrant officer just came and told\01me to let him cook in my place.\02\00\038\12[\fe\00Then the warrant officer came and told\01me to let him cook in my place.\02\00\03\bb\11
+@	data/scenario/0/t1301.bin	12972	1cfa9c81	12968	12e996e4
+3232	Private Usher\00Monster\00Monster\00Monster\00Monster\00Monster\00Monster\00Monster\00CWO Zelste\00Warrant Officer Serose\00Private Mikey\00
+@	data/scenario/0/t1310.bin	27049	d26d7552	27201	5889de52
+ea4	\03\ec\18\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1673	chief's permission   
+177c	chief's permission   
+18e9	\03\f3iT\07\05The warrant officer operated the gate.\02\00\03\c8\0e\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1966	\03\a5i[\fe\00The warrant officer loves to cook.\02\00\03\ef2\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+32cf	\03i\19\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+33b8	chief, I think I'll   
+393e	chief.   
+3989	chief.   
+4198	chief that   
+4921	sir! The meal was delicious!     
+6929	Warrant Officer Serose\00Private Usher\00CWO Zelste\00Anelace\00Private Egel\00Private Mikey\00Private Cutinger\00Dish\00Dish\00Coffee\00Coffee\00[\fe\00The warrant officer just came and told\01me to let him cook in my place.\02\00\03\aa\19[\fe\00Then the warrant officer came and told\01me to let him cook in my place.\02\00\03-\19
+@	data/scenario/0/t1311.bin	22936	9ec5f0b7	23088	a11254e9
+1421	chief's permission   
+153f	chief's permission   
+15de	\03\e2Y[\fe\00The warrant officer loves to cook.\02\00\03\ea,\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+165b	\03\94Y\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2cca	\03\e1\15\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2db3	chief, I think I'll   
+32d5	chief.   
+3320	chief.   
+3967	sir! The meal was delicious!     
+5918	Warrant Officer Serose\00Private Usher\00CWO Zelste\00Anelace\00Private Egel\00Private Mikey\00Private Cutinger\00Dish\00Dish\00Coffee\00Coffee\00[\fe\00The warrant officer just came and told\01me to let him cook in my place.\02\00\03\9f\16[\fe\00Then the warrant officer came and told\01me to let him cook in my place.\02\00\03"\16
+@	data/scenario/0/t1400.bin	21910	e46b2114	21910	facdac44
+2989	a
+2aea	a
+5557	Royal Army Soldier\00Royal Army Soldier
+@	data/scenario/0/t1401.bin	625	6e1db02c	625	f19004b4
+24b	Royal Army Soldier\00Royal Army Soldier
+@	data/scenario/0/t1410.bin	47812	b567c3b0	47812	74e1fd4a
+b9d0	Royal Army Soldier\00Royal Army Soldier
+ba1a	Royal Army Soldier\00Royal Army Soldier\00Royal Army
+ba7f	Royal Army Soldier
+@	data/scenario/0/t1500.bin	27133	45fd6a8b	27135	9c38239b
+11aa	Guardian
+69c8	Guardian\00Joshua\00Book\00Target Camera\00Boat\00New Ansel Path
+@	data/scenario/0/t1510.bin	28958	bf1b942d	28958	ec9e7080
+5362	Guardian
+@	data/scenario/0/t2100.bin	38907	18d1b35d	38908	8fcfa1a0
+97a6	rs. Mao\00Mayor Dalmore\00Boat\00Boat\00Gull Seaside Way\00Ruan - South Block\00Ruan Landing Port
+@	data/scenario/0/t2102.bin	19293	cc7b7a1f	19370	ac5d57ea
+e5c	\03aK\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+49dc	1st Lieutenant Schwarz\00Nial\00Sieg\00Colonel Richard\00Captain Amalthea\00Simon\00Camera\00Hardt\00Edwin\00Clive\00Samario\00Todd\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00 \00 \00Ruan - North Block\00[\10\00The Liberl Orbalship Corporation has\01its headquarters in Grancel.\02\00\03\9e\0e
+@	data/scenario/0/t2104.bin	2712	3d5f9b46	2716	5199d462
+a5b	1st Lieutenant Schwarz\00Guardsman\00Guardsman\00Guardsman\00Guardsman\00 
+@	data/scenario/0/t2131.bin	22688	3562f3aa	22688	344b1038
+2ba6	Grace...     
+@	data/scenario/0/t2132.bin	18904	a667619d	18904	da1b7af5
+1cb0	Grace.     
+25eb	Grace speaks the truth.     
+2c8d	Grace is the type of man     
+@	data/scenario/0/t2210.bin	33823	e7971ecb	33823	2814d017
+cdb	Grace...     
+433a	Grace.     
+@	data/scenario/0/t2510.bin	23842	26786287	23940	904a4aa5
+2623	\03"]\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5d22	[\fe\00If you stop by the faculty lounge later,\01I can give you a printout of the\01work you missed.\02\00\03~&
+@	data/scenario/0/t2520.bin	44530	c69146eb	44785	e6347b17
+2ee9	\03\f2\ad[\fe\00Ms. Millia always goes straight to\01the faculty lounge once class is over.\02\00\03\9aC\00\00\00\00\00\00
+4302	\03T\ae\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03\9bC\03\ec.\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6335	Grace, I hate to say     
+9009	\03\a5\ae\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+adf2	[\fe\00If you stop by the faculty lounge later,\01I can give you a printout of the\01work you missed.\02\00\03D/[\fe\00Ms. Millia always goes straight to\01the faculty lounge once class is over.\02\00\03LCT\07\05Ahead: Dean's Room, Faculty Lounge\01\01* Academy personnel ONLY, please\02\00\03P\90
+@	data/scenario/0/t2523.bin	39599	1dbde5e3	39600	88e868b4
+4251	Grace...perhaps     
+9903	oewe\00Mickey\00Janitor Parkes\00 \00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator
+@	data/scenario/0/t2530.bin	22290	694edf05	22545	550727d3
+2502	\03\12W[\fe\00Ms. Millia always goes straight to\01the faculty lounge once class is over.\02\00\03r9\00\00\00\00\00\00
+38da	\03tW\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03s9\03\05%\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5200	\03\c5W\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5712	[\fe\00If you stop by the faculty lounge later,\01I can give you a printout of the\01work you missed.\02\00\03]%[\fe\00Ms. Millia always goes straight to\01the faculty lounge once class is over.\02\00\03$9T\07\05Ahead: Dean's Room, Faculty Lounge\01\01* Academy personnel ONLY, please\02\00\03GR
+@	data/scenario/0/t2700.bin	11733	ae8ea6c1	11732	11c3b3a7
+2d4e	CWO Hahn\00Butler Phillip\001st Lieutenant Schwarz\00Sieg\00Target Camera\00Carna\00Private Nix\00Private Vernon\00Mikelson\00Aina Holden\00Kaldia Tunnel\00
+@	data/scenario/0/t2700_1.bin	2306	a4c450a7	2381	31e99842
+118	Grace changed     
+49c	\03\02\09\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+902	[\08\00#4PThank Aidios you're here.\01The name's Chief Warrant Officer Hahn.\02\00\03\d7\04
+@	data/scenario/0/t2710.bin	22397	1a517e12	22499	d204cac7
+1733	Grace,     
+1845	Grace,     
+1c00	Grace,     
+2240	chief   
+4dd3	\03|W\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+56df	CWO Hahn\00Warrant Officer Kientz\00Private Cromwell\00Mikelson\00Lindsay\00Bartholomew\00Joshua\00Targeting Camera\00Duke Dunan\00Butler Phillip\00Caesar\00Gary\00Tia\00Private Orta\00[\15\00Warrant Officer Kientz came by a little\01while ago, and he was in a real\01mood. Yelling like mad.\02\00\030N
+@	data/scenario/0/t2710_1.bin	20960	4f670454	20960	18cdcd72
+1020	Grace, I feel I must     
+2398	Grace.     
+315d	Grace, by your foot...     
+3672	Grace, perhaps that     
+@	data/scenario/0/t3101.bin	33029	e32e7ae8	33037	ab018a52
+7ff1	Factory Chief Murdock\00Supervisor Travis\00Hazel\00Sotiria\00Elise\00Muriel\00Stain\00Vince\00Elwyn\00Wong\00Lane\00Cosimo\00Monika\00Bruno\00Igor\00Priam\00Irene\00Rehmann\00Rudi\00Faye\00Erick\00Constance\00Hugo\00Antoine\00Prometheus\00Ray\00Terry\00Dr. Miriam\00Wilmont\00Maintenance Chief Gustav\00 \00Zeiss Landing Port\00Zeiss - City Block
+@	data/scenario/0/t3102.bin	34442	304069a8	34515	61ba9716
+53cf	\03\92\86\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+85ff	Factory Chief Murdock\00Dorothy\00Antoine\00Captain Amalthea\00Rutherford\00Dodge\00Bartholomew\00Ship\00Ship Shadow
+8674	Soldier\00Zeiss - Factory Block\00[\fe\00But my hometown would need\01to build a landing port first.\02\00\03\09T
+@	data/scenario/0/t3104.bin	14604	9ff187b2	14612	b5d85974
+37f8	Factory Chief Murdock\00Supervisor Travis\00Hazel\00Sotiria\00Elise\00Muriel\00Stain\00Vince\00Elwyn\00Wong\00Lane\00Cosimo\00Monika\00Bruno\00Igor\00Priam\00Irene\00Rehmann\00Rudi\00Faye\00Erick\00Constance\00Hugo\00Antoine\00Prometheus\00Ray\00Terry\00Dr. Miriam\00Wilmont\00Maintenance Chief Gustav\00 \00Zeiss Landing Port\00Zeiss - City Block
+@	data/scenario/0/t3105.bin	23351	f8747049	23424	a4091b9a
+3654	\03?[\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5ad5	Factory Chief Murdock\00Dorothy\00Antoine\00Captain Amalthea\00Rutherford\00Dodge\00Bartholomew\00Zeiss - Factory Block\00[\fe\00But my hometown would need\01to build a landing port first.\02\00\03\8e6
+@	data/scenario/0/t3115.bin	47496	7a93e301	47504	79ba6bbb
+b8e5	Factory Chief Murdock\00Captain Amalthea\00Officer\00Soldier\00Louise\00Karl\00Hugo\00Maintenance Chief Gustav\00Constance\00Antoine\00Igor\00Prometheus\00Wilmont\00Orbment\00Ashtray\00Cigarettes\00Book
+@	data/scenario/0/t3116.bin	19611	f315b58a	19619	071e87b1
+3dbf	o like this.    
+4c6d	Factory Chief Murdock\00Karl\00Prometheus\00Antoine\00Orbment
+@	data/scenario/0/t3118.bin	18689	581ef690	18697	468c9989
+3748	 \02\03#004FHey, where'd Zin
+48ee	Factory Chief Murdock\00Book
+@	data/scenario/0/t3119.bin	20065	57fe0e51	20065	015c66bb
+2bdd	for
+3258	ps
+@	data/scenario/0/t3120.bin	58969	c1afd66b	58977	e611b928
+80dc	 \02\03Has Zin
+e609	Factory Chief Murdock\00Stain\00Elwyn\00Ada\00Knowles\00Didi\00Elkan\00Gundolf\00Wong\00Bruno\00Monika\00Karl
+@	data/scenario/0/t3130.bin	11314	4bbc7e3e	11314	139b5aa9
+15c4	in a run for his money. 
+@	data/scenario/0/t3133.bin	14501	ed7bf5ac	14509	94b213a6
+3879	Factory Chief Murdock\00Black Orbment\00Detector Jammer
+@	data/scenario/0/t3150.bin	24008	b16fdffd	24015	566d716e
+b97	in with you, 
+4dc7	in! I didn't know you were 
+57e1	in? 
+5b35	in? 
+5d73	Factory Chief Murdock\00Stain\00Elwyn\00Ada\00Knowles\00Didi\00Elkan\00Gundolf\00Wong\00Bruno\00Monika\00Karl\00Zin
+@	data/scenario/0/t3160.bin	15218	4077e447	15218	4fa5edde
+2351	in a run for his money. 
+@	data/scenario/0/t3172.bin	20310	adc48a35	20318	edb096a3
+4f30	Factory Chief Murdock\00Orbment\00Detector Jammer
+@	data/scenario/0/t3200.bin	15429	4e170674	15488	9297a9fb
+12ba	\03F<\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2484	o has it.    
+2c49	o...    
+2f5a	    \02\03#061FTake care of yourself, Mrs. Mao
+3bd4	rs. Mao\00Dorothy\00Gary\00Percy\00Ed\00Lynn\00Recia\00Cyril\00Addy\00Lucky\00Sima\00Quantay\00Seagaro\00Edel\00Eastern Man\00Tratt Plains Road\00[\fe\00Mrs. Mao'll have my hide if you\01do, you know that!\02\00\03\f0\12
+@	data/scenario/0/t3201.bin	14674	2216c648	14733	7c2b3e58
+ee3	\03S9\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+38fa	rs. Mao\00Percy\00Ed\00Lynn\00Recia\00Cyril\00Addy\00Lucky\00Sima\00Quantay\00Seagaro\00Edel\00Tratt Plains Road\00[\fe\00Mrs. Mao'll have my hide if you\01do, you know that!\02\00\03\19\0f
+@	data/scenario/0/t3220.bin	5061	2ce41e53	5105	97eaaccb
+8d3	\03\c5\13\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+13c5	[\0f\00I heard all about you from Mrs. Mao.\02\00\03\fb\08
+@	data/scenario/0/t3221.bin	19347	d9860c6b	19597	e173c245
+347a	o!    
+387d	\03\94K\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+399a	    \02\03#064FOh, right. Mrs. Mao
+3f0f	o!    
+47e1	o told me that    
+4b41	rs. Mao\00Ed\00Percy\00Lynn\00Recia\00Cyril\00Addy\00Lucky\00Sima\00Quantay\00Seagaro\00Edel\00Eastern Man\00[\08\00#681FWell, what do you know?\01Please, do pardon me.\02\03#680FI'm the owner of the Maple Leaf\01Inn. You can call me Mrs. Mao.\02\03Russell and I have been friends since we\01were knee-high to a grasshopper. Tita\01here is almost like my own granddaughter.\02\00\03r9
+@	data/scenario/0/t3222.bin	4868	f448a6d0	4912	7da6d68f
+817	\03\04\13\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1304	[\0f\00I heard all about you from Mrs. Mao.\02\00\03?\08
+@	data/scenario/0/t3223.bin	14444	2740c68f	14445	e44c5b32
+37e7	rs. Mao\00Ed\00Percy\00Lynn\00Recia\00Cyril\00Addy\00Lucky\00Sima\00Quantay\00Seagaro\00Edel\00Ed\00Fruity Milk\00Fruity Milk\00Fruity Milk\00Fruity Milk\00Fruity Milk
+@	data/scenario/0/t3300.bin	10678	8c2fca4b	10677	c2c7e062
+294d	Private Henning\00CWO Pace\00Warrant Officer Gerwin\00Rufus\00Chicken\00Chicken\00Chicken\00Chicken\00Tratt Plains Road\00
+@	data/scenario/0/t3310.bin	11245	b390b22c	11494	4d592713
+695	chief probably doesn't   
+833	\03R,[\0d\00*sigh* Warrant Officer Gerwin's being\01something of a...problem.\02\00\03\91\11
+9be	\03M\0d\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+d4a	\03\ed\19[\fe\00This is Chief Warrant Officer Pace's\01lunchtime, don't you know.\02\00\03\f5\09\00\00
+1083	\03\a6,\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1154	\036\08\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+16ec	ir! Please give the order to     
+1787	chief questioned the order   
+190a	chief should reassess   
+19cd	chief's   
+19ea	\03\ec+[\0d\00I can sympathize with the lieutenant's\01doubts, but our orders still stand.\02\00\03\97\0d
+1ab7	his to shoulder.            
+204e	chief got any meals.   
+2bb6	Private Henning\00CWO Pace\00Warrant Officer Gerwin\00Rufus\00[\0e\00Chief Warrant Officer Pace doesn't\01reprimand the troops because of his\01laissez-faire attitude.\02\00\03@\1a[\fe\00The sarge understands that, \01but Warrant Officer Gerwin's pretty\01hardheaded.\02\00\03}\08[\0d\00Warrant Officer Gerwin's being something\01of a...problem.\02\00\03\b9\10
+@	data/scenario/0/t3400.bin	14337	de116ba7	14336	78cac52e
+919	chief said we have a   
+9ae	chief said we have a   
+dc3	chief's   
+3778	Private Wayne\00Warrant Officer Talbot\00Sanders\00Tammy\00Marian\00Norche\00Talia\00CWO Dale\00Private Wolpe\00Private Olnis\00Ritter Roadway\00Royal Avenue\00
+@	data/scenario/0/t3410.bin	39965	81d6d249	40042	d81120e6
+12f5	.          
+147b	.          
+2303	.          
+2470	.          
+294f	\03\1c\9c\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+9b7c	CWO Dale\00Private Wayne\00Dodge\00Radmira\00Charles\00Private Jules\00Private Hector\00Private Chesley\00Armand\00Ellie\00Warrant Officer Talbot\00Sanders\00Tammy\00Marian\00Norche\00Talia\00[\fe\00I need to file a report to Chief\01Warrant Officer Dale for that drill.\01\02\00\03\8d)
+@	data/scenario/0/t4100.bin	44417	a39b55a5	44417	0b0a1ea8
+4393	in's team, though... It all 
+442f	in's team, though... It all 
+84ed	in is.       \02\03I think we should go over to\01the Calvardian e
+877c	in's got the constitution  \01for it, and Olivier's just kind\01of a glutton.\02\03As long as it doesn't interfere with\01Zin
+@	data/scenario/0/t4101.bin	46178	a4c5b27f	46175	ccde328f
+28a0	in... 
+5008	in and Olivier with us. 
+8227	become senior bracers.      
+a21f	senior bracer.     
+a81b	 \02\03We are senior
+b25d	t\00Robyn\00Miele\00Godfrey\00Phoebe\00Nana\00Anton\00Ricky\00Sorbet\00Carla\00Lucia\00Clarice\00Nemo\00Laone\00Marsha\00Builna\00Soldier\00Soldier\00Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Tourist\00Grancel - North Block\00Grancel - South Block\00Grancel - Landing Port\00Targeting Camera\00
+@	data/scenario/0/t4101_2.bin	52344	8c437f79	52344	dcba9671
+17a	in! Good morning. 
+373	in's team. 
+770	in as team captain, with 3 auxiliary 
+13b4	in! 
+17b1	in, it's time for Round 2. 
+1f53	in! Welcome 
+2e94	Embassy.         
+3010	Embassy.         
+316d	Embassy.         
+33e7	Embassy.         
+366f	Embassy.         
+37dc	Embassy.         
+3a30	Embassy.         
+3b7c	Embassy.         
+3e53	Embassy.         
+4069	Embassy.         
+4190	in... 
+41d6	in, 
+4d61	in! 
+4de7	in! 
+5124	in. 
+51ff	in, congratulations on 
+5318	in's such a lovable bear of 
+54ad	in? 
+553d	in? 
+56c6	in went out to the 
+63a6	in! 
+6cc8	in guy looks like an 
+87f6	in is chocolate, Estelle is strawberry, 
+8903	in is chocolate, Estelle is strawberry, 
+@	data/scenario/0/t4102.bin	21738	5ec6a238	21738	ec95d3d6
+1e97	ir
+461d	in and Olivier are with us. 
+46cc	in and 
+50ea	in and Olivier are with us. 
+5199	in and 
+@	data/scenario/0/t4103.bin	23291	047f9eec	23408	289c6a00
+3550	\03\fbZ\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5afb	[\fe\00When I came back to the landing port to pick\01up the mail, the Arseille was completely\01surrounded by soldiers.\02\00\03\bd5
+@	data/scenario/0/t4104.bin	49213	0416d3b9	49207	28552f46
+30b4	in. 
+30cd	in?! 
+3243	in will be competing in this 
+384b	in! 
+38d6	 \02\03Goooo, Zin
+424d	Grace... Are you     
+62e3	in's Team! 
+7f11	in the Immovable.] I always 
+85df	in's Team! 
+863a	in 
+8764	 \02\03#5PYou may have had Zin
+9f43	in. 
+ad34	in's Team! 
+b06a	in Vathek! 
+b238	 \02\03#220FI like you, Zin
+bb85	in\00Carna\00Anelace\00Grant\00Kurt\00Sky Bandit\00Don\00Kyle\00Josette\00Delinquent\00Deen\00Rais\00Rocco\00Soldier\00Soldier\00Soldier\00Soldier\001st Lieutenant Riel\001st Lieutenant Bern\00CWO Dale\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\002nd Lieutenant Lorence\00Butler Phillip\00Duke Dunan\00Professor Alba\00Dorothy\00Referee\00Delinquent\00Delinquent\00Delinquent\00Captain Amalthea\00Colonel Richard\00Patty\00Ralph\00Dick\00Raleigh\00Troy\00Mayor Klaus\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00
+@	data/scenario/0/t4105.bin	15673	699be236	15673	381a0ab0
+3c71	Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier
+3cf9	Royal Army Soldier
+@	data/scenario/0/t4111.bin	18610	1eddb76e	18610	b06ec6f8
+3042	ir
+@	data/scenario/0/t4120.bin	14610	e974f7c2	14610	8a3c6857
+35fd	 \02\03Ooh, you've got old man Zin
+@	data/scenario/0/t4121.bin	63764	5173ad17	63925	62fb8e04
+16bd	\03\9f\17\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+179c	\03\b7\1c[\fe\00The Guardians of Valleria Shore-- those\01are fish, not actual monarchs-- go\01into the deep when it gets cold out.\02\00\03-\17
+1cb4	\03\1f\f9[\fe\00I've been chasin' the Guardians of Valleria\01Shore-- the biggest fish you ever done\01see-- for roundabouts five years now...\02\00\03\17\18\00\00\00\00\00\00\00\00\00
+545b	in...I... 
+5a3f	 \02\03We had Zin
+6922	 \02\03We'll head on down with Zin
+8097	in! I'm glad to see 
+8b3b	 \02\03We had Zin
+91d7	in is currently staying at 
+b2b7	in requested the      \01bracers send him some helping\01hands...\02\03I hadn't said anything to you guys,\01since you're working on that request\01from the professor, but...\02\03#761F...thanks to the whim of His\01Grace
+b5eb	in? 
+bdc9	in. 
+befd	in! 
+c034	in! 
+cb74	in, of course. 
+f89e	1st Lieutenant Schwarz\00Agate\00Scherazard\00Zin\00Cassius\00Fisher\00Lloyd\00Percy\00Helmuth\00Factory Chief Murdock\00Mayor Klaus\00Olivier\00Mueller\00[\12\00There be giant fish in the waters 'round these\01parts. We call them Guardians, an' they wriggle\01an' they dive all through the waters of Liberl.\02\00\03C\1d
+@	data/scenario/0/t4121_1.bin	4319	8ef16a66	4319	b7cd66d8
+282	in yet? 
+2b7	in yet? 
+@	data/scenario/0/t4122.bin	30989	48d03965	31221	c08eb755
+79b	Grace has sequestered     
+8dc	Grace     
+94d	Grace has sequestered     
+a83	Grace, you see!     
+1680	\03\9by\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1753	\03*\1e\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1e27	\03\0dy[\14\00All the landing port closings have\01been on account of this coup\01d'etat, I suppose?\02\00\03\a5\17\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2b3a	in...?) 
+688a	ti
+7051	in 
+790d	[\14\00The army is commandeering so many landing\01ports for their own vessels that our business\01timetables are in complete and total disarray.\02\00\03\ad\1e[\14\00All the landing port closings have\01been on account of this coup\01d'etat, I suppose?\02\00\03\d2\16
+@	data/scenario/0/t4123.bin	879	5209297b	879	a109fef8
+170	in 
+@	data/scenario/0/t4130.bin	36988	a1d358e9	37087	964eca84
+1cb9	in. He's here from the 
+23c6	in! 
+2ce4	in, don't listen to him. 
+2d66	 \02\03Zin
+33b2	in. 
+7b6e	\03{\90\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+8fe4	in\00Olivier\00Miele\00Godfrey\00Phoebe\00Nana\00Baral\00Connor\00Noticia\00Faults\00Sariah\00Private Dan\00Private Aluts\00Agate\00Tita\00Russell\00Bill\00Wine Glass\00Bottle\00Wine Glass\00[\0b\00I already inquired with the\01landing port's passenger registry,\01and there was no sign of him.\02\00\03\ca{
+@	data/scenario/0/t4130_2.bin	43732	d908366c	43732	1e97f95f
+63e	 \02\03#050FAnd if 'Zin
+7801	in! 
+807a	in! 
+831c	in, that's so sweet! 
+a2fd	in the Immovable is moved 
+@	data/scenario/0/t4131.bin	18031	d023805d	18042	7c362738
+464f	1st Lieutenant Schwarz\00Lila\00Mayor Maybelle
+@	data/scenario/0/t4132.bin	19620	ef1c9437	19620	ce48f9b6
+18dd	in. 
+1a07	in the Immovable' may have stolen the spot- 
+1a9b	 \02\03'Zin
+1fd5	in! 
+383c	 \02\03Oh, Zin
+@	data/scenario/0/t4133.bin	22991	cd95f262	22991	960bef5d
+189f	in. 
+1ab7	in the Immovable' may have stolen the spot- 
+1b4e	in the Immovable' may have stolen the spot- 
+@	data/scenario/0/t4134.bin	6635	739d8606	6639	088e8d4a
+19cc	1st Lieutenant Schwarz\00Man's Voice
+@	data/scenario/0/t4135.bin	19107	9a008fd0	19395	ed35c587
+36ea	\03\da7\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+37d7	\03\a5F[\fe\00There are those who dismiss Sept-Terrions\01as the things of myth and fairytale...\01but I'm not convinced!\02\00\03T7\00\00\00\00\00\00\00\00
+38a1	\03\d89\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+39d5	\03FK[\fe\00There are those who dismiss Sept-Terrions\01as the things of myth and fairytale...\01but I'm not convinced!\02\00\03\0b9\00\00\00\00\00
+43aa	a
+46a2	\03\a3J[\fe\00The ancients spoke of Sept-Terrions--\01powerful items dropped from heaven above,\01concealing a mystical power within them.\02\00\03R8\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4aa3	T\07\05The Church believes these artifacts have some connection with\01Sept-Terrions-- gifts from Aidios-- and their recovery is\01regarded as a priority one mission.\02\00\03@G[\fe\00He has this theory that states there's a\01Sept-Terrion called 'the Aureole' lost\01somewhere in Liberl. Can you imagine?\02\00\03M:
+@	data/scenario/0/t4136.bin	64832	7dc430c4	64831	acc2d6df
+f1e	in's 
+fc3	in's 
+19f7	in's team... 
+1a8b	in's team... 
+1afa	in's team... 
+1b6b	in's team, correct? 
+2832	 \02\03Master Zin
+2873	in, too? 
+28f4	in the Immovable.] 
+29dc	Grace's the one behind      \01that idea.\02\03#2PEither way, Master Zin
+2ccc	in in the later, no- 
+3038	 \02\03Find Zin
+34e8	 \02\03#582FAnd we can help Zin
+372d	 \02\03#005FPlus we can't just leave Zin
+3918	in is. 
+54c2	in the Immovable.] 
+55d1	in! 
+7326	in's Team 
+7966	in's team. The 'bear 
+8805	in's team. The 'bear 
+9856	Grace's generosity that     
+a693	in! 
+a783	in's way... 
+ec56	     \02\03#181FHis Grace
+f1d0	Grace     
+fd3c	in\00
+@	data/scenario/0/t4137.bin	57972	b1e206a6	58071	e493dd1b
+cc5	 \02\03And if 'Zin
+4a2a	in! 
+518f	in! 
+5427	in, that's so sweet! 
+710c	in the Immovable is moved 
+7bbf	in! 
+842f	in, don't listen to him. 
+84b1	 \02\03Zin
+8ad5	in. 
+cf8c	\03s\e2\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+e1f2	in\00Olivier\00Miele\00Godfrey\00Phoebe\00Nana\00Baral\00Connor\00Noticia\00Faults\00Sariah\00Private Dan\00Private Aluts\00Agate\00Tita\00Russell\00 \00 \00 \00 \00 \00 \00[\0b\00I already inquired with the\01landing port's passenger registry,\01and there was no sign of him.\02\00\03\e8\cf
+@	data/scenario/0/t4150.bin	14149	002c2e7e	14149	5b98f76b
+175d	in is.       \02\03I think we should go over to\01the Calvardian e
+1a05	in's got the constitution  \01for it, and Olivier's just kind\01of a glutton.\02\03As long as it doesn't interfere with\01Zin
+@	data/scenario/0/t4152.bin	5980	69c1f3c3	5980	3f730e5b
+be3	in and 
+155d	in and 
+@	data/scenario/0/t4200.bin	28655	8abdc34a	28666	06da572d
+3696	Grace.     
+3a23	Grace, the duke...     
+4786	Grace, the duke.     
+4908	in and his team: In appreciation for 
+4c2e	in and company, victors 
+6db2	1st Lieutenant Schwarz\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Cassius\00Cassius\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Spectator\00Armand\00Ellie\00Tourist\00Tourist\00Tourist\00Tourist\00Grancel - North Block
+@	data/scenario/0/t4201.bin	24842	6dd67e9a	24847	903898ba
+1e79	Grace ordered me to     
+202a	     \02\03I rather think that His Grace
+286a	i
+2876	i
+5f73	in\00Tita\00Professor Russell\00Cassius\00Nial\00Dorothy\00Major Cid\00General Morgan\001st Lieutenant Schwarz\00Queen Alicia\00Mylene\00Mayor Klaus\00Lila\00Mayor Maybelle\00Dean Collins\00Factory Chief Murdock\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Joshua\00Mechanic Payton\00Special Ops Frigate\00Special Ops Frigate Shadow
+@	data/scenario/0/t4202.bin	14165	f4271bd6	14337	0621bef1
+1c66	a
+2c7b	\03X7\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+36d4	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\002nd Lieutenant Lorence\00Lorence Shadow\00Lorence Shadow\00Lorence Shadow\00Lorence Shadow\00Helmet\00[\0a\00#015F#4PIt's one of the Sept-Terrions,\01the seven treasures that Aidios\01gave the ancients...\02\03#012FThe legend says that it has the\01power to control nature itself.\02\00\03\1f-
+@	data/scenario/0/t4203.bin	21748	02ac8d3f	21748	f1e7f328
+289f	Grace.     
+2be1	Grace, the duke...     
+34f7	Grace, the duke.     
+3594	in handed the soldier the Invitation. 
+35f6	in and his team: In appreciation for 
+3900	in and company, victors 
+@	data/scenario/0/t4204.bin	25135	77bf03ba	25140	bd00e3a0
+1d6c	Grace ordered me to     
+1f05	     \02\03I rather think that His Grace
+27b5	i
+27c4	i
+60e8	in\00Tita\00Professor Russell\00Cassius\00Nial\00Dorothy\00Major Cid\00General Morgan\001st Lieutenant Schwarz\00Queen Alicia\00Mylene\00Mayor Klaus\00Lila\00Mayor Maybelle\00Dean Collins\00Factory Chief Murdock\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Joshua\00Special Ops Frigate\00Special Ops Frigate Shadow
+@	data/scenario/0/t4205.bin	12993	0515dd35	13162	17db9115
+1c7a	a
+2a0b	\03\c42\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+323b	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\002nd Lieutenant Lorence\00Vision of Lorence\00Vision of Lorence\00Vision of Lorence\00Vision of Lorence\00[\0a\00#010FIt's one of the Sept-Terrions,\01the seven treasures that the\01Goddess gave the ancients...\02\03The legend says that it has the\01power to control nature itself.\02\00\03\ac*
+@	data/scenario/0/t4210.bin	15008	aa76be04	15002	c4b103cb
+65d	in and his team, 
+f56	in, but 
+1eee	Grace?     
+2c71	in... 
+3a7a	Royal Guardsman\00Royal Guardsman\00
+@	data/scenario/0/t4211.bin	15045	b0677b37	15053	86c7efe7
+1255	Grace is really late.     
+14c1	     \02\03Presenting His Grace
+1a71	 \02\03And what of you...Zin
+1f42	Grace...     
+29d4	Grace at his word?     
+2d50	Grace.     
+3281	Grace have an equal     
+356d	in...? 
+3a88	Factory Chief Murdock\00Lila\00Mayor Maybelle\00Sorella\00Nage\00Primrose\00Ekle
+@	data/scenario/0/t4213.bin	3182	b7941fb0	3186	b93e6cad
+acb	in the Immovable]! 
+c5b	1st Lieutenant Schwarz
+@	data/scenario/0/t4221.bin	17526	b5f820a3	17688	96819629
+1203	\03wD\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4414	Chief Murdock\00Colonel Richard\00Duke Dunan\00Butler Phillip\00Scherazard\00Revol\00Nage\00Tita\00Russell\00Olivier\00[\0b\01#100FAureole, huh... One of the\01legendary Sept-Terrions...\02\03Someone had to have known its \01location and told the colonel\01without Her Majesty's knowledge.\02\00\03\9f\12
+@	data/scenario/0/t4222.bin	19306	24eb5334	19392	82fb63dd
+3ed	\03iK\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+223e	in. 
+2276	in? 
+3899	 \02\03Zin
+3ac4	in. 
+3da0	in produced a letter from his pocket 
+3ef7	in Vathek, 
+3fa0	jaegers     
+4b57	in\00Libra\00Primrose\00[\fe\00Castle Blueprints... The\01Sept-Terrions... Chronicles\01of the Hundred Days War...\02\00\03?\04
+@	data/scenario/0/t4230.bin	24381	33c5e743	24381	77876d7b
+557	     \02\03His Grace
+457c	Grace, Duke Dunan.     
+4a92	Grace... I don't think     
+533d	Grace?!     
+594f	Grace?!     
+@	data/scenario/0/t4240.bin	3304	79e48d08	3314	8a1cbebc
+cb4	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\00Special Ops Soldier
+@	data/scenario/0/t4241.bin	11978	a955106a	11981	19621865
+2e6d	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\00Agate\00Tita\00Professor Russell\00Royal Guardsman\00Elevator
+@	data/scenario/0/t4250.bin	17792	521ac300	17786	dd782e53
+6ef	in and his team, 
+1081	in, but 
+2137	Grace?     
+223b	     \02\03I want you to go to His Grace
+3342	in... 
+4546	Royal Guardsman\00Royal Guardsman\00Special Ops Soldier\00
+@	data/scenario/0/t4251.bin	19642	bb1b7da8	19650	74475c72
+1f20	Grace is really late.     
+219f	Grace,     
+2a70	 \02\03#220FAnd what of you...Zin
+2f6b	Grace...     
+3a85	Grace at his word?     
+3e15	Grace.     
+4355	Grace have an equal     
+4659	in...? 
+4bff	Factory Chief Murdock\00Lila\00Mayor Maybelle\00Sorella\00Nage\00Primrose\00Ekle
+4cba	 \00 \00 \00 
+@	data/scenario/0/t4253.bin	2706	9be3008a	2710	fb5bcde9
+964	in the Immovable]! 
+a7f	1st Lieutenant Schwarz
+@	data/scenario/0/t4261.bin	27703	8d216375	27703	fc047725
+448c	i
+4548	i
+4605	i
+4ba6	Grace?!     
+4c2e	Grace... Your flirtations,     
+4dd8	Grace!     
+4f04	Grace.     
+53ae	     \02\03His Grace
+6b7c	Chief Murdock\00Colonel Richard\00Duke Dunan\00Butler Phillip\00Scherazard\00Revol\00Nage\00Tita\00Russell\00Tarot\00Tarot\00Tarot\00Tarot\00Tarot\00Tarot\00Tarot\00Agate\00Zin
+@	data/scenario/0/t4262.bin	28108	32f9a1fb	28301	c88770fb
+e6f	\03\b80\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+30b5	\03\cbm[\fe\00Castle Blueprints... The\01Sept-Terrions... Chronicles\01of the Hundred Days War...\02\00\03\c1\0e\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+41fb	in. 
+4248	in? 
+5a0c	 \02\03Zin
+5c4d	in. 
+5f6c	in produced a letter from his pocket 
+60a5	in Vathek, 
+614e	jaegers     
+6dab	in\00Libra\00Primrose\00Agate\00Olivier\00[\0a\00#610FEstelle, tomorrow we're planning to\01take the first airship to Bose.\02\03#611FIf you have a chance, please\01come by and visit us again.\02\03We can have another chat over\01dinner at Anterose.\02\00\03s1
+@	data/scenario/0/t4270.bin	27082	c4fade36	27093	e4797099
+6b5	     \02\03His Grace
+533b	Grace, Duke Dunan.     
+57ff	Grace... I don't think     
+5e63	Grace?!     
+6469	Grace?!     
+69ae	1st Lieutenant Schwarz\00Head Maid Hilda
+@	data/scenario/0/t4280.bin	3120	1f29a614	3123	00695b71
+bf5	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\00Special Ops Soldier
+@	data/scenario/0/t4281.bin	10073	5cd4cb08	10076	abf9bf43
+26fc	1st Lieutenant Schwarz\00Joshua\00Olivier\00Zin\00Agate\00Tita\00Professor Russell\00Royal Guardsman\00Elevator
+@	data/scenario/0/t4300.bin	7402	933f1f4a	7415	78fedbcf
+1b7b	Chief Warrant Officer\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier
+1c8d	Military K-9\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Kloe\00Scherazard\00Olivier\00Nial
+@	data/scenario/0/t4310.bin	20212	1f9fadc1	20216	a3a10cc5
+4dc7	1st Lieutenant Schwarz\00Scherazard\00Olivier\00Carna\00Anelace\00Grant\00Kurt\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Elder Noblewoman\00Middle-Aged Nobleman\00Noble Girl\00Noble Boy\00Middle-Aged Noblewoman\00Elder Nobleman\00Noble Child\00Scholar 2\00Butler\00Boy From Town\00 
+@	data/scenario/0/t4311.bin	12663	d07ab479	12667	2bbd1b31
+315f	1st Lieutenant Schwarz\00Sieg
+@	data/scenario/0/t4312.bin	17527	b46f8036	17531	3d29567e
+43d8	1st Lieutenant Schwarz\00Scherazard\00Olivier\00Carna\00Anelace\00Grant\00Kurt\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman
+@	data/scenario/0/t4313.bin	9733	3c30e231	9741	e1a49c07
+2564	Chamberlain Fate\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Kloe\00Olivier\00Scherazard\001st Lieutenant Schwarz\00Sieg
+@	data/text/t_book02._dt	25441	89deb019	25441	d815f1bc
+3144	in Vathek of the 
+@	data/text/t_book03._dt	10560	dfa7d0a1	10560	6f8910fd
+23e	for
+@	data/text/t_item2._dt	44122	732bd7a0	44186	12828672
+13bf	for
+1462	for
+1512	for
+8ff2	Z\ac
+9002	Savory Pinion\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+a209	\02\90\1a\a2\00\00\00\00\00\00\00\00\00\00\00\00
+ac5a	A key borrowed from Mrs. Mao to the pump shed in Elmo\5cnVillage.
+@	data/text/t_name._dt	4555	18237c39	4555	856d64b5
+201	in\00
+1159	in\00
+@	data/text/t_quest._dt	65025	9bf888f3	65418	844c5525
+13bc	\c6\ee
+13f2	\81\9aBorrowed the key from Mrs. Mao.\01\81@The pump shed is just up the\01\81@slope to the north of the square.\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+15da	CWO Ashton\01[Pay]        500 Mira\01[Difficulty] Low\01\01\81@The soldiers stationed at\01\81@the Verte Bridge are set to\01\81@undergo special training,\01\81@and we're looking for a few\01\81@good men (or women) to play\01\81@the parts of enemy soldiers.\01\01\81@If you're up to the task,\01\81@contact CWO Ashton at\01\81@the Verte Checkpoint on the\01\81@west end of the main road.\00\00\00\00\00\00\00\00\00\00
+5762	CWO Hahn\01[Pay]        1000 Mira\01[Difficulty] Medium\01\01\81@There's an annoying traveler \01\81@causing problems for every-\01\81@one around him at Air-\01\81@Letten, and I'm looking\01\81@for somebody who can resolve\01\81@this problem amicably.\01\01\81@Please come ASAP, directly\01\81@to Air-Letten at the east\01\81@end of the Aurian Causeway.\00\00\00\00\00
+aef9	\f2\13
+af09	\0e\b1
+b110	Met with Tita at the pump shed.\01\81@Let's report back to Mrs. Mao.\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+b2fc	\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+caa5	in, who's competing alone,\01\81@victory may be possible...\00
+caf4	in. He\01\81@supposedly frequents the Calvard\01\81@Embassy and the bar by the guild.\00
+cb84	in wasn't at the bar. But we\01\81@did run into Olivier there!\00
+cbde	in\01\81@heading out for extra training.\00
+cc20	in\01\81@along the Erbe Scenic Route.\00\00\81\9aZin worked with us to rescue a\01\81@nun being attacked by monsters!\00\00\81\9aZin let us join his team to\01\81@compete in the competition. And\01\81@somehow, Olivier wound up on our\01\81@team, too...\00
+cded	in and Olivier to\01\81@compete in the competition.\01\01\81@We'll need to win in order\01\81@to gain audience with Her\01\81@Majesty, the Queen.\00
+ee9c	\01\fe
+eecf	Father Divine\01[Pay] 250 Mira\01[Difficulty] High\01\01\81@I am searching for a flower\01\81@known as a Bear Claw, and a\01\81@Savory Pinion. The former is\01\81@native to the forest of\01\81@Mistwald south of Rolent,\01\81@and the latter comes from\01\81@insect-like monsters.\01\01\81@Anyone who finds these items,\01\81@please come see me at the\01\81@Rolent Chapel.\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+fe01	[Client]  Bracer Guild\01[Pay]     ???? Mira\01[Details] Urgent request\01\01\81@By rescuing Her Majesty, the\01\81@coup d'etat plot has been\01\81@thwarted. But that seems to\01\81@have been little more than a\01\81@stepping stone in this rocky\01\81@scheme. The Aureole, one of\01\81@the mythical Sept-Terrions\01\81@sealed away beneath Grancel\01\81@Castle, was Col. Richard's\01\81@true goal. He seeks to\01\81@resurrect it in this era...
+@	data/text/t_shop._dt	6424	064bb388	6490	00d2543e
+639	!\08\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+74c	heml
+81f	D\19Paul & Elke's Outlet
+949	.\19\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+a6a	\18\19\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1771	Payt
+17ee	Payt
+1918	O'Neil Duty-Free Shop\00O'Neil Duty-Free Shop\00O'Neil Duty-Free Shop
+@	data/text/t_town._dt	5595	1e5c69db	5618	f08a7bea
+98	\dc\15
+15db	\01O'Neil Duty-Free Shop
+=	e1df5465	62c7f3d1
+=	7fc13c05	889199cf
+=	c7973b0c	3cd8fa1d
+=	73c1c0e5	bad81530
+=	861d4455	c378a486
+=	f10d9208	62873135
+=	bfd0375d	b6b14d6c
+=	e74acf99	e026e1b6
+=	1847d877	4e752cb6
+=	d3cfeced	84e16fe9
+=	bc3e38d2	8bb4eb7d
+=	c7a33455	9a7e0e3a
+=	265d0773	27ad331e
+=	c5d26f0f	8cb8322b
+=	eec26ac7	e98d28cb
+=	68a9dbe5	a169b1b9
+=	8a6116ce	5fee2e27
+=	6d37e67a	fdf4d629
+=	0f573b32	636d0941
+=	8eea3dbe	3e70436b
+=	730bb928	0bfa7884
+=	3648c9ee	2cdab502
+=	74f9bfd9	c4f3a3e9
+=	7351602a	41473038
+=	d495b915	d354d806
+=	f12bf0b0	19038ab1
+=	33a1b105	cd132120
+=	b2d06fa8	e2b04030
+=	dc9395c4	9801c44d
+=	b034648c	26f682b6
+=	0d353fb3	8b88a7cb
+=	d8b63af0	e61b7018
+=	dd10234a	0a758ad2
+=	61539006	20e6a890
+=	b83b2d9b	7e4feafd
+=	4d261286	2b3d0294
+=	9e52ef5b	25c001a6
+=	f9cdb455	111306e0
+=	3d1fa3e3	2cedc928
+=	4f5d1b8a	96e9bca5
+=	1acbc1d6	8d74a9f0
+=	62f0f96d	a2915e87
+=	4147a16a	ba71eb7a
+=	2f5222c6	607d3650
+=	b104e374	ce0301f6
+=	b4987553	f141d159
+=	22d47e99	a3e351c9
+=	67ad26b2	23409d26
+=	19a6d600	33abc6b2
+=	69e37add	5b7aab55
+=	3356c0ef	a75be5e3
+=	46ec6a01	5412bcff
+=	81089be0	3960cf52
+=	e63e104a	1618aaf8
+=	34b995ba	b3228839
+=	493520b0	1b811c1b
+=	8c3b2445	f1772f68
+=	d7ab764a	b6c601d7
+=	8a783b5c	45e10d77
+=	dedce7a3	179b0692
+=	656b1c15	14008330
+=	926a2489	5a9474a8
+=	604553e0	458c8447
+=	21a77709	57973ee4
+=	9bfdf956	f69b9515
+=	a0de2ca6	61422941
+=	a71a2a15	48b750ae
+=	7a661d13	66ca0136
+=	91342ced	e57c61f8
+=	bd1a7dfc	777c02f1
+=	89cc905b	a6c785cb
+=	fb006e8d	144e16c8
+=	7b1b77fc	83fc2e95
+=	9365924b	7998db9c
+=	cd0216ef	53b2724c
+=	a7909f34	67df917d
+=	34f17d05	d389c1e2
+=	04d6ca74	606e17ff
+=	e6aa3b4d	365a8f28
+=	a57b0ed6	84e0e74b
+=	ce4f817b	e4c77be0
+=	5299bdb6	12feaed3
+=	ac7ce10c	3ad37819
+=	fefadfe2	b822fdc3
+=	c7eb7e18	075a27e9
+=	398b3738	f4fe8cf1
+=	3898ef52	548f6005
+=	14f891fb	5934dda2
+=	378cfea9	8e09b25e
+=	d159f8b0	ffcf84f9
+=	5726fb5c	f42400a9
+=	bc443d91	91e78f41
+=	414fb9a1	9a382d78
+=	7e328a80	b2a91315
+=	3c3ace64	e0fd1495
+=	371c15ac	5fb4747d
+=	2990ebca	03a4e12b
+=	e50a6d18	38e86e6b
+=	f8b9736d	23413b0c
+=	f924b04b	a792eca6
+=	324015bb	7e61707c
+=	97f0159d	2e2de5be
+=	cc0a101c	37a13e35
+=	6b2d0aa2	0d0a85dd
+=	143466ed	380d5d14
+=	351843e0	dbe57ccd
+=	942450d1	b400ff66
+=	8fbd6a5a	40a3a785
+=	1edaeded	c44fe83e
+=	2fb3497d	055f7798
+=	09c10a28	afcc0be7
+=	b52336ba	d97b15a9
+=	ab86df78	fc450811
+=	6a835874	2fe3e959
+=	7dd45e26	9cb65f77
+=	68641234	af2da23f
+=	c254f313	381a0ea1
+=	49353335	3791fe63
+=	ce499ff7	9804b265
+=	f29c4a4b	b5892f43
+=	27cd0219	69b73a08
+=	5db1b7bd	a13fe1ca
+=	4b8f6486	e4630b8f
+=	f1564ca4	935f8845
+=	566e0ae0	3c7e0a13
+=	af7440cb	94fb89ec
+=	6f9bf7e0	80d0469d
+=	29ec1c9a	1407e617
+=	54951479	4276f140
+=	6ce772b0	5364fc49
+=	d1a884f6	920f9c7b
+=	6df7862e	881a0a33
+=	6accd14a	9b396cf3
+=	bd42cbdb	3e45736a
+=	906b2914	9e8075f1
+=	a8c93899	636e66b4
+=	2a289309	dd950060
+=	7958707d	7f6be7bc
+=	7780b299	bf858734
+=	61b17a62	fd567901
+=	8411d26b	af696de8
+=	52ced344	965e7c95
+=	9e10f6b8	8238c277
+=	1c34720b	364bf774
+=	2980beda	4c2004ed
+=	3cfac85f	0d97b2cc
+=	d034f954	f191b239
+=	7aca1fe7	bd57685a
+=	346dd0d5	c60216b4
+=	b07ad46d	dadb7f50
+=	5ef87792	be4cdcbf
+=	d7ee42ff	25a33b22
+=	7a3111b2	dfe268e3
+=	fa0b4b5d	24a8a403
+=	2cb81032	fd40cfd7
+=	ca8ba9b4	d5fa92b9
+=	1b732c16	b6bd67e0
+=	1e911604	eae80736
+=	e7240ed7	41f98df6
+=	a5a60479	9a22ef8c
+=	d211757f	037326c6
+=	9cb4d368	06375abb
+=	c6f7d318	a0889bef
+=	0351ac2a	dee5f54f
+=	af044475	45dff698
+=	107d1823	ccea3a5f
+=	c45ffb30	635c6385
+=	c0ac325b	271a54f6
+=	68daece9	df207393
+=	2e0595da	be86d044
+=	14329205	ff05df67
+=	baab6889	dcbaba7c
+=	3e73ce3e	34dd2727
+=	5aa983b5	d0f1903f
+=	783e8bfc	173931e4
+=	d49e050c	3ab97a90
+=	b9c95e86	18fcb515
+=	727071b4	f897496a
+=	0128029f	60dbe59d
+=	246b8398	84b08579
+=	dbc49245	0de52453
+=	b2942a4a	d1ddf892
+=	4376507a	581b31de
+=	ddad6a85	3771ff71
+=	42fbc1d2	0f870cbe
+=	8f0a0d81	c19b3452
+=	16fb3ae0	48be7fbb
+=	8b5596b9	8db51ee5
+=	322b97a7	0494336c
+=	748a3266	0e0d7ade
+=	4e44c2eb	069b1a11
+=	595ea7cb	187a8f19
+=	32a326ec	ff9c7f52
+=	97e89e7d	17e797d9
+=	a438d315	db1d83e6
+=	31ad9c16	c8532a73
+=	f5213d1c	5e98000d
+=	f26244b5	fecafa72
+=	7e3d811a	005d123f
+=	8dcef5b2	b2ddeade
+=	e3e636fc	c2b47ef0
+=	7d327402	37c35946
+=	1ed30106	7a0d5478
+=	28f5a306	6feab278
+=	ca950d11	9563d9d2
+=	8bd37fac	9f7385c3
+=	3b132842	24619826
+=	d2881bb8	e8d048c4
+=	13850803	8f15e86c
+=	4ce94185	b1950465
+=	20feb9fc	e7d4698a
+=	4b7aa9bb	ceed629a
+=	c66ec84a	c9a0ea98
+=	4ed92c89	693b2973
+=	26efcb0a	b77c7f90
+=	c0d1c01d	3a7e4bcd
+=	246ebc6a	033876a9
+=	1ff05c8d	612f7681
+=	50cbff2d	5e050831
+=	20f5ccdd	ffcb7269
+=	918301a3	5ae1c25d
+=	c724370f	b6926995
+=	f7fd0ffa	e48fc40a
+=	1e5a4a87	12a92459
+=	ccdcf17f	47776db3
+=	c02e283c	a69d0345
+=	a9b0b11b	5f5658a0
+=	9771c6bb	5c1b4c2c
+=	a5615986	59f45627
+=	fff0a848	25ed458e
+=	1cc48ee7	fae943ab
+=	1dc1d69d	c2323189
+=	738e45b7	46bbb21f

@@ -30,12 +30,12 @@ add_library(lzma STATIC ${LZMA}/7zAlloc.c ${LZMA}/7zArcIn.c ${LZMA}/7zBuf.c ${LZ
   ${LZMA}/7zStream.c ${LZMA}/Bcj2.c ${LZMA}/Bra.c ${LZMA}/Bra86.c ${LZMA}/CpuArch.c ${LZMA}/Delta.c ${LZMA}/Lzma2Dec.c ${LZMA}/LzmaDec.c)
 target_include_directories(lzma PUBLIC ${LZMA})
 
-add_library(core STATIC src/util.cpp src/iso.cpp src/audio.cpp src/decrypt.cpp src/icon.cpp src/build.cpp src/steam.cpp src/voices.cpp src/download.cpp
+add_library(core STATIC src/util.cpp src/iso.cpp src/falcom.cpp src/terms.cpp src/audio.cpp src/decrypt.cpp src/icon.cpp src/build.cpp src/steam.cpp src/voices.cpp src/download.cpp
   src/resources.S ${ROOT}/third_party/stb/stb_vorbis.c)
 target_include_directories(core PUBLIC src PRIVATE ${ROOT}/third_party/stb)
 set_source_files_properties(src/resources.S PROPERTIES
-  COMPILE_DEFINITIONS "FC_LINES=${GAME}/lines.tsv;FC_BATTLE=${GAME}/battle_voices.txt;FC_EBOOT=${GAME}/eboot.patch"
-  OBJECT_DEPENDS "${GAME}/lines.tsv;${GAME}/battle_voices.txt;${GAME}/eboot.patch")
+  COMPILE_DEFINITIONS "FC_LINES=${GAME}/lines.tsv;FC_BATTLE=${GAME}/battle_voices.txt;FC_EBOOT=${GAME}/eboot.patch;FC_TERMS=${GAME}/terms.tsv"
+  OBJECT_DEPENDS "${GAME}/lines.tsv;${GAME}/battle_voices.txt;${GAME}/eboot.patch;${GAME}/terms.tsv")
 target_compile_options(core PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall>)
 set_source_files_properties(src/icon.cpp PROPERTIES COMPILE_OPTIONS -Wno-unused-function)
 find_package(Threads REQUIRED)

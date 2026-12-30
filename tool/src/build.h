@@ -7,6 +7,7 @@ struct Options {
     fs::path voices;       // PC voice mod folder, or its voice archive (fc.7z). Empty = download the archive
     fs::path downloads;    // folder for downloads, also searched for ED6_DT1A.dir and .dat (battle voices)
     fs::path output;       // new disc image
+    bool newTerms = true;  // names and terms of the PC release (Zin, Sept-Terrion...) instead of the first PSP ones
     int threads = 0;       // 0 = one per processor
 };
 

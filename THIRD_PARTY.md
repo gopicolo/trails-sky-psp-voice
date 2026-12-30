@@ -15,6 +15,8 @@ The project is distributed under the GNU GPL v3. It includes or uses the followi
 
 `lines.tsv` holds script names, positions, checksums and voice numbers. It has no game text.
 
+`terms.tsv` holds the lines of dialogue and the table entries where a name or a term changes, with the wording of the PC release for those words. That text belongs to its owners.
+
 `eboot.patch` holds only the compiled code of this project and instructions to copy the rest from the user's own disc.
 
 ## Not included

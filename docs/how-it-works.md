@@ -9,7 +9,7 @@ The game shows dialogue through three script commands: ChrTalk, NpcTalk and Talk
 1. the text, up to its final zero, including the parameter byte that follows code `0x07` (color);
 2. the position of the command in its script, two bytes, low byte first.
 
-That key is looked up in a table inside `voice.pak`. Scripts stay untouched, so the same method works with other text by building another table.
+That key is looked up in a table inside `voice.pak`. The same method works with other text by building another table.
 
 ## Hooks
 
@@ -48,6 +48,18 @@ Voices are ATRAC3 LP4 (66 kbit/s, 44.1 kHz) in RIFF files. The sample count in t
 Battle voices are VAG files, found loose in `data/se`, inside the `.bcc` packs of `data/battle2`, and inside the packs stored in its `.bcm` maps. The tool replaces the 357 voices that differ between the languages and rebuilds the packs around them.
 
 The recordings come from `ED6_DT1A`, the battle voice archive of the PC mod, whose file numbers match those of the PSP. They are resampled to 22.05 kHz. A `.bcc` pack has the file count four times, then `{name[16], offset, size, 0, 0}` for each file, then the files. Three of Joshua's entries (`ed6t1067` to `ed6t1069`) are empty in both the PC and US versions.
+
+## Names and terms
+
+[`games/fc/terms.tsv`](../games/fc/terms.tsv) lists the changes to 142 scripts and 7 text tables, with a checksum of each file before and after. It was made by comparing every line with the same line of the PC release and replacing only names, titles, ranks and misspelled words.
+
+- A shorter text is filled with spaces up to its old length, so nothing else in the script moves.
+- A longer text does not fit in its place. The dialogue command moves to an unused space or to the end of the script, followed by a jump back, and a jump takes its old place.
+- The lines that change have a new key. The list has the old and new keys, and the tool adds the new ones to the table of `voice.pak`.
+
+The game does not read these files from where they appear to be. Scripts come from the `.ccm` entry of each `data/map3` map, and tables from `data/first.dat` and the `joutyum.dat` pack inside it. The tool changes the loose files and the copies. `tool/src/falcom.cpp` has the container and compression formats.
+
+Memory is tight in Grancel's East Block: the scripts of `t4101.map` take 174,222 bytes unpacked in the original, and 179,063 made the game stop. They must not grow. With the current list they are 3 bytes smaller, and no other map grows by more than 390 bytes.
 
 ## Disc image
 

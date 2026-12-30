@@ -2,7 +2,7 @@
 
 Japanese voice acting for the English PSP version of **The Legend of Heroes: Trails in the Sky**.
 
-Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the same ones used by the PC voice mod, and battles use the Japanese battle voices of the PC mod. The English text is unchanged.
+Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the same ones used by the PC voice mod, and battles use the Japanese battle voices of the PC mod. The English text can also be brought closer to the later PC release.
 
 | Game | Disc | Status |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the 
 | Trails in the Sky SC | | Planned |
 | Trails in the Sky the 3rd | | Planned |
 
-This repository has no game data and no audio. The program builds the voiced ISO on your computer from your own copy of the game.
+This repository has no audio and no game files, only the few lines of text that it corrects. The program builds the voiced ISO on your computer from your own copy of the game.
 
 ![The program window](docs/images/window.png)
 
@@ -45,6 +45,22 @@ Without it the game runs with no story voices. This has **not been tested on rea
 
 **PSP-1000:** not supported, because it does not have the additional memory.
 
+## Names and terms
+
+XSEED's PSP translation came first, and some names changed in the later PC release and the rest of the series. The program can use the newer ones, and does so unless you clear *Use the names of the PC version*:
+
+| PSP | PC |
+| --- | --- |
+| Zane | Zin |
+| Septillion | Sept-Terrion |
+| His Excellency (Duke Dunan) | His Grace |
+| Matilda | Mrs. Mao |
+| Karen | Karin |
+| Grand Chevalier | Divine Blade |
+| full bracer | senior bracer |
+
+It covers dialogue, name plates, quests, items and shops, and also includes military ranks, a few place names and some spelling mistakes. Sentences that were rewritten for the PC keep their PSP version.
+
 ## What is voiced
 
 22,908 lines have a voice, across the prologue and all chapters. Lines that were not voiced in *Evolution* stay silent.
@@ -59,7 +75,7 @@ https://github.com/user-attachments/assets/ff8336ae-42a1-4bc2-bc88-d72a874c794b
 
 ## How it works
 
-The game's scripts are not modified. A small piece of code added to the game program recognises each line when its window opens and plays the matching recording from `PSP_GAME/USRDIR/voice.pak`. See [How it works](docs/how-it-works.md) and [Building from source](docs/building.md).
+A small piece of code added to the game program recognises each line when its window opens and plays the matching recording from `PSP_GAME/USRDIR/voice.pak`. See [How it works](docs/how-it-works.md) and [Building from source](docs/building.md).
 
 ## Credits
 
