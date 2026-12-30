@@ -6,7 +6,7 @@ Story dialogue plays the voices of *Sora no Kiseki FC Evolution* (PS Vita), the 
 
 | Game | Disc | Status |
 | --- | --- | --- |
-| Trails in the Sky FC | `ULUS10540` | Beta |
+| Trails in the Sky FC | `ULUS10540` | Working |
 | Trails in the Sky SC | | Planned |
 | Trails in the Sky the 3rd | | Planned |
 
