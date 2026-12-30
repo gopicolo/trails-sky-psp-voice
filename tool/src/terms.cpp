@@ -107,9 +107,10 @@ void applyTerms(Iso& iso, const Terms& terms, const Progress& progress) {
     }
 }
 
-void applyTermsToProgram(Bytes& eboot) {
+bool applyTermsToProgram(Bytes& eboot) {
     static const char old[] = "Zane\0\0\0\0Estelle";
     const auto at = std::search(eboot.begin(), eboot.end(), old, old + sizeof old);
-    if (at == eboot.end()) throw Error("Internal error: bad term list.");
+    if (at == eboot.end()) return false;
     memcpy(&*at, "Zin\0", 4);
+    return true;
 }

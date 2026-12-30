@@ -12,4 +12,4 @@ struct Terms {
 
 Terms loadTerms();
 void applyTerms(Iso& iso, const Terms& terms, const Progress& progress);
-void applyTermsToProgram(Bytes& eboot);
+bool applyTermsToProgram(Bytes& eboot);          // false when the program does not have the old name

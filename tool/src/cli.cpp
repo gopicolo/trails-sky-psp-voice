@@ -10,8 +10,9 @@ static void save(const fs::path& p, const Bytes& b) { File f(p, "wb"); f.write(0
 int main(int argc, char** argv) {
     try {
         const std::string mode = argc > 1 ? argv[1] : "";
-        if (mode == "build" && (argc == 6 || (argc == 7 && !strcmp(argv[6], "--old-terms")))) {
-            Options o; o.newTerms = argc == 6; o.iso = argv[2]; o.voices = argv[3]; o.downloads = argv[4]; o.output = argv[5];
+        if ((mode == "update" && argc == 4) || (mode == "build" && (argc == 6 || (argc == 7 && !strcmp(argv[6], "--old-terms"))))) {
+            Options o; o.newTerms = argc != 7; o.iso = argv[2]; o.output = argv[argc == 4 ? 3 : 5];
+            if (argc > 4) { o.voices = argv[3]; o.downloads = argv[4]; }
             int last = -1; std::string stage;
             const Report r = build(o, [&](const std::string& s, double f) {
                 const int p = int(f * 100);
@@ -26,6 +27,7 @@ int main(int argc, char** argv) {
         fprintf(stderr,
                 "usage:\n"
                 "  trails-voice-cli build <US.iso> <PC game folder or fc.7z> <folder with ED6_DT1A> <output.iso> [--old-terms]\n"
+                "  trails-voice-cli update <voiced.iso> <output.iso>  add the names of the PC version to a finished image\n"
                 "  trails-voice-cli eboot <US.iso> <output.elf>      decrypted game program, to rebuild games/fc/eboot.patch\n"
                 "  trails-voice-cli at3 <in.ogg> <out.at3>\n");
         return 2;

@@ -347,6 +347,89 @@ static void copyFile(const fs::path& from, const fs::path& to, const Progress& p
     out.flush();
 }
 
+static bool hasVoices(Iso& iso) {
+    try { iso.find(std::string("PSP_GAME/USRDIR/") + kPak); return true; } catch (const Error&) { return false; }
+}
+
+// Add keys to the line table of a finished voice.pak. The voices move forward when the table needs more room.
+static uint64_t extendPak(File& out, uint64_t outBase, File& in, uint64_t inBase, uint64_t size, const Terms& terms, Report& report, const Progress& progress) {
+    Bytes head(kSector);
+    in.read(inBase, head.data(), head.size());
+    const uint32_t voices = rd32(&head[4]), count = rd32(&head[8]), items = rd32(&head[12]), oldBytes = rd32(&head[16]);
+    if (rd32(&head[0]) != 0x4B50565A || rd32(&head[20]) != 2 || 8 * uint64_t(count) + 8 * (uint64_t(voices) + 1) + 2 * uint64_t(items) > oldBytes || oldBytes > 4 << 20)
+        throw Error("The voices in this disc image come from another version of the program. Use the original US image.");
+    Bytes old(oldBytes);
+    in.read(inBase + kSector, old.data(), old.size());
+    std::map<uint32_t, uint32_t> table;
+    for (uint32_t i = 0; i < count; i++) table[rd32(&old[8 * size_t(i)])] = rd32(&old[8 * size_t(i) + 4]);
+    const auto original = table;
+    for (const auto& [from, to] : terms.keys) { const auto t = original.find(from); if (t != original.end()) table[to] = t->second; }
+    report.lines = original.size(); report.voices = voices;
+
+    const uint32_t bytes = uint32_t((8 * table.size() + 8 * (size_t(voices) + 1) + 2 * size_t(items) + 63) / 64 * 64);
+    const uint32_t first = 1 + (bytes + kSector - 1) / kSector, oldFirst = 1 + (oldBytes + kSector - 1) / kSector, shift = first - oldFirst;
+    Bytes index((first - 1) * size_t(kSector));
+    uint8_t* p = index.data();
+    for (auto& [key, item] : table) { wr32(p, key); wr32(p + 4, item); p += 8; }
+    for (uint32_t i = 0; i <= voices; i++, p += 8) {
+        const uint8_t* v = &old[8 * (size_t(count) + i)];
+        wr32(p, i ? rd32(v) + shift : 0); wr32(p + 4, rd32(v + 4));
+    }
+    memcpy(p, &old[8 * (size_t(count) + voices + 1)], 2 * size_t(items));
+    wr32(&head[8], uint32_t(table.size())); wr32(&head[16], bytes);
+    out.write(outBase, head.data(), head.size());
+    out.write(outBase + kSector, index.data(), index.size());
+    const uint64_t body = size - uint64_t(oldFirst) * kSector;
+    Bytes b(4 << 20);
+    for (uint64_t o = 0; o < body;) {
+        const size_t n = size_t(std::min<uint64_t>(b.size(), body - o));
+        in.read(inBase + uint64_t(oldFirst) * kSector + o, b.data(), n);
+        out.write(outBase + uint64_t(first) * kSector + o, b.data(), n);
+        o += n;
+        if (!progress("voices", double(o) / double(body))) throw Cancelled();
+    }
+    return uint64_t(first) * kSector + body;
+}
+
+// An image that already has the voices only needs the new names, so nothing is downloaded or converted.
+static Report update(const Options& opt, const Progress& progress) {
+    Report report;
+    const std::string pak = std::string("PSP_GAME/USRDIR/") + kPak, program = "PSP_GAME/SYSDIR/EBOOT.BIN", icon = "PSP_GAME/ICON0.PNG";
+    const Terms terms = loadTerms();
+    std::error_code ec;
+    Iso source(opt.iso, false);
+    if (!opt.newTerms) throw Error("This disc image already has the voices.");
+    Bytes eboot = source.read(program);
+    const Bytes picture = source.read(icon);
+    if (!applyTermsToProgram(eboot)) throw Error("This disc image already has the voices and the names of the PC version.");
+    // The images of this program have the voices, then the game program and the icon, which make room for a longer table.
+    const Iso::Entry voices = source.find(pak);
+    if (source.find(program).sector != voices.sector + (voices.size + kSector - 1) / kSector) throw Error("This disc image was changed after it got the voices. Use the original US image.");
+    const auto space = fs::space(fs::absolute(opt.output).parent_path(), ec);
+    if (!ec && space.available < fs::file_size(opt.iso) + (16ull << 20)) throw Error("There is not enough free disk space. The new image needs about 2.4 GB.");
+    const fs::path temp = fs::path(opt.output).concat(".part");
+    try {
+        copyFile(opt.iso, temp, progress);
+        Iso iso(temp, true);
+        applyTerms(iso, terms, progress);
+        {
+            File in(opt.iso, "rb");
+            iso.rewrite(pak, [&](File& f, uint64_t base) { return extendPak(f, base, in, uint64_t(voices.sector) * kSector, voices.size, terms, report, progress); });
+        }
+        // These two come after the voices, which now take their place.
+        iso.moveToEnd(program, eboot);
+        iso.moveToEnd(icon, picture);
+        iso.finish();
+    } catch (...) {
+        fs::remove(temp, ec);
+        throw;
+    }
+    fs::rename(temp, opt.output, ec);
+    if (ec) { fs::remove(opt.output, ec); fs::rename(temp, opt.output); }
+    progress("done", 1);
+    return report;
+}
+
 Report build(const Options& opt, const Progress& progress) {
     Report report;
     std::error_code ec;
@@ -366,6 +449,7 @@ Report build(const Options& opt, const Progress& progress) {
     {
         Iso source(opt.iso, false);
         if (discId(source) != kDisc) throw Error("This is not the US version of Trails in the Sky FC (ULUS10540).");
+        if (hasVoices(source)) return update(opt, progress);
         eboot = patchEboot(decryptEboot(source.read("PSP_GAME/SYSDIR/EBOOT.BIN")));
         if (opt.newTerms) applyTermsToProgram(eboot);
     }

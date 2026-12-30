@@ -3,6 +3,7 @@
 ## 0.2.0
 
 - Option to use the names and terms of the later PC release (Zin, Sept-Terrion, Mrs. Mao...) in dialogue, name plates, quests, items and shops. It is on by default.
+- An ISO made with 0.1.0-beta.1 can be updated without downloading or converting the voices again.
 
 ## 0.1.0-beta.1 - 2026-12-28
 

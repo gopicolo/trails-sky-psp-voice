@@ -30,6 +30,8 @@ You do not need the PC version of the game. If it is installed with the voice mo
 
 Your original ISO is never changed.
 
+If you already have a voiced ISO from an earlier version, choose it instead of the US one. Its voices are kept, so the program only updates the names, with no download, in a few minutes.
+
 If the download is slow, get the files by hand: `fc.7z` from the Voice Files link in the [Falcom Mod Compendium](https://github.com/Red-BY/FalcomModCompendium) and `ED6_DT1A.dat` and `ED6_DT1A.dir` from the battle voices page. Put them next to the program.
 
 ## Compatibility

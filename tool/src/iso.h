@@ -26,6 +26,10 @@ public:
     // Append a new file to a directory. `write` receives the byte offset where the data goes and returns its size.
     void append(const std::string& directory, const std::string& name, const std::function<uint64_t(File&, uint64_t)>& write);
 
+    // Write a file again from the sector where it starts. It must have room there, or only files that are moved after this.
+    void rewrite(const std::string& path, const std::function<uint64_t(File&, uint64_t)>& write);
+    void moveToEnd(const std::string& path, const Bytes& data);
+
     void finish();                                                   // write the tables and the volume size
     static constexpr uint32_t kSector = 2048;
 

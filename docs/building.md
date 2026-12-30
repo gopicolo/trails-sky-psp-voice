@@ -32,7 +32,7 @@ The result is `TrailsVoice.exe`, with the window, and `trails-voice-cli`:
 trails-voice-cli build US.iso fc.7z "folder with ED6_DT1A" output.iso
 ```
 
-`fc.7z` and the two `ED6_DT1A` files are the voices of the PC mod; a PC game folder with the mod installed also works in place of `fc.7z`. The command line version does not download them. Add `--old-terms` at the end to keep the names of the PSP version.
+`fc.7z` and the two `ED6_DT1A` files are the voices of the PC mod; a PC game folder with the mod installed also works in place of `fc.7z`. The command line version does not download them. Add `--old-terms` at the end to keep the names of the PSP version. `trails-voice-cli update voiced.iso output.iso` changes the names in a finished image.
 
 ## The PSP code
 

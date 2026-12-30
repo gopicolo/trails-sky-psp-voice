@@ -143,6 +143,22 @@ void Iso::append(const std::string& directory, const std::string& name, const st
     setRecord(uint64_t(dir.sector) * kSector + o, sector, uint32_t(size));
 }
 
+void Iso::rewrite(const std::string& path, const std::function<uint64_t(File&, uint64_t)>& write) {
+    const Entry e = find(path);
+    const uint64_t base = uint64_t(e.sector) * kSector, size = write(f_, base);
+    if (size > UINT32_MAX) throw Error("The voice file is too large.");
+    setRecord(e.record, e.sector, uint32_t(size));
+}
+
+void Iso::moveToEnd(const std::string& path, const Bytes& data) {
+    const Entry e = find(path);
+    const uint32_t sector = endSector();
+    Bytes padded = data;
+    padded.resize((data.size() + kSector - 1) / kSector * kSector);
+    f_.write(uint64_t(sector) * kSector, padded.data(), padded.size());
+    setRecord(e.record, sector, uint32_t(data.size()));
+}
+
 void Iso::finish() {
     f_.write(uint64_t(lstEntry_.sector) * kSector, lst_.data(), lst_.size());
     const uint64_t size = f_.size();
