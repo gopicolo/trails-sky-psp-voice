@@ -1,6 +1,7 @@
 // Where the dialogue recordings come from: the PC voice mod folder, or its 7z archive.
 #pragma once
 #include "util.h"
+#include <map>
 #include <memory>
 #include <set>
 
@@ -15,6 +16,20 @@ public:
 
 protected:
     std::set<std::string> ids_;
+};
+
+// Voices that were already converted, in one file: "TVC1", then {id[10], u16 0, u32 size, data} one after the other.
+class VoiceCache {
+public:
+    explicit VoiceCache(const fs::path& path);
+    bool has(const std::string& id) const { return places_.count(id); }
+    Bytes read(const std::string& id);
+    void add(const std::string& id, const Bytes& data);
+
+private:
+    std::unique_ptr<File> file_;
+    uint64_t end_ = 4;
+    std::map<std::string, std::pair<uint64_t, uint32_t>> places_;
 };
 
 std::unique_ptr<VoiceSource> openVoices(const fs::path& folderOrArchive);

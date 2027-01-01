@@ -1,0 +1,656 @@
+# Names and terms of the later PC release, applied to the files of the PSP version. See docs/how-it-works.md
+# @	file	size	checksum	new size	new checksum, then its changes: offset	bytes
+# =	old line key	new line key	(the keys of lines.tsv)
+@	data_sc/scenario/c0101.bin	50756	7ca1e540	50804	43ecac32
+3616	in handed over his #337i. 
+3656	in. 
+81c9	\03D\c6\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+c644	[\0c\00So you guys are senior bracers now, huh?\02\00\03\f4\81
+@	data_sc/scenario/c0705.bin	14015	2d949fcb	14017	132747b3
+3669	alancing Clown\00Balancing Clown\00Gospel\00Luciola\00Walter\00Campanella\00\8dg\82\a2\94\f2\8ds\92\f8\00\8dg\82\a2\94\f2\8ds\92\f8\89e
+@	data_sc/scenario/c1603.bin	28649	981c4eee	28649	8e2d92d7
+2876	 \02\03Estelle! Zin
+@	data_sc/scenario/c3100.bin	30127	ef9ee032	30441	d1966ac2
+4d99	\03Ov\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4e54	\03\afu\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+75af	[\0a\00#1120F#6PSchera. I doubt I need to ask it of you,\01but please continue to watch over\01Estelle.\02\03She's a senior bracer now, but she still\01lacks experience.\02\00\03\efN[\0a\00#1120F#6PAgate, I'm sorry to ask it of you,\01but please continue to watch over\01Estelle.\02\03She's a senior bracer now, but she\01still lacks experience.\02\00\03.N
+@	data_sc/scenario/c3108.bin	8472	46842c7f	8475	f1ae4f0f
+2053	onel Cid\00Maintenance Chief Gustav\00Faye\00Mechanic\00Mechanic\00Mechanic\00Mechanic\00Factory Ship\00Factory Ship Shadow\00Arseille Shadow\00Patrol Ship Shadow\00Patrol Ship Shadow\00Patrol Ship Shadow\00Patrol Ship Shadow
+@	data_sc/scenario/c3110.bin	2659	88d29f29	2662	830b1959
+a4a	onel Cid\00Royal Army Officer
+@	data_sc/scenario/c3404.bin	20968	92b402f5	20966	443402fa
+3121	IN?! 
+31e7	IN?! 
+3322	in. 
+3373	 \02\03#251FPerfect. Been a while, Zin
+3f78	in. 
+41d3	 \02\03#555FYou actually know that psycho, Zin
+4242	 \02\03#022FZin
+51ca	in\00Olivier\00Kloe\00Estelle\00Zin\00
+@	data_sc/scenario/c3605_1.bin	17590	e1a07208	17590	043d3933
+711	in. Knew you'd come. 
+7bc	in trained at. 
+8df	in? 
+e42	in. Show me. 
+1822	in. 
+1940	in's fight.) 
+3229	IN!) 
+3c9b	 \02\03#790FEven more so with Zin
+3ead	in. 
+@	data_sc/scenario/c3607.bin	4662	c79344a8	4662	f56fd335
+7e6	in. 
+@	data_sc/scenario/c5100.bin	6705	f8d40c35	6706	849d7fea
+1a26	 - Entrance
+@	data_sc/scenario/c5208.bin	8908	99b0dfdf	8907	09d3af4c
+22a6	in\00Kevin\00Josette\00Quake-Setting Dummy\00
+@	data_sc/scenario/c5308.bin	14918	4990dabd	14920	d687a875
+3a18	alancing Clown\00Balancing Clown\00Targeting Camera
+@	data_sc/scenario/c5309.bin	23960	82a16ecc	23960	2df6674c
+e7f	 \02\03More importantly, kids, ain't Zin
+1243	in would! 
+1fa5	in the match is held 
+21be	in has passed. 
+26f8	in and Walter! 
+3e62	in, but even 
+4082	 \02\03#257F'Zin
+4f10	in! 
+5240	in won. I knew he could. 
+5332	in, well done! 
+5446	in! 
+56c1	 \02\03#1015FOh, more importantly, Zin
+@	data_sc/scenario/c5313.bin	62409	0c2afaef	62408	d5939d77
+b090	in the Immovable...my apologies for 
+f307	in\00Kevin\00Josette\00\83u\83\89\83b\83h\83N\81[\83K\81[\00\83u\83\89\83b\83h\83N\81[\83K\81[\00Dragion\00Dragion\00\93\8a\82\b0\83i\83C\83t\00\93\8a\82\b0\83i\83C\83t\00\93\8a\82\b0\83i\83C\83t\00\83\8c\81[\83\94\83F\82\cc\91\e5\8c\95\00\83^\81[\83Q\83b\83g\97p\83J\83\81\83\89\00\83^\81[\83Q\83b\83g\00\83^\81[\83Q\83b\83g\00Joshua\00\95\aa\90g\00\95\aa\90g\00\95\aa\90g\00\95\aa\90g\00\95\aa\90g\00\95\aa\90g\00
+@	data_sc/scenario/c5315.bin	14641	6bbaf928	14641	25eaa0af
+22e4	in. 
+@	data_sc/scenario/c5405.bin	1993	515c80f1	2074	087ed9c5
+4d5	\03\c9\07\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7c9	[\01\01#1020F#4PHoly...\02\03Since when does an airship\01have its own landing port...\02\00\03\1e\05
+@	data_sc/scenario/c5408.bin	25450	90db69bc	25550	b42d0827
+3be2	\03jc\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+636a	\5c\12\00Black-Haired Boy\00#1135F#3PYou may be a senior bracer, but you're\01still a total loose cannon.\02\00\03A<
+@	data_sc/scenario/c5412.bin	1901	9fb139e4	1979	fa659f68
+46f	\03m\07\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+76d	[\01\01#1000FHoly...\02\03Since when does an airship\01have its own landing port...\02\00\03\b5\04
+@	data_sc/scenario/c5701.bin	1612	00b7df7c	1614	078d1274
+621	 - Factoria\00Industrial Block 3 - Factoria
+@	data_sc/scenario/c5810.bin	29749	cdf69f7e	29749	7b49d66c
+15b1	in 
+1640	in 
+@	data_sc/scenario/c5900.bin	33635	da34e27a	33635	c638de8a
+4095	in! Here you are. 
+43cb	in... 
+82a2	in\00Father Kevin\00Professor Russell\00Nial\00Dorothy\00Mueller\00Captain Schwarz\00Sieg\00Helmsman Lux\00Faye\00Josette\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Clive\00Park Block - 
+@	data_sc/scenario/c5901.bin	4710	d96bee0b	4711	11995baa
+125a	 - Calmare I
+@	data_sc/scenario/e0000.bin	8374	87467aea	8374	e3dc2c32
+d1c	 \02\03#1003FAnd not just them... Tita, too...and Zin
+e68	 \02\03#050FOh, and Zin
+189d	 \02\03#1003FAnd not just them... Tita, too...and Zin
+18e0	in returned to Calvard after 
+@	data_sc/scenario/e0001.bin	29871	ebabd0ef	30091	e64d603e
+6bbf	 \02\03#020FLike Zin
+71dc	\03\aet\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7451	in\00Young Passenger\00Young Passenger\00Passenger\00Passenger\00Tico\00Morie\00Anton\00Ricky\00Faults\00Noticia\00[\0e\00#027F#4PHmmhmm. You're very welcome.\02\03#021FNot saying you should return the favor,\01mind, but you really should drink with\01me sometime.\02\03Now that you're a senior bracer,\01you'd better learn to handle\01your liquor. \87\8a\02\00\03\b4r
+@	data_sc/scenario/e0011.bin	56280	b9be00de	56744	fd8813c2
+8673	\03\d7\db[\0c\00#070FAnyway! Once we get to the capital,\01I should show my face at the\01Calvardian embassy.\02\03Can't wait too long or Elsa\01is going to give me hell.\02\00\03\ae\d7\00\00\00\00\00
+93e7	 \02\03I heard you met Zin
+94c1	 \02\03That's where I first met Zin
+c158	in? 
+c3fc	in 
+c607	in 
+c740	in 
+c97b	in 
+ca44	in 
+cc03	in 
+cd19	in... 
+cec4	 \02\03#1002FBut, Zin
+d13b	 \02\03#1018FWell, then, I hope you can keep up, Zin
+d441	\03\13\dd\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+d553	\03}\dc\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+d71c	\03v\86\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+da26	in\00Kloe\00\83\8f\83C\83\93\83O\83\89\83X\00Captain\00Pilot\00Pilot\00Operator\00Passenger\00Passenger\00Passenger\00Crew Mem. Nora\00Rutherford\00Aldan\00Mirano\00Simon\00Hardt\00Crew Mem. Alex\00Zosimov\00Captain Petrov\00Crew Mem. Roger\00Crew Mem. Quint\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Father Kevin\00Bloom\00Kitty\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Jimmy\00Aldan\00\8f\ac\90\e0\00[\08\00#051F#4PAh, I gotcha. Yeah, senior bracers do a lot\01of traveling, so airships are real handy.\02\03Heck, we probably use 'em even\01more than merchants and whatnot.\02\00\03\14\87[\01\01#1006FI've only seen her briefly, really.\02\03We were at the landing port, and she\01was in the middle of an argument\01with the Imperial ambassador.\02\00\03\e1\d5[\0c\00#070FAnyway! Once we get to the capital,\01I should show my face at the\01Calvardian embassy.\02\03Can't wait too long or Elsa is gonna\01give me hell.\02\00\03\d0\d4
+@	data_sc/scenario/e0011_1.bin	36706	7bf59e9e	36706	5146fd42
+dd0	in, it's okay, really. 
+8a79	in was in party at the end of Chapter 4 
+8aaa	in was not in party at the end of Chapter 4 
+8b9f	 \02\03#1015FZin
+@	data_sc/scenario/e0301.bin	18304	dd8969c3	18303	52c6e398
+4734	in\00Kevin\00Professor Russell\00Captain Schwarz\00Nial\00Dorothy\00Clive\00Antoine\00Lift\00
+@	data_sc/scenario/e0310.bin	61626	1d343e36	61625	33a98eae
+b563	in! 
+efdc	in\00Captain Schwarz\00General Morgan\00Helmsman Lux\00Sensor Operator Echo\00Comm. Officer Leon\00Professor Russell\00Agate\00Tita\00Father Kevin\00Major Vander\00Nial\00Dorothy\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Sky Bandit Lonnie\00
+@	data_sc/scenario/e0311.bin	41866	40f6d4b7	41865	5e9c7ba8
+1ac5	in 
+5087	in... 
+a285	in\00Julia\00General Morgan\00Nial\00Dorothy\00Agate\00Tita\00Kevin\00Professor Russell\00Gospel\00Zero Field Generator\00Estelle\00Joshua\00Major Vander\00Fancy Booze Glass\00Bottle\00Bottle\00Ship's Cook Casey\00Royal Guardsman\00Ray\00Royal Guardsman\00Royal Guardsman\00Fancy Booze Glass\00Glass\00Glass\00
+@	data_sc/scenario/e0311_1.bin	26433	2da17f4c	26433	04b3485e
+123f	in's turn to shine, hmm? 
+2910	Majesty would order   
+3426	in? 
+3824	in? 
+@	data_sc/scenario/e0312.bin	54810	6ba75b96	54809	2a427ceb
+5680	in. 
+5c03	in. 
+d5ae	in\00Father Kevin\00Josette\00Hugo\00Louise\00Royal Guardsman\00Royal Guardsman\00Ray\00Clive\00Mechanic Payton\00Faye\00Antoine\00
+@	data_sc/scenario/e0810.bin	49897	2529fa57	49896	2ae97154
+c2d7	in\00Kevin\00Josette\00
+@	data_sc/scenario/e0811.bin	23527	332b5f9c	23526	617a974e
+4d5f	in 
+5ba6	in\00Father Kevin\00Professor Russell\00Captain Schwarz\00Target\00Target\00
+@	data_sc/scenario/r0303.bin	10397	c6415f3a	10397	7ada43e6
+c1c	in are rounding up 
+1c3d	in 
+@	data_sc/scenario/r2301.bin	18670	5d88a460	18670	1fcd0763
+38e5	in, Carna, Grant, and Tita 
+@	data_sc/scenario/t0100.bin	60174	7c2b67f6	60288	f193cf1b
+6d32	\03G\eb\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6da6	\03\0e\eb\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+8e17	 \02\03Agate? Zin
+9202	 \02\03#1015FTita? Zin
+94bb	 \02\03Olivier? Zin
+960e	 \02\03Kloe? Zin
+eb0e	[\fe\00C.W.O. Ashton is even stricter than\01normal today.\02\00\03\dbm[\fe\00C.W.O. Ashton is even stricter than\01normal today.\02\00\03gm
+@	data_sc/scenario/t0101.bin	9967	5f4dac51	9967	dea7c30e
+1bef	 \02\03Did you not say that you and Zin
+@	data_sc/scenario/t0111.bin	18690	fc3250b3	18754	5734bd11
+14ea	\03\02I\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4902	[\fe\00I heard from Aina.\01You've become a senior bracer, right?\02\00\03%\15
+@	data_sc/scenario/t0120.bin	34880	165a134f	35138	c2eb4afe
+362e	\03\c2v[\fe\00Yes, yes. Looks like you'll do\01wonderfully as a senior bracer.\02\00\03Qx\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5788	\03\7f}[\fe\00Yes, yes. Looks like you'll do\01wonderfully as a senior bracer.\02\00\03\d3~\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+76bf	\03\c1\88[\0a\00YOU, young lady, have been all over the\01damned news. Heard you're a\01senior bracer now, among other things.\02\00\03\9b6\00\00\00\00\00\00
+7810	\0316\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7d7c	\03@\88[\0a\00Especially you, Estelle. Word is you've been\01solving lots of cases and you're even a\01senior bracer now!\02\00\03\f2W\00\00\00\00\00\00\00\00\00
+7e92	\03\8bW\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+8840	[\01\01#1008FAhaha... Y-You think so?\02\03Schera bought this for me in the capital.\02\03It was a present for becoming a senior\01bracer.\02\00\03\f8}[\01\01#1008FAhaha... Y-You think so?\02\03Schera bought this for me in the capital.\02\03It was a present for becoming a senior\01bracer.\02\00\03;w
+@	data_sc/scenario/t0121.bin	59856	918af7da	59855	db30c3df
+a67c	in, Olivier? 
+da49	in has a point. 
+e992	in\00Mayor Klaus\00Rinon\00Ridge\00Bloom\00Kitty\00Fate\00Mine Chief Gaton\00
+@	data_sc/scenario/t0121_1.bin	38788	6f80f3eb	38788	e6326be0
+31ad	in? 
+8251	 \02\03And Zin
+83f1	in, Agate... 
+857e	in, and yes, 
+9478	in removed his Zero Field Generator. 
+95f0	in--Equipped] 
+9719	in--Not Equipped] 
+@	data_sc/scenario/t0123.bin	15533	f612f5e1	15532	c009c099
+391c	in. 
+3c8b	in\00Mayor Klaus\00Rinon\00Bloom\00Kitty\00
+@	data_sc/scenario/t0131.bin	36617	d5005a97	36724	ba618e2d
+2a37	\03\09\8f\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+8f09	[\0a\00Oh, I heard all about it! You became\01a senior bracer AND stopped\01Alan Richard, huh? You're so cool!\02\00\03\9d*
+@	data_sc/scenario/t0131_1.bin	19296	d73005d1	19296	44cbc954
+39bc	in. 
+@	data_sc/scenario/t0132.bin	14364	903dcba7	14364	67e3850c
+2f0d	in. 
+@	data_sc/scenario/t0210.bin	18330	c2fc9b96	18324	6d88a661
+4761	ylene\00Lita\00Mayor Klaus\00Mayor Klaus\00Paddington\00\8dg\92\83\00
+@	data_sc/scenario/t0211.bin	7159	25e4bc37	7153	7b9c4760
+1bda	ylene\00Lita\00Mayor Klaus\00
+@	data_sc/scenario/t0410.bin	20180	a8d300d1	20180	5e76102c
+3b72	 \02\03Agate, Zin
+@	data_sc/scenario/t0610.bin	25912	24883e4b	26368	d8542d1c
+1aaa	\03*Z\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+58b1	\03\da][\03\01#020FThis is towards Rolent.\02\03If we're going to Bose, we should\01make use of the landing port.\02\00\03\84Z\00\00\00\00\00\00\00\00\00\00X\03\80Y\03*_\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+59a7	\03`^\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03\88Z\03\b4X[\09\00I hear that the Imperial and Republican\01ambassadors get along like dogs\01and cats.\02\00\03\fe\1a
+5dd7	\03\a9_[\06\01#053F...Going by foot, put simply,\01is a waste of time.\02\03#050FIf we're going to Bose,\01let's go to the landing port.\02\00\03#Y\00\00\00\00\00X\03\00_\038e[\03\01#026F...Going by foot, put simply,\01is a waste of time.\02\03#020FIf we're going
+5eb6	, we should\01make use of the landing port.\02\00\03#Z\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5f27	\03}f[\06\01#050FThis is towards Rolent.\02\03If we're going to Bose,\01let's head to the landing port.\02\00\03|Y\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03@`\03\dfe[\08\01#070F...No, it really isn't a good idea\01to travel to Bose this way.\02\03When we want to leave Rolent,\01let's head to the landing port.\02\00\03Y^\00\00\00\00\00\00\00\00
+6538	[\08\01#070FThis is towards Grancel, huh.\02\03...No, it really isn't a good idea\01to head to Bose this way.\02\03When we want to leave Rolent,\01let's head to the landing port.\02\00\03\fc^[\03\01#020FThis is towards Grancel, huh.\02\03...No, we really shouldn't travel\01to Bose this way.\02\03When we want to leave Rolent,\01let's head to the landing port.\02\00\03<`[\03\01#020F...No, we really shouldn't travel\01to Bose this way.\02\03When we want to leave Rolent,\01let's make use of the landing port.\02\00\03\a2_
+@	data_sc/scenario/t1102.bin	39652	c1242bb5	39651	b875ab42
+9991	in\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Passenger\00Nial\00Dorothy\00Captain Schwarz\00General Morgan\00Receptionist Ted\00Lakely\00Norm\00Berna\00Aldan\00Corna\00Morie\00Cecilia Passenger\00Cecilia Passenger\00Cecilia Passenger\00Cecilia Passenger\00Cecilia Passenger\00Captain Petrov\00Crew Mem. Nora\00Caron\00Shaque\00Skyship\00\94\f2\8ds\92\f8\89e\00Forklift\00Bose - North Block\00
+@	data_sc/scenario/t1102_1.bin	7658	7612aa02	7658	21169d55
+e4e	in showed Lakely his bracer emblem. 
+@	data_sc/scenario/t1111.bin	20027	7572828e	20027	cddfb0be
+3c9d	ayor Maybelle and our city.   
+3d25	ayor Maybelle and our city.   
+@	data_sc/scenario/t1121.bin	43500	39428ab8	43499	5d8a0913
+34ad	in. 
+8818	in, you are a sage and a gentleman! 
+a9d9	in\00Estelle\00Joshua\00
+@	data_sc/scenario/t1123.bin	6021	0353fb2c	6020	6c69925e
+dd7	in, Olivier! 
+1730	in\00Mayor Maybelle\00Lila\00Buck\00Trayton\00Citizen\00Citizen\00Citizen\00Citizen\00Citizen\00Citizen\00
+@	data_sc/scenario/t1124.bin	6555	a3cf8d24	6736	a1d80e2e
+102d	\03\9a\19\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1997	in\00[\08\00#632F#4PHmmm... oh, hm.\02\03#633FOh. So that's the plan, then!\02\03#630FI understand. Tomorrow at the landing port,\0110:00 AM sharp.\02\03#631FI'll be sure to tell them.\01Thank you, sir.\02\00\03\db\10
+@	data_sc/scenario/t1131_1.bin	34454	4811cba6	34454	0bea5a4f
+2522	in 
+@	data_sc/scenario/t1210.bin	25549	71abb425	25549	daed5964
+569b	in 
+@	data_sc/scenario/t1211.bin	14243	40c99d8d	14566	88bd36ff
+64a	\03\92 \00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+208f	\03\d4#T\07\0cYou just GOT a hunting knife from\01the village elder, dummy!\02\00\03\82\06\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+23d1	\03\a37[\09\00#1260F#4PUm, Agate, are you hungry?\02\03I made some soup with some things\01the village elder left!\02\00\03\ea \00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+37a3	[\08\00#1282F#6POne of those incendiary shells from the\01Imperials hit it dead-on.\02\03It caught fire instantly and burned down\01straight to the foundations.\02\03#1289FI'd heard the village elder was his\01usual nutty self and had it rebuilt,\01but...\02\03Didn't think they'd try to put the furniture\01and decorations back together, even.\02\00\03\09%
+@	data_sc/scenario/t1402.bin	23438	0c730a82	23437	eb2adf0f
+d05	Majesty's   
+2b30	Majesty, Emperor Eugent III.   
+5a47	in\00Princess Klaudia\00Prince Olivert\00Lt. General Vander\00General Morgan\00Major Vander\00Cassius\00Professor Russell\00Captain Schwarz\00Father Kevin\00\89\a4\8d\91\8cR\8f\ab\8dZ\00\89\a4\8d\91\8cR\8f\ab\8dZ\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\8f\f6\8bC\90\ed\8e\d4\00\94\f2\8ds\92\f0\00\94\f2\8ds\92\f0\82\cc\89e\00\92\e9\8d\91\95\ba\00\92\e9\8d\91\95\ba\00\83_\83~\81[\95\ba\00
+@	data_sc/scenario/t1500.bin	27113	772ec9de	27582	ba84b619
+2777	\03\ff)\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+27ff	\03Ij\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+289e	\03\e8i\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+299e	\03\15-\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+29fc	\03bk[\fe\00I really never imagined you'd fish up the\01Guardian!\02\00\03\ab'\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2bf0	\03\06k[\16\00#3P#4SThis is the Guardian of Valleria Lake!\02\00\03_b\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2d12	\03\aaj[\fe\00Guardian of Valleria Lake...\01I'll find you!\02\00\03\ca)\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6232	\03\f3+\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+62c7	Guardian? 
+6485	, as acknowledged by     
+65e0	.     
+6942	in\00Father Kevin\00Sieg\00Boat\00Boat\00Kurt\00Norche\00Helmuth\00Sting\00Lloyd\00Helmsman Lux\00Glass\00Glass\00Glass\00Glass\00Kuwano\00Fishbucket\00Fishbucket\00Fishbucket\00Fishbucket\00New Ansel Path\00[\fe\00Even if the Guardian's been caught,\01there's still plenty of fish in the lake,\01as it were.\02\00\03\f8([\fe\00Even if the Guardian's been caught,\01there's still plenty of fish in the lake,\01as it were.\02\00\03Y([\fe\00I came prepared and psyched up, certain\01that THIS time I would fish up the Guardian.\02\00\03g-[\fe\00I came prepared and psyched up, certain\01that THIS time I would fish up the Guardian.\02\00\03E,[\fe\00I came prepared and psyched up, certain\01that THIS time I would fish up the Guardian.\02\00\03Q*
+@	data_sc/scenario/t1510.bin	33435	73242f12	33434	d50feec8
+6968	in 
+8229	in\00Father Kevin\00Sophina\00Lenard\00Kuwano\00Norche\00Helmuth\00Sensor Operator Echo\00\83|\83b\83g\00\8dg\92\83\00\8dg\92\83\00\8dg\92\83\00\8dg\92\83\00\83|\83b\83g\00\8dg\92\83\00
+@	data_sc/scenario/t1511.bin	19770	b61b8b97	19769	8c54e039
+2e86	in, please! 
+4ccc	in\00Father Kevin\00Sophina\00\8eM\00\8eM\00\8eM\00\8eM\00\8eM\00\8eM\00\8eM\00\8eM\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00\83O\83\89\83X\00Kurt\00
+@	data_sc/scenario/t2120.bin	61577	f4031f01	61576	861cc9da
+f07e	in\00Santos\00
+@	data_sc/scenario/t2120_1.bin	26955	8a4dab89	26955	4cfa8b1a
+6655	in removed his Zero Field Generator. 
+67cd	in--Equipped] 
+68f6	in--Not Equipped] 
+@	data_sc/scenario/t2130.bin	29060	dcc24398	29111	62b58c38
+2023	\03\84q\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7184	[\fe\00I see a lot of bracers at the landing port.\02\00\03N 
+@	data_sc/scenario/t2130_1.bin	28333	1cdab69c	28803	289db98b
+2788	\03\adn\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6ead	[\01\01#1000FBracers are broadly divided into two groups:\01senior bracers and junior bracers.\02\03Of those, junior bracers are what\01you might call trainees, and...\02\03By successfully completing missions and\01training hard, they eventually earn promotion\01to become senior bracers.\02\03#1015FBut, even once you become a senior\01bracer, you're further divided up into \01different classes.\02\03We call these Ranks, and each Rank is\01assigned in accordance to your experience\01and success...\02\00\03W)
+@	data_sc/scenario/t2412.bin	12519	1d7137fd	12619	7ded2268
+1486	\03\e70\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+30e7	[\08\00#751FHmhm! That's right, you are a\01senior bracer now, aren't you?\02\03Congratulations, Estelle.\02\00\03\e5\14
+@	data_sc/scenario/t2500.bin	52352	f2f34842	52359	427b6344
+c0a7	in returned to the 
+c275	in returned to the 
+c350	in returned to 
+cba4	Ghost\00Enhanced Jaeger\00Enhanced Jaeger\00Enhanced Jaeger\00Enhanced Jaeger\00Steel Cougar\00Steel Cougar\00Vogel 235\00Vogel 235\00Royal Army Soldier\00Royal Army Soldier\00Carna\00Grant\00Rhody\00Patrick\00Academy - Back Road\00Vista Forest Road
+@	data_sc/scenario/t3100.bin	24641	40100013	24805	2d27039d
+14b3	\03\9e`\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1595	\03U\17\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1752	\03A`[\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\d7\15\00\00\00\00\00\00\00\00\00\00\00\00\00
+6041	[\fe\00After all the successes you've had, it's\01only natural you're a senior bracer already.\02\00\03\aa\17[\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\f5\14
+@	data_sc/scenario/t3111.bin	37319	32201e7f	37410	cdd02e16
+5774	\03[]\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5833	\03\c7\91[\fe\00Thanks to you guys, I've made up\01with Brahm, too, so...\02\00\03\93]\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5d58	\036X[\fe\00I just made up with Brahm, too, but...\02\00\03\9eW\00\00\00\00\00\00\00\00\00
+91c7	[\fe\00I haven't had any time to go out with Brahm,\01even though we finally made up. *sigh*\02\00\03\8aX
+@	data_sc/scenario/t3120.bin	51635	cc1a1db5	51798	f0083909
+54ad	\03\0f\ca\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+558f	\03OW\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+574c	\03\b2\c9[\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\d1U\00\00\00\00\00\00\00\00\00\00\00\00\00
+60ff	in. 
+62e5	in, Walter and I... 
+776d	 \02\03#1004FZin
+7871	in. 
+964b	in, 
+aa4b	in. 
+c970	in\00Elwyn\00Elkan\00Ada\00Didi\00Wong\00Scherazard\00Agate\00Jimmy\00Monika\00\83_\83~\81[\00[\fe\00After all the successes you've had, it's\01only natural you're a senior bracer already.\02\00\03\a4W[\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\efT
+@	data_sc/scenario/t3120_1.bin	37790	13644c82	37790	9f018185
+9084	in removed his Zero Field Generator. 
+91fc	in--Equipped] 
+9325	in--Not Equipped] 
+@	data_sc/scenario/t3131.bin	8635	30a83898	8799	ce362d8b
+72d	\03\0d"\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7c6	\03\bb!\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+21bb	[\08\00I'd love it if I had more Republican guests\01as a result of that agreement.\02\00\03\13\08[\08\00I'd love it if I had more Republican guests\01as a result of that agreement.\02\00\03z\07
+@	data_sc/scenario/t3221.bin	22313	a0c0628f	22526	78150f15
+f51	\03)W\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5729	[\08\00#680FSeems like there'll be a signing ceremony\01for a non-aggression pact or whatever soon.\02\03Should be some Republican guests, too,\01apparently. I'm hoping we see a few of those as\01customers after it's done.\02\00\03!\10
+@	data_sc/scenario/t3300.bin	16259	d083f180	16423	abc5c53b
+1e77	\03\e0?[\09\00H-Hey! That way's Republican territory!\02\00\03^>\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1f59	\03\19!\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2116	\03\83?[\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\9b\1f\00\00\00\00\00\00\00\00\00\00\00\00\00
+3e34	\03z\1e\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3f83	[\fe\00After all the successes you've had, it's\01only natural you're a senior bracer already.\02\00\03n![\fe\00Looks like you managed to get\01promoted to a senior bracer, huh?\02\00\03\b9\1e
+@	data_sc/scenario/t3400.bin	17543	ef87d377	17636	b84b11cb
+b49	\03\87D\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4487	[\fe\00I doubt the Imperial and Republican\01border troubles can be solved through\01discussion.\02\00\03\a1\0b
+@	data_sc/scenario/t4100.bin	44756	592f5ab8	45161	bd05ccb5
+3202	\03\f3\af[\fe\00The Imperial ambassador and the\01Republican ambassador...\02\00\03[<\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3331	\03}\af\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3c20	\03\052\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5cc0	\03\d4\ae[\09\00#260F#1PA really cute boy with black hair\01and amber eyes.\02\03He asked me to give it to you when\01I was at the landing port.\02\00\037m\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6cbf	\03\c3\5c\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+aed4	[\08\01#070FDon't think it matters too much.\02\03If you want to go to the Calvardian embassy,\01you've got a free pass with me around.\02\03I can introduce you to Elsa whenever.\02\00\03c][\fe\00The Calvardian embassy's in the south end of\01the East Block, and the Erebonian embassy's\01straight north of it.\02\00\03\a03[\fe\00The Calvardian embassy's in the south end of\01the East Block, and the Erebonian embassy's\01straight north of it.\02\00\03q2
+@	data_sc/scenario/t4101.bin	28053	bd40a1ad	28176	bd60c76b
+18c8	in! Still keepin' busy? 
+1982	in! Holy crap! 
+1b37	in, 
+1b9c	\03\8c#\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2389	\03LQ[\08\00So! Welcome to the Calvardian embassy!\02\00\03\c4\1b\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5149	\03\95m[\05\01#040F#4PWe could visit the Calvardian embassy\01first, then.\02\03It's just across the plaza from here.\02\00\03\ed#\00\00\00\00\00\00
+6c68	e
+6c78	e
+6c88	e
+6c98	e
+6ca8	e
+6cb8	e
+6cc8	e
+6cd8	e
+6ce8	e
+6cf8	e
+6d95	[\01\01#1007F#6PAww... Way to kill my righteous lecture\01fury, Tita.\02\03#1006FEither way, we need to get to the landing\01port.\02\00\03\bcQ
+@	data_sc/scenario/t4101_1.bin	45565	c2cbddac	45642	3b79370b
+802	in! Please, go on through. 
+bee	in, would you like to go into the embassy? 
+ef8	in, would you like to go into the embassy? 
+1316	in. 
+1358	in! 
+1436	\03@]\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5d3d	\03\fd\b1[\fe\00Oh, hey, this is the Calvardian embassy.\02\00\03`\14\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+b1fd	[\fe\00Err, this is the East Block in front\01of the Calvardian embassy, so...\02\00\03\84]
+@	data_sc/scenario/t4102.bin	9422	fcbe92ba	9423	12f7e009
+24b7	 - N Warehouse District
+@	data_sc/scenario/t4104.bin	5041	2df4f215	5041	6c4a744e
+75e	in... 
+@	data_sc/scenario/t4105.bin	29073	209ffe66	29307	93575bda
+3acc	\03\90q[\03\01#021FHmhm, all right.\02\03#020FThe tickets should be available in the\01lobby of the landing port company building.\02\00\03\c5e[\03\01#021FCome on now, don't make that face.\02\03#027FYou're a senior bracer, remember?\01Be proud of yourself.\02\00\03\faK
+4b92	\03E;\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6557	\03\cf:\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+711b	in\00Mueller\00Renne\00Nial\00Dorothy\00\83O\83\8c\83g\83i\8d\86\89e\00Airliner, Gretna\00Scherazard\00Agate\00Father Kevin\00Dummy\00Grancel - East Block\00[\01\01#1007F#6PI... Yeah, I do.\01I dunno why, either...\02\03#1026FI didn't feel this way AT ALL before\01I went to training, but now...\02\03Somehow, thinking that I'm really\01going to be a senior bracer now is\01making me really, really antsy...\02\00\03\b2;
+@	data_sc/scenario/t4106.bin	23317	db095bdc	23468	8d4c47bc
+b97	\03\0b\14[\fe\00I've got a deal with the Calvardian embassy\01soon.\02\00\03\a9\14\00\00\00\00\00\00\00\00\00\00
+1408	\03\ad\14[\fe\00Just gotta wait and keep the landing port\01in shape until things change.\02\00\03\de\0b\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1475	\03\9a\0b\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00X\03\14[[\fe\00That woman's supposed to be the Republican\01ambassador, but she seems more like a\01businesswoman.\02\00\03j\14\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+5aa4	in\00Mueller\00Renne\00Nial\00Dorothy\00Gretna Shadow\00Airliner, Gretna\00Scherazard\00Agate\00Father Kevin\00Grancel - East Block\00[\fe\00I'm going to negotiate with the Republican ambassa-\01dor and try to get permission to buy an airship of\01the same model as those scheduled liners.\02\00\03=\15
+@	data_sc/scenario/t4121.bin	59509	e6ea88b1	59960	93a43726
+2f6b	\03\c8q[\08\00#764FSo, the airship company, Grancel Cathedral,\01Hotel Roenbaum, the Liberl News...\02\03#762F...the Erebonian embassy, the Calvardian\01embassy, and Grancel Castle... That will involve\01a bit of walking.\02\00\03,x\00\00
+3478	\03hw\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3a53	\03\a0r\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+71c5	\03t\e8[\0a\01#810F#4PYou've only been a senior bracer\01for a little while, right?\02\03You probably haven't found\01your style as a bracer yet...\02\03#811FSo how about using this as\01a chance to see what kinda\01bracer you want to be?\02\00\03>0[\0a\00#053F#5PHuh, all right then.\02\03#050FJust keep in mind you're a senior bracer\01now. I ain't gonna go easy on you.\02\03Hope you're ready.\02\00\03\d8:\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7765	\03n/[\09\00#020FHm! I thought so.\01Well, then, we'll work together.\02\03#021FHmhm. I'll be expecting great things\01from our newest senior bracer, mind.\02\00\03\025\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+8528	in, Olivier and Kloe were to head to the 
+8668	in, Olivier and Kloe were to head to the 
+9304	 \02\03Zin
+bdcd	in and I are to stay at our respective 
+e7b5	in\00Lt. Col. Cid\00Anelace\00Gaspard\00Nonna\00Berden\00Latanya\00Tran\00Dick\00Raleigh\00Troy\00Fisher\00Lloyd\00Percy\00Zacharias\00Tom\00Shep\00Chaeli\00Cready\00Spencer\00Percy\00Bill\00Ilene\00Deitus\00Tabasa\00Sammy\00Jane\00Fisher\00Baral\00[\0f\00#700FThey are not totally unrelated, to be honest.\02\03#703FThe airship company shall be sending out\01charter vessels to ferry the Imperial and\01Republican officials here.\02\03They will, of course, be staying at\01the Roenbaum.\02\03#700FFurthermore, the church--or, specifically,\01Archbishop Currant of the cathedral--has\01been asked to be an observer at the signing.\02\03And the Liberl News has been preparing\01a special report on the pact and signing\01for weeks.\02\00\03\84s
+@	data_sc/scenario/t4121_1.bin	47464	e1f5d183	47699	6a625996
+10b9	a famed Guardian can claim... 
+166a	\03q\5c\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1d9a	Guardians
+1dd6	Guardian'? 
+2116	a Guardian.   
+23f5	Guardian is in the Bose region. 
+24ef	Guardian is in the Bose region. 
+26a9	Guardian and 
+344b	Guardian' 
+35f8	Guardians
+5c6e	\03h\b9[\19\00Our group has fought with the Guardian of\01Valleria Lake for 10 years.\02\00\03\b0\16\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+b968	[\08\00#760FAs we discussed, Estelle, please go to\01the Imperial and Republican embassies,\01Grancel Castle, and the Liberl News.\02\03For the embassies, Zin, Olivier,\01we'll be counting on you.\02\03As for Grancel Castle, Princess, if you would.\02\00\03U]
+@	data_sc/scenario/t4122.bin	31890	d0dde5f2	32162	b64917e4
+69c4	\03\1a}\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+6dbf	\03\92|\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+7c92	[\01\01#1006F#3PMueller's the resident military officer\01for the Erebonian embassy, I think.\02\03I've only ever met him a few times myself.\02\00\03Cn[\01\01#1006F#3PMueller's the resident military officer\01for the Erebonian embassy, I think.\02\03I've only ever met him a few times myself.\02\00\03Hj
+@	data_sc/scenario/t4123.bin	14848	f892a338	14847	0c71b6d8
+877	in is slumped over the table, asleep. 
+e23	in! 
+e4b	in! 
+39ed	in\00Anelace\00Letter\00
+@	data_sc/scenario/t4130.bin	34065	286fb165	34065	8ca79546
+5a7c	 \02\03You even have Zin
+@	data_sc/scenario/t4138.bin	23017	6da27fb7	23289	28501ebd
+2eab	\03\fdI\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3ecf	in Vathek, also of the guild. 
+423f	            \02\03His Majest
+49fa	\03\e9Y[\01\01#1011F#6PWhoa...\02\03This place definitely matches the\01Calvardian embassy in terms of fanciness.\02\00\03\0a/\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+4cfd	Majesty,   
+59e9	[\04\01#035FOh, but, Davil, how was I criticizing?\01I simply stated the facts.\02\03#030FBut come now, it wouldn't hurt to be a bit\01more cooperative, no?\02\03We've already spoken with the lovely\01Ambassador Cochrane over at the\01Calvardian embassy.\02\03She was quite helpful, you see.\02\00\03\04K
+@	data_sc/scenario/t4139.bin	21674	2c6deb0e	22094	125b3484
+fd9	in intends to 
+16de	in. You're here in Liberl? 
+1d4b	in is always going back and forth 
+1e2a	in? 
+224c	\03\f7U\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2312	\03\9dU\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2431	\03CU\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2583	in. 
+2d1b	in, come by and stay any time. 
+2d83	in? 
+314f	\03hI\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+35f9	in! Zin Vathek!  
+3cb8	in. 
+4965	\03\aaT[\01\01#1011F#5PWow, this is the Calvardian embassy?\02\03I didn't expect it to be quite so fancy.\02\00\03\a81\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+54aa	[\08\00#1110FDo remember that Crossbell sits directly\01between Erebonia and Calvard, however.\02\03You may want to inquire at the\01Erebonian embassy, as well.\02\00\03\faI[\fe\00Ruan is a cornerstone of sea traffic, and\01many Republican ships put to port there.\02\00\03\86$[\fe\00Ruan is a cornerstone of sea traffic, and\01many Republican ships put to port there.\02\00\03g#[\fe\00Every time this issue is brought up it causes\01chaos in the Republican sessions.\02\00\03\9e"
+@	data_sc/scenario/t4139_1.bin	962	441943ff	1093	e40e34e0
+223	\03\c2\03\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+3c2	[\08\01#073FOh, I get it. I guess this is\01technically considered Republican\01territory...\02\03#072FIt absolutely is a 'foreign manse.'\02\00\03\a1\02
+@	data_sc/scenario/t4152.bin	4066	bbea0dee	4067	fba05a4d
+fcb	 - N Warehouse District
+@	data_sc/scenario/t4153.bin	5509	dc25c7a7	5509	a920ebc4
+a24	 \02\03Zin
+a9b	in, I might not have a 
+bb9	 \02\03Zin
+@	data_sc/scenario/t4212.bin	7292	7a5885d3	7292	647ed2e4
+f7a	Majesty.   
+@	data_sc/scenario/t4214.bin	3894	93e1c4b0	3894	6061509e
+95d	in, too?! 
+9e5	in, too?! 
+a0c	in?! 
+ae5	in, too?! 
+@	data_sc/scenario/t4220.bin	28750	f3aebe68	28749	4387ab48
+3b0f	in... 
+6fc3	in\00Father Kevin\00Cassius\00Captain Schwarz\00Royal Army Officer\00Sieg\00Lt. Colonel Cid\00Richard\00Royal Guardsman\00Cassius\00Primrose\00Targeting Camera\00
+@	data_sc/scenario/t4222.bin	12115	366ac447	12409	f21546be
+2795	\03\e6/\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+289e	\03S/\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+2f53	[\08\01#070F#5PYeah, and I've got what's basically a\01permanent room at the Calvardian embassy.\02\03Thanks, but I think I've got to decline\01this time.\02\00\03+)[\08\01#070F#5PYeah, and I've got what's basically a\01permanent room at the Calvardian embassy.\02\03Thanks, but I think I've got to decline\01this time.\02\00\03"(
+@	data_sc/scenario/t4230.bin	11847	541287b6	11847	bc9683be
+27e8	in... 
+28e7	 \02\03Five years younger than Zin
+@	data_sc/scenario/t4302.bin	21577	7b2a2e30	21577	ead4e95e
+3c5a	Grace, not at all!   
+3dff	Grace...please do not demand so   
+3e7c	Grace, we should consider\01ourselves lucky to have received such\01kindness
+47cc	Grace only had a better hold on   
+4ca1	Grace. I shall be but a moment.   
+@	data_sc/scenario/t4303.bin	16376	5c0f7950	16469	b266a5a2
+1805	\03\93\18\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+1890	\03\fa?[\fe\00Right now, there's a Republican senator\01visiting Ambassador Cochrane.\02\00\03M\18\00\00\00\00\00
+3f38	ne\00Chamberlain Raymond\00Simone\00Capital Citizen\00Capital Citizen\00Traveler\00Traveler\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00Royal Army Soldier\00[\fe\00That reminds me, apparently there's a\01Republican senator or something staying here.\02\00\03\e6\18
+@	data_sc/scenario/t4310.bin	2259	3d8c4937	2262	b3ee5551
+8a0	onel Cid\00Warrant Officer Belc\00Soldier\00Soldier\00Soldier
+@	data_sc/scenario/t4313.bin	41982	2821a41e	41982	7edda1c1
+2045	in. 
+@	data_sc/scenario/t4400.bin	8085	2bb24d8c	8086	0dbe89e7
+1f7e	 - N Warehouse District
+@	data_sc/scenario/t4401.bin	15759	1f24da84	15760	e6afdb85
+3d78	 - S Warehouse District
+@	data_sc/scenario/t4403.bin	37260	c67419a1	37260	621ad20f
+8f77	in\00Anelace\00Renne\00Lt. Colonel Cid\00Butler Phillip\00Nial\00Renne's Father\00Renne's Mother\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Royal Guardsman\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Soldier\00Special Ops Soldier\00Special Ops Soldier\00Special Ops Soldier\00Orbal Tank 'Orgueille'\00Howitzer\00Howitzer\00Howitzer\00Pater-Mater\00Grancel - West Block\00Grancel - 
+@	data_sc/scenario/t5111.bin	15966	cacc6729	15966	f98d481a
+1c1c	in! 
+@	data_sc/text/psele.txt	984	67749044	983	03793825
+1e0	in] A tank with superior offense and defense, but weak with arts.\0d\0a[Kevin] Has recovery crafts and range. Reliable defense in the field.\0d\0a[Anelace] Powerful/effective swordswoman. Speeds up when cornered.\0d\0a[Josette] Has convenient crafts w/ special effects. Best in the back.\0d\0a[Mueller] Has high stamina + attack power. A straightforward fighter.\0d\0a\81\9f\83J\83m\81[\83l\82\cd\96\a2\8eg\97p\0d\0a[Kurt] Has range and can supports allies from behind with magic.\0d\0a[Julia] An all-rounder w/ graceful swordsmanship and powerful arts.\0d\0a
+@	data_sc/text/t_book02._dt	25521	ae64b74f	25521	683979f4
+318b	in Vathek of the 
+@	data_sc/text/t_name._dt	13141	7018a773	13141	c39321b9
+335	in\00
+13f6	in\00
+@	data_sc/text/t_quest._dt	64792	b224390b	65158	fe38fbb7
+c448	in, who's competing alone,\01victory may be possible...\00
+c495	in. He\01\81@supposedly frequents the Calvard\01\81@Embassy and the bar by the guild.\00
+c525	in wasn't at the bar. But we\01\81@did run into Olivier there!\00
+c57f	in\01\81@heading out for extra training.\00
+c5c1	in\01\81@along the Erbe Scenic Route.\00\00\81\9aZin worked with us to rescue a\01\81@nun being attacked by monsters!\00\00\81\9aZin let us join his team to\01\81@compete in the competition. And\01\81@somehow, Olivier wound up on our\01\81@team, too...\00
+c781	in and Olivier to\01compete in the competition.\01\01We'll need to win in order\01to gain audience with Her\01Majesty, the Queen.\00
+e789	\18\fd
+e7b3	\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00\00
+fd18	[Client] Bracer Guild\01[Pay] ???? Mira\01[Details] Urgent request\01\01By rescuing Her Majesty, the\01coup d'etat plot has been\01thwarted. But that seems to\01have been little more than a\01stepping stone in this rocky\01scheme. The Aureole, one of\01the mythical Sept-Terrions\01sealed away beneath Grancel\01Castle, was Col. Richard's\01true goal. He seeks to\01resurrect it in this era...
+@	data_sc/text/t_quest1._dt	45259	4bcf5b1b	45259	003a1376
+7da1	in.\00
+@	data_sc/text/t_quest2._dt	29785	f1319140	29785	424b6cd3
+2591	in beat Walter! Let's use\01the terminal in the back.\00
+=	9afba804	ecf15969
+=	d95e299f	8f52b2d4
+=	a43debca	e53cbb55
+=	27ef37bc	1a3b31e5
+=	da696432	ca694906
+=	d1973ad3	4d56925a
+=	f1de8d4b	6532be0e
+=	56607e14	152c3413
+=	d5afefea	624e3685
+=	1d569875	fbd84b04
+=	f25c65c8	d1e9bd9b
+=	cfbb4ee0	d89f6cd9
+=	4272e8b3	472c7d92
+=	b9ff6f80	48b9c8a9
+=	16ac6e7b	5d8906b4
+=	c48f075b	48b8be42
+=	05e3719d	40cbcb34
+=	f4bf4e42	96d45a15
+=	8e119156	ab81d633
+=	89cca227	808a84a0
+=	cd787914	a7b406e3
+=	84ce766b	48129910
+=	7eff2e1f	e4f68bc2
+=	c6c9d606	c285dbf9
+=	cba5780d	704abf30
+=	6e740396	ea81d851
+=	245f42bf	79e95dda
+=	4f6741d8	ee446181
+=	f2624482	e7ce7ac9
+=	f7f134e2	7e86b8bb
+=	c0d7cc9b	22f40766
+=	f69ace9e	7fcdfb0d
+=	5d96cf35	0d898e14
+=	b6533c60	ce621339
+=	366f67be	2b1daa55
+=	755e0fc3	2e03a30e
+=	dbc317e6	a50d6ff2
+=	3ccf6976	53b6be13
+=	11a8b725	ad35f9d1
+=	38c6cbdf	22d40a00
+=	e77d99f7	aafd0ca8
+=	3008b7c8	aa39737f
+=	f785d680	f7d28c2d
+=	c691a228	d54ea15f
+=	9da6256d	d303204e
+=	a5f919a3	dcd7f494
+=	0387ac30	f614606c
+=	e5c88460	eef57bcd
+=	74671454	f3a69525
+=	8e2c305c	b3d29a5d
+=	988f1dac	87908b0b
+=	dec66099	9d4a1f4c
+=	cd7b155c	6b15b7cf
+=	efa2e667	c557d007
+=	f7ad0d75	b6b47f36
+=	76d5a286	4ec59888
+=	f804d283	70e33270
+=	ff2f50e3	52154fc6
+=	88cdcb48	8fefd7e9
+=	cdc8f725	019ba3a0
+=	d5d856ef	3a3285d8
+=	1414ccd5	1e3e4e40
+=	42af1e87	04a59bc6
+=	f8ca80dc	b8e32e6d
+=	b15c0e4e	1c173df3
+=	3fff22d6	6aac0dbb
+=	7f342230	791d71df
+=	3a2f5824	86ea9eb5
+=	1db89eb2	2b7f3f63
+=	ef903491	b4a385d8
+=	26b1406d	3773fba0
+=	e6b934bc	a4457eef
+=	047cae6d	7d4c639c
+=	7c35655d	3b38999c
+=	c7df48ba	d73d8993
+=	a8cf5bc9	83c0376c
+=	8a1e5539	9bd63b6a
+=	acc0f6d9	6bfce350
+=	799bc8cc	338aefe9
+=	90f61628	adfa7aaf
+=	7f737ae1	6b8daac6
+=	d12f8ba7	f8baf77e
+=	002b14d6	71e9cfb3
+=	54088fe5	485cbae1
+=	c6ee84cd	700b86b0
+=	f066ec87	5b2f30e0
+=	f6e8acf1	27e8a1b9
+=	acc75e78	77f1fb5d
+=	4a830a69	0b00e69b
+=	a07d8f34	3c3d1b24
+=	ebe093b5	8dd52014
+=	14e21cc0	fe1aacc1
+=	0c5fbabb	40147d62
+=	d097129c	0ff52187
+=	8c963e5d	46013cec
+=	180dacb5	ca0e3fef
+=	2187b91b	84bfe2e1
+=	2cf5393d	3af1aa60
+=	12832364	88a78fd9
+=	d43e46c6	6b46994e
+=	07835631	dcb0d2d1
+=	bda82beb	e2ae0ef5
+=	3318adbe	7196b42c
+=	8133a31e	beb43ec1
+=	77856013	786c71e6
+=	747b164a	15e47e3a
+=	47e5ec93	0539c8a3
+=	f6dafa6e	0296bac9
+=	7ce12d62	5df18101
+=	bc439902	90f6e961
+=	6c5c18cb	335e233c
+=	1518dec4	8fae3fbb
+=	fc5501ec	81dadd3d
+=	02af37b5	757edc20
+=	92eea44b	ce447b45
+=	4b590ea9	0721d53e
+=	b19febb9	0b336848
+=	84a9082b	89582e1e
+=	571997cb	054ce03c
+=	2a0538a6	45fb818e
+=	687bbb0a	70dd10f6
+=	897e2c2d	7629f3e7
+=	00ce237a	95395e7d
+=	4e552635	1dfc1293
+=	591c418a	b2aad274
+=	2dac18c4	8d35d58c
+=	b65dd3ee	e752fb87
+=	d541ff39	d9c7ad66
+=	e3694891	c092a946
+=	9f5aa8f2	bfeb81ce
+=	0db8f162	88385a60
+=	127c740e	6cc88204
+=	5c66e412	5e01ddba
+=	f2f891fe	f07ad671
+=	a6bc7233	765792af
+=	aaafac8c	742de454
+=	8cae21d3	6318485e
+=	a5aca578	f0225dd5
+=	57502472	1ae04f73
+=	c267b2ee	ce5b6de3
+=	bd1152e3	3ffad3f5
+=	e1d83e4b	1399ec6c
+=	8188eb09	f11d511e
+=	d1cf591c	07cec677
+=	54b16774	f9916715
+=	5a2930af	ec8345af
+=	2bdaded4	3939545d
+=	4b23c189	fa0de615
+=	746025a8	07592f57
+=	67cbe68b	18dc3396
+=	83e0e991	dab66b4c
+=	77b140a6	c66e4bab
+=	7fb82b45	2100f734
+=	d943647b	469416a4
+=	3e9f4741	5dcd7ece
+=	12586117	7395ff24
+=	0587b432	68df75b7
+=	135862aa	769603dd
+=	d935cc72	4334262d
+=	183ac5cc	db0b742c
+=	bf56102e	fc288761
+=	e753c2c2	718289e7
+=	7b948ae7	aff348ce
+=	2886c199	5dc14c9e
+=	5185b103	19701a9a
+=	a873de86	de7c65cf
+=	9acdb6bd	9856aa58
+=	abeb022c	af6d5c1b
+=	de9a6c95	3001b1fa

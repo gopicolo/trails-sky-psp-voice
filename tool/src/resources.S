@@ -17,6 +17,10 @@ embed fc_lines, FC_LINES
 embed fc_battle, FC_BATTLE
 embed fc_eboot, FC_EBOOT
 embed fc_terms, FC_TERMS
+embed sc_lines, SC_LINES
+embed sc_battle, SC_BATTLE
+embed sc_eboot, SC_EBOOT
+embed sc_terms, SC_TERMS
 #if defined(__ELF__)
 .section .note.GNU-stack,"",%progbits
 #endif

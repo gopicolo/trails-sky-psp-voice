@@ -36,7 +36,7 @@ h_chrtalk:            /* ChrTalk: a3 = text, s0 = script context */
   SAVE
   move $a0,$a3
   jal voice_open
-  lhu $a1,6($s0)
+  lhu $a1,6(CHRTALK_SCRIPT)
   RETURN_TO game_open_window
 h_npctalk:            /* NpcTalk: script context in s2 */
   SAVE
@@ -53,12 +53,12 @@ h_talk:           /* Talk (narrator): script context in s0 */
 h_draw:           /* inside the text drawing: s2 = window */
   SAVE
   jal voice_draw
-  move $a0,$s2
+  move $a0,WINDOW
   RETURN_TO game_draw_text
 h_clear:
   SAVE
   jal voice_clear
-  move $a0,$s2
+  move $a0,WINDOW
   RETURN_TO game_clear_text
 h_advance:
   SAVE

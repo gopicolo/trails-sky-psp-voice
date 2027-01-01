@@ -1,10 +1,10 @@
 # How it works
 
-This describes Trails in the Sky FC, `ULUS10540`. Addresses are relative to the start of the game program.
+This describes Trails in the Sky FC, `ULUS10540`; [the last section](#trails-in-the-sky-sc) has the differences in SC. Addresses are relative to the start of the game program.
 
 ## Recognising a line
 
-The game shows dialogue through three script commands: ChrTalk, NpcTalk and Talk (narration). The code in [`games/fc/psp`](../games/fc/psp) redirects the calls they make to open a window, and computes a 32-bit FNV-1a checksum of:
+The game shows dialogue through three script commands: ChrTalk, NpcTalk and Talk (narration). The code in [`games/psp`](../games/psp) redirects the calls they make to open a window, and computes a 32-bit FNV-1a checksum of:
 
 1. the text, up to its final zero, including the parameter byte that follows code `0x07` (color);
 2. the position of the command in its script, two bytes, low byte first.
@@ -64,3 +64,21 @@ Memory is tight in Grancel's East Block: the scripts of `t4101.map` take 174,222
 ## Disc image
 
 The game opens most files by sector through its own table, `data.lst`, so the tool updates both that table and the ISO 9660 directories. Files that no longer fit in place move to the end of the image.
+
+## Trails in the Sky SC
+
+SC uses the same engine and the same method. Both discs (`NPUH10191` and `NPUH10197`) have the same game program, so they share one patch; `voice.pak` has only the lines of its disc, 21,019 and 17,864 of the 29,357.
+
+| FC | SC |
+| --- | --- |
+| `0x10EC7C` | `0x1644C4` |
+| `0x10ED84` | `0x1645D0` |
+| `0x10E6D8` | `0x163DF8` |
+| `0xB9E30` | `0xE1214` |
+| `0xBA164` | `0xE13B4` |
+| `0xBB410` | `0xE2DD8` |
+| `0xBB54C` | `0xE2F18` |
+
+- Files are in `data_sc`. Scripts exist only as `.bin` entries of the `data_sc/map4/*.mc1` packs, and the copies of the text tables are in `data_sc/start.dat` and `data_sc/map5/dt0001.dat`.
+- The battle voices come from `ED6_DT37`, and the VAG files inside the battle packs are compressed.
+- With the additional memory on, 33.6 MB were free in the opening, before the voice code took its 3.5 MB.

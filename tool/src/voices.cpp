@@ -37,7 +37,7 @@ private:
     fs::path folder_;
 };
 
-const char* const kDamaged = "The voice archive (fc.7z) is damaged or incomplete. Delete it and try again.";
+const char* const kDamaged = "The voice archive is damaged or incomplete. Delete it and try again.";
 
 class ArchiveSource : public VoiceSource {
 public:
@@ -155,6 +155,40 @@ private:
 };
 
 }  // namespace
+
+VoiceCache::VoiceCache(const fs::path& path) {
+    std::error_code ec;
+    if (!fs::exists(path, ec)) File(path, "wb").write(0, "TVC1", 4);
+    file_ = std::make_unique<File>(path, "r+b");
+    const uint64_t size = file_->size();
+    uint8_t h[16];
+    if (size >= 4) file_->read(0, h, 4);
+    if (size < 4 || memcmp(h, "TVC1", 4)) throw Error("This is not a voice cache: " + pathText(path));
+    while (end_ + 16 <= size) {   // an interrupted build leaves an incomplete last record, which is written over
+        file_->read(end_, h, 16);
+        const uint32_t n = rd32(h + 12);
+        if (!n || end_ + 16 + n > size) break;
+        places_[std::string(reinterpret_cast<char*>(h), 10)] = {end_ + 16, n};
+        end_ += 16 + uint64_t(n);
+    }
+}
+
+Bytes VoiceCache::read(const std::string& id) {
+    const auto& p = places_.at(id);
+    Bytes b(p.second);
+    file_->read(p.first, b.data(), b.size());
+    return b;
+}
+
+void VoiceCache::add(const std::string& id, const Bytes& data) {
+    uint8_t h[16] = {};
+    memcpy(h, id.data(), std::min<size_t>(id.size(), 10));
+    wr32(h + 12, uint32_t(data.size()));
+    file_->write(end_, h, 16);
+    file_->write(end_ + 16, data.data(), data.size());
+    places_[id] = {end_ + 16, uint32_t(data.size())};
+    end_ += 16 + data.size();
+}
 
 std::unique_ptr<VoiceSource> openVoices(const fs::path& path) {
     std::error_code ec;

@@ -32,15 +32,17 @@ The result is `TrailsVoice.exe`, with the window, and `trails-voice-cli`:
 trails-voice-cli build US.iso fc.7z "folder with ED6_DT1A" output.iso
 ```
 
-`fc.7z` and the two `ED6_DT1A` files are the voices of the PC mod; a PC game folder with the mod installed also works in place of `fc.7z`. The command line version does not download them. Add `--old-terms` at the end to keep the names of the PSP version. `trails-voice-cli update voiced.iso output.iso` changes the names in a finished image.
+`fc.7z` and the two `ED6_DT1A` files are the voices of the PC mod; a PC game folder with the mod installed also works in place of `fc.7z`. For SC, build each disc with `sc.7z` and the `ED6_DT37` files. The command line version does not download them. Add `--old-terms` at the end to keep the names of the PSP version. `trails-voice-cli update voiced.iso output.iso` changes the names in a finished image.
+
+Converting the voices takes most of the time. When testing, `--cache voices.bin` keeps them in a file for the next builds, and `trails-voice-cli folder <folder> <PC game folder or 7z> <work folder>` builds every original image of a folder that way.
 
 ## The PSP code
 
-Only needed after changing `games/fc/psp`. It needs Python 3 and [PSPDEV](https://github.com/pspdev/pspdev), with `PSPDEV` set or its tools in `PATH`.
+Both games share it. Only needed after changing `games/psp`. It needs Python 3 and [PSPDEV](https://github.com/pspdev/pspdev), with `PSPDEV` set or its tools in `PATH`.
 
 ```
 trails-voice-cli eboot US.iso EBOOT.elf
-python3 games/fc/psp/build_patch.py EBOOT.elf
+python3 games/psp/build_patch.py EBOOT.elf
 ```
 
-This writes `games/fc/eboot.patch`; build the program again to include it. With `--log`, the game writes what it plays to `ms0:/VOICE_LOG.TXT`. Do not commit a patch built that way.
+The script recognises the game and writes its `eboot.patch`; build the program again to include it. With `--log`, the game writes what it plays to `ms0:/VOICE_LOG.TXT`. Do not commit a patch built that way.

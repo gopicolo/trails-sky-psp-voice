@@ -3,7 +3,7 @@
 #include <windows.h>
 #include <fstream>
 
-fs::path findPcGame() {
+fs::path findPcGame(const Game& g) {
     wchar_t buffer[MAX_PATH]; DWORD size = sizeof buffer;
     if (RegGetValueW(HKEY_CURRENT_USER, L"Software\\Valve\\Steam", L"SteamPath", RRF_RT_REG_SZ, nullptr, buffer, &size)) return {};
     const fs::path steam = buffer; std::vector<fs::path> libraries{steam};
@@ -17,11 +17,11 @@ fs::path findPcGame() {
     }
     std::error_code ec;
     for (auto& l : libraries) {
-        const fs::path game = l / "steamapps" / "common" / "Trails in the Sky FC";
+        const fs::path game = l / "steamapps" / "common" / g.name;
         if (fs::exists(game / "voice" / "ogg", ec)) return game;
     }
     return {};
 }
 #else
-fs::path findPcGame() { return {}; }
+fs::path findPcGame(const Game&) { return {}; }
 #endif

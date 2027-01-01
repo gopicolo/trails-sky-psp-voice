@@ -8,7 +8,7 @@ endif()
 
 set(ROOT ${CMAKE_CURRENT_SOURCE_DIR}/..)
 set(ATRAC ${ROOT}/third_party/atracdenc/src)
-set(GAME ${ROOT}/games/fc)
+set(GAMES ${ROOT}/games)
 
 # Only the ATRAC3 encoder of atracdenc, without its file formats and command line.
 add_library(atrac STATIC
@@ -30,12 +30,16 @@ add_library(lzma STATIC ${LZMA}/7zAlloc.c ${LZMA}/7zArcIn.c ${LZMA}/7zBuf.c ${LZ
   ${LZMA}/7zStream.c ${LZMA}/Bcj2.c ${LZMA}/Bra.c ${LZMA}/Bra86.c ${LZMA}/CpuArch.c ${LZMA}/Delta.c ${LZMA}/Lzma2Dec.c ${LZMA}/LzmaDec.c)
 target_include_directories(lzma PUBLIC ${LZMA})
 
-add_library(core STATIC src/util.cpp src/iso.cpp src/falcom.cpp src/terms.cpp src/audio.cpp src/decrypt.cpp src/icon.cpp src/build.cpp src/steam.cpp src/voices.cpp src/download.cpp
+add_library(core STATIC src/util.cpp src/iso.cpp src/falcom.cpp src/terms.cpp src/audio.cpp src/decrypt.cpp src/icon.cpp src/build.cpp src/game.cpp src/steam.cpp src/voices.cpp src/download.cpp
   src/resources.S ${ROOT}/third_party/stb/stb_vorbis.c)
 target_include_directories(core PUBLIC src PRIVATE ${ROOT}/third_party/stb)
-set_source_files_properties(src/resources.S PROPERTIES
-  COMPILE_DEFINITIONS "FC_LINES=${GAME}/lines.tsv;FC_BATTLE=${GAME}/battle_voices.txt;FC_EBOOT=${GAME}/eboot.patch;FC_TERMS=${GAME}/terms.tsv"
-  OBJECT_DEPENDS "${GAME}/lines.tsv;${GAME}/battle_voices.txt;${GAME}/eboot.patch;${GAME}/terms.tsv")
+foreach(game fc sc)
+  string(TOUPPER ${game} name)
+  set(g ${GAMES}/${game})
+  list(APPEND DATA "${name}_LINES=${g}/lines.tsv" "${name}_BATTLE=${g}/battle_voices.txt" "${name}_EBOOT=${g}/eboot.patch" "${name}_TERMS=${g}/terms.tsv")
+  list(APPEND DATA_FILES ${g}/lines.tsv ${g}/battle_voices.txt ${g}/eboot.patch ${g}/terms.tsv)
+endforeach()
+set_source_files_properties(src/resources.S PROPERTIES COMPILE_DEFINITIONS "${DATA}" OBJECT_DEPENDS "${DATA_FILES}")
 target_compile_options(core PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall>)
 set_source_files_properties(src/icon.cpp PROPERTIES COMPILE_OPTIONS -Wno-unused-function)
 find_package(Threads REQUIRED)
@@ -51,9 +55,14 @@ if(WIN32)
   add_compile_definitions(UNICODE _UNICODE _WIN32_WINNT=0x0601)
   enable_language(RC)
   add_executable(TrailsVoice WIN32 src/gui.cpp src/cover.S src/app.rc)
-  if(EXISTS ${GAME}/cover.jpg)
-    set_source_files_properties(src/cover.S PROPERTIES COMPILE_OPTIONS "-DFC_COVER=\"${GAME}/cover.jpg\"" OBJECT_DEPENDS ${GAME}/cover.jpg)
-  endif()
+  foreach(game fc sc)
+    if(EXISTS ${GAMES}/${game}/cover.jpg)
+      string(TOUPPER ${game} name)
+      list(APPEND COVERS "-D${name}_COVER=\"${GAMES}/${game}/cover.jpg\"")
+      list(APPEND COVER_FILES ${GAMES}/${game}/cover.jpg)
+    endif()
+  endforeach()
+  set_source_files_properties(src/cover.S PROPERTIES COMPILE_OPTIONS "${COVERS}" OBJECT_DEPENDS "${COVER_FILES}")
   target_link_libraries(TrailsVoice core gdiplus shlwapi ole32 uuid gdi32 shell32 advapi32)
   target_link_options(TrailsVoice PRIVATE -municode -static -s)
   target_link_options(trails-voice-cli PRIVATE -static -s)

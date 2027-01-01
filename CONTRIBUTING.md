@@ -9,9 +9,9 @@ Use the issue forms. The most useful reports say where you were, who was speakin
 - Read [How it works](docs/how-it-works.md) first, then [Building from source](docs/building.md).
 - Write code, comments and documentation in English.
 - Never commit ISO files, game programs, audio, saves or extracted game data. `.gitignore` covers the usual names, but check `git status` before each commit.
-- After changing anything in `games/fc/psp`, run `build_patch.py` and commit the new `eboot.patch` with it.
+- After changing anything in `games/psp`, run `build_patch.py` for each game and commit the new `eboot.patch` files with it.
 - Test on PPSSPP at least: the opening conversation, a battle, and East Block in Grancel, which uses the most memory.
 
 ## Fixing a voice
 
-Voices are assigned in `games/fc/lines.tsv`: script, position, checksum and voice numbers. Commas separate voices played one after another, and `|` separates pages of the same window. Change only the last column, and say in the pull request where the line is.
+Voices are assigned in `games/fc/lines.tsv` and `games/sc/lines.tsv`: script, position, checksum and voice numbers, and in SC the discs that have the line. Commas separate voices played one after another, and `|` separates pages of the same window. Change only the voice numbers, and say in the pull request where the line is.

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Trails in the Sky SC, both discs: 29,357 story lines voiced, Japanese battle voices, and the names and terms of the PC release.
+
 ## 0.2.0 - 2026-12-30
 
 - Option to use the names and terms of the later PC release (Zin, Sept-Terrion, Mrs. Mao...) in dialogue, name plates, quests, items and shops. It is on by default.
