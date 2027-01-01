@@ -36,7 +36,7 @@ If the download is slow, get the files by hand: `fc.7z` or `sc.7z` from the Voic
 
 ## Compatibility
 
-**PPSSPP:** set *Settings > System > PSP model* to PSP-2000/3000. Tested on PPSSPP 2.0.1. If the game pauses for a moment when you advance the dialogue, your disk is slow to answer: close the game, turn on *Settings > System > Cache full ISO in RAM*, and open it again.
+**PPSSPP:** set *Settings > System > PSP model* to PSP-2000/3000. Trails in the Sky FC was played from start to finish on PPSSPP 2.0.1. If the game pauses for a moment when you advance the dialogue, your disk is slow to answer: close the game, turn on *Settings > System > Cache full ISO in RAM*, and open it again.
 
 **PSP-2000, PSP-3000 and PSP Go:** the voices use the additional memory of these models, and custom firmware only gives it to a game ISO when you turn it on:
 
