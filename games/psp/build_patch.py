@@ -3,7 +3,7 @@
 
 usage: build_patch.py EBOOT.elf [--log] [--elf OUT.elf]
 
-EBOOT.elf is the decrypted program of a US disc of any supported game (trails-voice-cli eboot US.iso EBOOT.elf).
+EBOOT.elf is the decrypted program of a supported disc (trails-voice-cli eboot game.iso EBOOT.elf).
 Needs psp-gcc and psp-nm from PSPDEV in PATH, or PSPDEV set.
 --log builds a program that writes ms0:/VOICE_LOG.TXT. --elf also saves the patched program.
 """
@@ -24,7 +24,7 @@ GAMES = {
                (0x10E6D8, 'game_open_narration', 'h_talk'), (0xB9E30, 'game_draw_text', 'h_draw'),
                (0xBA164, 'game_clear_text', 'h_clear'), (0xBB410, 'game_play_sound', 'h_advance'),
                (0xBB54C, 'game_play_sound', 'h_blip')],
-        registers=['-DCHRTALK_SCRIPT=$s0', '-DWINDOW=$s2']),
+        defines=['-DCHRTALK_SCRIPT=$s0', '-DWINDOW=$s2']),
     'sc': dict(
         md5='92f5e1d5a3c5b8d4640e4a7e12578ff1',
         seg1=0x266380, seg1_size=0x2F40,
@@ -37,7 +37,22 @@ GAMES = {
                (0x163DF8, 'game_open_narration', 'h_talk'), (0xE1214, 'game_draw_text', 'h_draw'),
                (0xE13B4, 'game_clear_text', 'h_clear'), (0xE2DD8, 'game_play_sound', 'h_advance'),
                (0xE2F18, 'game_play_sound', 'h_blip')],
-        registers=['-DCHRTALK_SCRIPT=$s2', '-DWINDOW=$s3']),
+        defines=['-DCHRTALK_SCRIPT=$s2', '-DWINDOW=$s3']),
+    # Japanese disc. The fan translations change the text in the program, so only the parts that matter are checked.
+    '3rd': dict(
+        md5='9e3f47e514a8e1d02b2200e0e4cf29ea',
+        seg1=0x273C00, seg1_size=0x2EA8,
+        base=0x29A7C0,
+        relocs=0x276B70, relocs_size=0xB01B0,
+        stubs=0x234FAC, stubs_end=0x235178,
+        calls=dict(game_open_window=0xE9464, game_open_narration=0xEF044, game_draw_text=0xE945C,
+                   game_clear_text=0xEBEF8, game_play_sound=0x2AB50),
+        hooks=[(0x17A190, 'game_open_window', 'h_chrtalk'), (0x17A29C, 'game_open_window', 'h_npctalk'),
+               (0x179ACC, 'game_open_narration', 'h_talk'), (0xEC2A4, 'game_draw_text', 'h_draw'),
+               (0xEC4E0, 'game_clear_text', 'h_clear'), (0xEDC74, 'game_play_sound', 'h_advance'),
+               (0xEDDB4, 'game_play_sound', 'h_blip')],
+        defines=['-DCHRTALK_SCRIPT=$s2', '-DWINDOW=$s2', '-DBUFSZ=(768*1024)'],   # a voice of 86 seconds
+        translated=True),
 }
 CODE = 0xC0            # file offset of address 0
 
@@ -66,7 +81,7 @@ def compile_voice(game, symbols, log):
         subprocess.run(
             [tool('psp-gcc'), '-O2', '-G0', '-ffreestanding', '-fno-builtin', '-nostdlib', '-nostartfiles', '-Wall',
              '-Wl,--emit-relocs', '-Wl,-T,' + script] + ['-Wl,--defsym=%s=0x%x' % x for x in symbols.items()]
-            + game['registers'] + (['-DLOG'] if log else []) + ['voice.c', 'hooks.S', '-o', out], check=True, cwd=HERE)
+            + game['defines'] + (['-DLOG'] if log else []) + ['voice.c', 'hooks.S', '-o', out], check=True, cwd=HERE)
         elf = open(out, 'rb').read()
         names = subprocess.run([tool('psp-nm'), out], check=True, capture_output=True, text=True).stdout
     addresses = {p[2]: int(p[0], 16) for p in map(str.split, names.splitlines()) if len(p) == 3}
@@ -134,11 +149,26 @@ def patch(game, src, log):
     return bytes(out)
 
 
-def make_delta(src, out):
+def checks(game, src):
+    """Parts of the program that must be the expected ones: [(start, end)]."""
+    if not game.get('translated'):
+        return [(0, len(src))]
+    around = [a for a, _, _ in game['hooks']] + list(game['calls'].values())
+    sections, = struct.unpack_from('<I', src, 32)
+    return [(0, CODE + 0x24), (CODE + game['stubs'], CODE + game['stubs_end'])] \
+        + [(CODE + a - 64, CODE + a + 64) for a in sorted(around)] + [(game['relocs'], len(src))]
+
+
+def make_delta(src, out, parts):
     """Describe `out` as copies from `src` plus new bytes, so that no game code goes into the patch file."""
+    # In a program that can have other text, a part can only be copied to its own place.
     index = {}
-    for o in range(0, len(src) - 15, 4):
-        index.setdefault(src[o:o + 16], o)
+    if parts == [(0, len(src))]:
+        for o in range(0, len(src) - 15, 4):
+            index.setdefault(src[o:o + 16], o)
+    else:
+        for o in range(parts[-1][0], len(src) - 15, 4):
+            index.setdefault(src[o:o + 16], o)
     ops, literal, i, guess = [], bytearray(), 0, 0
 
     def flush():
@@ -151,7 +181,7 @@ def make_delta(src, out):
         zeros = i
         while zeros < len(out) and out[zeros] == 0:
             zeros += 1
-        if zeros - i >= 64:
+        if zeros - i >= 64 and out[i:zeros] != src[i:zeros]:
             flush()
             ops.append(struct.pack('<BI', 3, zeros - i))
             i = zeros
@@ -170,7 +200,8 @@ def make_delta(src, out):
         guess = o - i
         i += n
     flush()
-    head = b'TSVP' + struct.pack('<II', len(src), len(out)) + hashlib.md5(src).hexdigest().encode()
+    head = b'TSVP' + struct.pack('<III', len(src), len(out), len(parts))
+    head += b''.join(struct.pack('<II', a, b) + hashlib.md5(src[a:b]).digest() for a, b in parts)
     return head + b''.join(ops) + b'\0', sum(len(o) - 5 for o in ops if o[0] == 2)
 
 
@@ -187,7 +218,7 @@ def main():
     out = patch(GAMES[name], src, a.log)
     if a.elf:
         open(a.elf, 'wb').write(out)
-    delta, new = make_delta(src, out)
+    delta, new = make_delta(src, out, checks(GAMES[name], src))
     target = os.path.join(HERE, '..', name, 'eboot.patch')
     open(target, 'wb').write(delta)
     print(name + '/eboot.patch: %d bytes, %d of them new code and data' % (len(delta), new))

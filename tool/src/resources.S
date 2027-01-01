@@ -21,6 +21,8 @@ embed sc_lines, SC_LINES
 embed sc_battle, SC_BATTLE
 embed sc_eboot, SC_EBOOT
 embed sc_terms, SC_TERMS
+embed third_lines, THIRD_LINES
+embed third_eboot, THIRD_EBOOT
 #if defined(__ELF__)
 .section .note.GNU-stack,"",%progbits
 #endif

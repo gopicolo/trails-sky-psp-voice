@@ -5,6 +5,7 @@
 #include "falcom.h"
 #include "iso.h"
 #include "icon.h"
+#include "lines.h"
 #include "terms.h"
 #include "voices.h"
 #include <algorithm>
@@ -25,32 +26,6 @@ static constexpr uint32_t kSector = Iso::kSector;
 
 // ---------------------------------------------------------------- embedded data
 
-struct Line { uint32_t key; std::vector<std::vector<std::string>> pages; };
-
-// The lines of one disc. Games with a single disc have no last column.
-static std::vector<Line> loadLines(const Game& game, size_t disc) {
-    std::istringstream in(game.lines.text());
-    std::vector<Line> out; std::set<uint32_t> seen; std::string row;
-    while (std::getline(in, row)) {
-        if (row.empty() || row[0] == '#') continue;
-        const size_t a = row.find('\t'), b = row.find('\t', a + 1), c = row.find('\t', b + 1), d = std::min(row.find('\t', c + 1), row.size());
-        if (d < row.size() && row.find(char('1' + disc), d) == std::string::npos) continue;
-        Line line{uint32_t(std::stoul(row.substr(b + 1, c - b - 1), nullptr, 16)), {{}}};
-        // A few scenes repeat the same text at the same place in two scripts; the first one wins.
-        if (!seen.insert(line.key).second) continue;
-        std::string id;
-        for (size_t i = c + 1; i <= d; i++) {
-            const char ch = i < d ? row[i] : '|';
-            if (ch != ',' && ch != '|') { id += ch; continue; }
-            if (!id.empty()) line.pages.back().push_back(id);
-            id.clear();
-            if (ch == '|' && i < d) line.pages.emplace_back();
-        }
-        out.push_back(std::move(line));
-    }
-    return out;
-}
-
 static std::set<std::string> loadBattleNames(const Game& game) {
     std::istringstream in(game.battleVoices.text());
     std::set<std::string> out; std::string row;
@@ -58,16 +33,35 @@ static std::set<std::string> loadBattleNames(const Game& game) {
     return out;
 }
 
-// eboot.patch: "TSVP", u32 source size, u32 result size, source MD5 (32 chars), then operations:
-// 0 end, 1 copy (u32 offset, u32 size) from the source, 2 literal (u32 size, bytes), 3 zeros (u32 size).
-static Bytes patchEboot(const Game& game, const Bytes& src) {
+// The game program of the disc as an ELF. The Japanese disc of the 3rd has it encrypted in another way, but also has
+// a plain copy; the translations replace the encrypted one with a plain one.
+static Bytes readProgram(Iso& iso, const Game& game) {
+    Bytes eboot = iso.read("PSP_GAME/SYSDIR/EBOOT.BIN");
+    if (game.translated && eboot.size() > 4 && !memcmp(eboot.data(), "~PSP", 4)) eboot = iso.read("PSP_GAME/SYSDIR/BOOT.BIN");
+    return decryptEboot(eboot);
+}
+
+// eboot.patch: "TSVP", u32 source size, u32 result size, u32 count, count x {u32 start, u32 end, MD5} with the parts of
+// the source that are checked, then operations: 0 end, 1 copy (u32 offset, u32 size) from the source, 2 literal (u32
+// size, bytes), 3 zeros (u32 size).
+static Bytes patchEboot(const Game& game, Bytes src) {
     const uint8_t *p = game.eboot.begin, *end = game.eboot.end;
-    if (end - p < 44 || memcmp(p, "TSVP", 4)) throw Error("Internal error: bad program patch.");
-    if (src.size() != rd32(p + 4) || md5(src) != std::string(reinterpret_cast<const char*>(p + 12), 32))
-        throw Error("This disc image has a modified game program. Use an original, unpatched US image.");
-    const uint32_t size = rd32(p + 8);
+    if (end - p < 16 || memcmp(p, "TSVP", 4) || end - p < 16 + 24 * int64_t(rd32(p + 12))) throw Error("Internal error: bad program patch.");
+    const uint32_t size = rd32(p + 8), checks = rd32(p + 12);
+    if (game.translated && src.size() > rd32(p + 4)) src.resize(rd32(p + 4));   // a decrypted program can have bytes left at the end
+    bool good = src.size() == rd32(p + 4);
+    p += 16;
+    for (uint32_t i = 0; i < checks && good; i++) {
+        const uint32_t from = rd32(p + 24 * i), to = rd32(p + 24 * i + 4);
+        std::string sum; char hex[3];
+        for (int k = 0; k < 16; k++) { snprintf(hex, sizeof hex, "%02x", p[24 * i + 8 + uint32_t(k)]); sum += hex; }
+        good = from <= to && to <= src.size() && md5(Bytes(src.begin() + from, src.begin() + to)) == sum;
+    }
+    if (!good) throw Error(game.translated ? "The game program of this disc image was changed in a way that this version does not support.\n\nLook for a newer version of Trails Voice."
+                                           : "This disc image has a modified game program. Use an original, unpatched US image.");
+    p += 24 * checks;
     Bytes out; out.reserve(size);
-    for (p += 44; p < end;) {
+    while (p < end) {
         const uint8_t op = *p++;
         if (op == 0) break;
         if (op == 1) { const uint32_t o = rd32(p), n = rd32(p + 4); p += 8; if (uint64_t(o) + n > src.size()) break; out.insert(out.end(), src.begin() + o, src.begin() + o + n); }
@@ -126,7 +120,7 @@ static Disc identify(Iso& iso) {
         if (text.find(g.discs[i]) != std::string::npos) return {&g, i, hasVoices(iso)};
         known += std::string("\n") + g.name + " (" + g.discs[i] + ")";
     }
-    throw Error("This is not a supported disc image. Supported US versions:" + known);
+    throw Error("This is not a supported disc image. Supported versions:" + known);
 }
 
 Disc identify(const fs::path& path) { Iso iso(path, false); return identify(iso); }
@@ -243,7 +237,7 @@ static bool hasJapaneseBattleVoices(const Game& game, const fs::path& folder) {
 // version, 0, 0. Index at sector 1: lines x {key, first item} sorted by key; (voices + 1) x {sector, size},
 // entry 0 unused; items as u16 (voice numbers, 0xFFFF end of page, 0 end of line). Voices follow, one per
 // group of sectors.
-static uint64_t writePak(File& f, uint64_t base, const std::vector<Line>& lines, VoiceSource& source, VoiceCache* cache, int threads, Report& report, const Progress& progress) {
+static uint64_t writePak(File& f, uint64_t base, const std::vector<Line>& lines, VoiceSource& source, VoiceCache* cache, size_t maxVoice, int threads, Report& report, const Progress& progress) {
     std::vector<std::string> ids; std::unordered_map<std::string, uint16_t> number;
     std::set<std::string> missing;
     std::map<uint32_t, uint32_t> table; std::vector<uint16_t> items;
@@ -276,7 +270,7 @@ static uint64_t writePak(File& f, uint64_t base, const std::vector<Line>& lines,
 
     size_t done = 0;
     auto store = [&](const std::string& id, Bytes b) {
-        if (b.size() > 512 * 1024) throw Error("A voice file is too long: ch" + id + ".ogg");
+        if (b.size() > maxVoice) throw Error("A voice file is too long: ch" + id + ".ogg");
         places[number.at(id)] = {sector, uint32_t(b.size())};
         b.resize((b.size() + kSector - 1) / kSector * kSector);
         f.write(base + uint64_t(sector) * kSector, b.data(), b.size());
@@ -324,7 +318,12 @@ static uint64_t writePak(File& f, uint64_t base, const std::vector<Line>& lines,
                 job = pending.front(); pending.pop_front();
             }
             Bytes out;
-            try { out = encodeAtrac3(decodeOgg(job->data)); }
+            try {
+                // The libraries fill their tables when they are first used, so the first conversion runs alone.
+                static std::once_flag first;
+                std::call_once(first, [&] { out = encodeAtrac3(decodeOgg(job->data)); });
+                if (out.empty()) out = encodeAtrac3(decodeOgg(job->data));
+            }
             catch (const std::exception& e) { fail(std::string(e.what()) + "\nch" + job->id + ".ogg"); return; }
             { std::lock_guard<std::mutex> l(m); job->data = std::move(out); job->ready = true; }
             cv.notify_all();
@@ -415,6 +414,7 @@ static uint64_t extendPak(File& out, uint64_t outBase, File& in, uint64_t inBase
 static Report update(const Game& game, const Options& opt, const Progress& progress) {
     Report report;
     const std::string pak = std::string("PSP_GAME/USRDIR/") + kPak, program = "PSP_GAME/SYSDIR/EBOOT.BIN", icon = "PSP_GAME/ICON0.PNG";
+    if (game.translated) throw Error("This disc image already has the voices. To use another version of the translation, apply it to the Japanese image and choose the result.");
     const Terms terms = loadTerms(game);
     std::error_code ec;
     Iso source(opt.iso, false);
@@ -462,15 +462,15 @@ Report build(const Options& opt, const Progress& progress) {
     const Disc disc = identify(original);
     const Game& game = *disc.game;
     if (disc.voiced) return update(game, opt, progress);
-    auto lines = loadLines(game, disc.index);
+    auto lines = loadLines(game, disc.index, original);
     const size_t originalLines = lines.size();
-    const Terms terms = opt.newTerms ? loadTerms(game) : Terms();
+    const Terms terms = opt.newTerms && !game.translated ? loadTerms(game) : Terms();
     // A line with new words has a new key. The old one stays, as another script may have the same text.
     for (size_t i = 0; i < originalLines; i++) {
         const auto t = terms.keys.equal_range(lines[i].key);
         for (auto k = t.first; k != t.second; ++k) { Line copy = lines[i]; copy.key = k->second; lines.push_back(std::move(copy)); }
     }
-    Bytes eboot = patchEboot(game, decryptEboot(original.read("PSP_GAME/SYSDIR/EBOOT.BIN")));
+    Bytes eboot = patchEboot(game, readProgram(original, game));
     if (!terms.files.empty()) applyTermsToProgram(eboot);
     const auto space = fs::space(fs::absolute(opt.output).parent_path(), ec);
     if (!ec && space.available < fs::file_size(opt.iso) + (uint64_t(game.voiceMegabytes) << 20)) throw Error("There is not enough free disk space. The new image needs about 2.4 GB.");
@@ -479,11 +479,12 @@ Report build(const Options& opt, const Progress& progress) {
     const bool own = opt.voices.empty();
     const fs::path archive = own ? opt.downloads / (std::string("voices-") + game.code + ".7z") : opt.voices;
     // Battle voices: from the PC folder, from files placed next to the program, or downloaded.
-    const bool pcBattle = !own && hasJapaneseBattleVoices(game, opt.voices), ownBattle = !pcBattle && !hasJapaneseBattleVoices(game, opt.downloads);
+    const bool swap = game.battleFile, pcBattle = swap && !own && hasJapaneseBattleVoices(game, opt.voices), ownBattle = swap && !pcBattle && !hasJapaneseBattleVoices(game, opt.downloads);
     const fs::path battle = pcBattle ? opt.voices : opt.downloads;
-    const std::string battleFiles[] = {std::string(game.battleFile) + ".dir", std::string(game.battleFile) + ".dat"};
+    std::vector<std::string> battleFiles;
+    if (swap) battleFiles = {std::string(game.battleFile) + ".dir", std::string(game.battleFile) + ".dat"};
     if (ownBattle) for (const auto& file : battleFiles) download(battleUrl(game) + file, battle / file, progress);
-    VagMap vags = loadBattleVoices(game, battle);
+    VagMap vags = swap ? loadBattleVoices(game, battle) : VagMap();
     if (own) download(voicesUrl(game), archive, progress);
     auto source = openVoices(archive);
 
@@ -492,7 +493,7 @@ Report build(const Options& opt, const Progress& progress) {
         copyFile(opt.iso, temp, progress);
         Iso iso(temp, true);
         std::vector<std::string> targets;
-        for (auto& [name, l] : iso.listed())
+        if (swap) for (auto& [name, l] : iso.listed())
             if (name.rfind(game.data + std::string("se/ed6t"), 0) == 0 || std::count(game.battlePacks.begin(), game.battlePacks.end(), name) || endsWith(name, ".bcc") || endsWith(name, ".bcm")) targets.push_back(name);
         for (size_t i = 0; i < targets.size(); i++) {
             const std::string& name = targets[i];
@@ -510,7 +511,7 @@ Report build(const Options& opt, const Progress& progress) {
         if (!terms.files.empty()) applyTerms(iso, game, terms, progress);
         const int threads = opt.threads > 0 ? opt.threads : std::max(1u, std::thread::hardware_concurrency());
         const auto cache = opt.cache.empty() ? nullptr : std::make_unique<VoiceCache>(opt.cache);
-        iso.append("PSP_GAME/USRDIR", kPak, [&](File& f, uint64_t base) { return writePak(f, base, lines, *source, cache.get(), threads, report, progress); });
+        iso.append("PSP_GAME/USRDIR", kPak, [&](File& f, uint64_t base) { return writePak(f, base, lines, *source, cache.get(), game.maxVoice, threads, report, progress); });
         iso.replace("PSP_GAME/SYSDIR/EBOOT.BIN", eboot);
         iso.replace("PSP_GAME/PARAM.SFO", addMemsize(iso.read("PSP_GAME/PARAM.SFO")));
         iso.replace("PSP_GAME/ICON0.PNG", labelIcon(iso.read("PSP_GAME/ICON0.PNG")));

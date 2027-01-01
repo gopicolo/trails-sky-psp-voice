@@ -14,4 +14,4 @@ Use the issue forms. The most useful reports say where you were, who was speakin
 
 ## Fixing a voice
 
-Voices are assigned in `games/fc/lines.tsv` and `games/sc/lines.tsv`: script, position, checksum and voice numbers, and in SC the discs that have the line. Commas separate voices played one after another, and `|` separates pages of the same window. Change only the voice numbers, and say in the pull request where the line is.
+Voices are assigned in `games/fc/lines.tsv`, `games/sc/lines.tsv` and `games/3rd/lines.tsv`: script, position, checksum and voice numbers, and in SC the discs that have the line. Commas separate voices played one after another, and `|` separates pages of the same window. Change only the voice numbers, and say in the pull request where the line is.

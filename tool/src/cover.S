@@ -16,4 +16,12 @@ sc_cover_begin:
 .incbin SC_COVER
 #endif
 sc_cover_end:
+.globl third_cover_begin
+.globl third_cover_end
+.balign 16
+third_cover_begin:
+#ifdef THIRD_COVER
+.incbin THIRD_COVER
+#endif
+third_cover_end:
 .byte 0

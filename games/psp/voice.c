@@ -24,7 +24,9 @@ extern int k_AtRel(int id);
 extern int k_ChReserve(int ch, int n, int fmt);
 extern int k_Out(int ch, int l, int r, void* b);
 #define FRAME 1024
-#define BUFSZ (512 * 1024)
+#ifndef BUFSZ
+#define BUFSZ (512 * 1024) /* the longest voice; the tool has the same limit */
+#endif
 #define SPARE (2 * 1024 * 1024)
 #define END_PAGE 0xFFFF
 #define CONTINUED 0xFFFE

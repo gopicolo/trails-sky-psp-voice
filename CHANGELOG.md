@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 - 2027-01-01
+
+- Trails in the Sky the 3rd: 15,624 story lines voiced. It uses the Japanese disc, with or without the English fan translation. This is a beta: the opening was checked line by line, the rest of the story was not.
+- If the program ever closes by itself, it leaves a report (`TrailsVoice.exe.crash.txt`) next to it. Please attach it to the issue.
+
 ## 0.3.0 - 2027-01-01
 
 - Trails in the Sky SC, both discs: 29,357 story lines voiced, Japanese battle voices, and the names and terms of the PC release. This is a beta: the opening was checked line by line, the rest of the story was not.

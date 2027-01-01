@@ -1,6 +1,6 @@
 # How it works
 
-This describes Trails in the Sky FC, `ULUS10540`; [the last section](#trails-in-the-sky-sc) has the differences in SC. Addresses are relative to the start of the game program.
+This describes Trails in the Sky FC, `ULUS10540`; the last sections have the differences in [SC](#trails-in-the-sky-sc) and in [the 3rd](#trails-in-the-sky-the-3rd). Addresses are relative to the start of the game program.
 
 ## Recognising a line
 
@@ -82,3 +82,33 @@ SC uses the same engine and the same method. Both discs (`NPUH10191` and `NPUH10
 - Files are in `data_sc`. Scripts exist only as `.bin` entries of the `data_sc/map4/*.mc1` packs, and the copies of the text tables are in `data_sc/start.dat` and `data_sc/map5/dt0001.dat`.
 - The battle voices come from `ED6_DT37`, and the VAG files inside the battle packs are compressed.
 - With the additional memory on, 33.6 MB were free in the opening, before the voice code took its 3.5 MB.
+
+## Trails in the Sky the 3rd
+
+The base is the Japanese disc, `ULJM05353`, which a fan translation can have changed. The program does not have the checksums of its lines: it reads the scripts of the chosen image and computes them.
+
+[`games/3rd/lines.tsv`](../games/3rd/lines.tsv) has the position of each voiced command in the **Japanese** script. The English patch keeps every command in its place, as saves store script positions, and text that does not fit is moved. So at a known position there is one of these:
+
+- the text command (`0x54`, `0x5B` or `0x5C`);
+- a jump (`0x03`) to the text, later in the same script;
+- a call (`0x05`, slot 6) to a function of `sub000.bin`, the shared script of the scene, in the scenes that reach 64 KB.
+
+Then the text on the screen decides. The table also has a checksum of the letters of each line of the PC release. When the text found is another voiced line of that scene, its voice is used, because a few lines of the patch have the text of their neighbour; otherwise the position gives the voice, which works with any wording and with the Japanese text. Line breaks, punctuation and face codes are ignored.
+
+A translation that moves the commands would need new positions; the program stops with a message when it finds less than 90% of the lines.
+
+The table was made by aligning the PC scripts of the voice mod with the Japanese ones by their commands, text and face codes. The face codes of both versions are the same in 14,453 of the 14,456 lines where commands and text agree.
+
+| FC | 3rd |
+| --- | --- |
+| `0x10EC7C` | `0x17A190` |
+| `0x10ED84` | `0x17A29C` |
+| `0x10E6D8` | `0x179ACC` |
+| `0xB9E30` | `0xEC2A4` |
+| `0xBA164` | `0xEC4E0` |
+| `0xBB410` | `0xEDC74` |
+| `0xBB54C` | `0xEDDB4` |
+
+- The translation changes text inside the game program. `eboot.patch` copies every byte of the program except the hooks from the chosen image, and checks only the parts that it depends on.
+- `EBOOT.BIN` is encrypted in the Japanese disc, and the program uses the plain copy in `BOOT.BIN`. The patch replaces `EBOOT.BIN` with a plain one.
+- The read buffer has 768 KB, as one voice lasts 86 seconds. 33.6 MB were free in the opening, before the voice code took its memory.

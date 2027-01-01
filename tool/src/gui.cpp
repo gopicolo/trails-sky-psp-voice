@@ -1,5 +1,6 @@
 // Windows front end: one window with the cover of the chosen game, two files to choose and one button.
 #include "build.h"
+#include "crash.h"
 #include "iso.h"
 #include <windows.h>
 #include <windowsx.h>
@@ -17,23 +18,27 @@ using std::min;
 #include <thread>
 
 namespace gp = Gdiplus;
-extern "C" const uint8_t fc_cover_begin[], fc_cover_end[], sc_cover_begin[], sc_cover_end[];
+extern "C" const uint8_t fc_cover_begin[], fc_cover_end[], sc_cover_begin[], sc_cover_end[], third_cover_begin[], third_cover_end[];
 
 // The two fields are the original and the new ISO, or the two original discs. In the second case the new ISOs go to
 // the folder of the originals.
 struct View {
     const char* code; const wchar_t *tab, *title, *disc, *download; const uint8_t *cover, *coverEnd; const wchar_t *labels[2], *note;
     const wchar_t* outputs[2];
+    bool terms;   // has the option of the names
     bool twoDiscs() const { return outputs[1]; }
 };
 static const View views[] = {
     {"fc", L"FC", L"Trails in the Sky FC", L"PSP \u00B7 US version \u00B7 ULUS10540", L"1.8 GB", fc_cover_begin, fc_cover_end,
-     {L"Original ISO (it is never changed)", L"New ISO with voices (about 2.4 GB)"}, nullptr, {L"Trails in the Sky FC (Voice).iso", nullptr}},
+     {L"Original ISO (it is never changed)", L"New ISO with voices (about 2.4 GB)"}, nullptr, {L"Trails in the Sky FC (Voice).iso", nullptr}, true},
     {"sc", L"SC", L"Trails in the Sky SC", L"PSP \u00B7 US version \u00B7 NPUH10191, NPUH10197", L"2.6 GB", sc_cover_begin, sc_cover_end,
      {L"Original ISO of disc 1 (it is never changed)", L"Original ISO of disc 2 (it is never changed)"}, L"The new ISOs go to the same folder (about 2.4 GB each).",
-     {L"Trails in the Sky SC - Disc 1 (Voice).iso", L"Trails in the Sky SC - Disc 2 (Voice).iso"}},
+     {L"Trails in the Sky SC - Disc 1 (Voice).iso", L"Trails in the Sky SC - Disc 2 (Voice).iso"}, true},
+    {"3rd", L"3rd", L"Trails in the Sky the 3rd", L"PSP \u00B7 Japanese version \u00B7 ULJM05353", L"1.5 GB", third_cover_begin, third_cover_end,
+     {L"ISO with the English patch already applied (it is never changed)", L"New ISO with voices (about 2.4 GB)"}, L"The patch is not included. The Japanese ISO works too.",
+     {L"Trails in the Sky the 3rd (Voice).iso", nullptr}, false},
 };
-static constexpr int kViews = 2;
+static constexpr int kViews = 3;
 static int current;
 static const View& view() { return views[current]; }
 
@@ -306,8 +311,9 @@ static void show(int index) {
     for (int i = 0; i < 2; i++) SetWindowTextW(edits[i], fields[current][i].c_str());
     SetWindowPos(buttons[2], nullptr, px(kLeft), px(262 + shift()), 0, 0, SWP_NOSIZE | SWP_NOZORDER);
     SetWindowPos(buttons[3], nullptr, px(kLeft), px(288 + shift()), 0, 0, SWP_NOSIZE | SWP_NOZORDER);
-    SetWindowPos(buttons[4], nullptr, px(kLeft), px(318 + shift()), 0, 0, SWP_NOSIZE | SWP_NOZORDER);
+    SetWindowPos(buttons[4], nullptr, px(kLeft), px(318 + shift() - (view().terms ? 0 : 20)), 0, 0, SWP_NOSIZE | SWP_NOZORDER);
     ShowWindow(buttons[2], pcGame().empty() ? SW_HIDE : SW_SHOW);
+    ShowWindow(buttons[3], view().terms ? SW_SHOW : SW_HIDE);
     SetWindowTextW(buttons[4], startLabel());
     { std::lock_guard<std::mutex> l(lock); stageText.clear(); fraction = 0; }
     RedrawWindow(window, nullptr, nullptr, RDW_INVALIDATE | RDW_ALLCHILDREN);
@@ -449,6 +455,7 @@ static HWND make(const wchar_t* type, const wchar_t* label, DWORD style, int x, 
 }
 
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int showCommand) {
+    reportCrashes();
     SetProcessDPIAware();
     if (FAILED(CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED))) return 1;
     gp::GdiplusStartupInput input; ULONG_PTR token;
@@ -476,7 +483,7 @@ int WINAPI wWinMain(HINSTANCE instance, HINSTANCE, PWSTR, int showCommand) {
     buttons[3] = make(L"BUTTON", L"Use the names of the PC version (Zin, Sept-Terrion...)", BS_OWNERDRAW, kLeft, 288, kInner, 22, kNewTerms);
     buttons[4] = make(L"BUTTON", L"Create the voiced ISO", BS_OWNERDRAW, kLeft, 318, kInner, 42, kStart);
 
-    for (int i = 0; i < kViews; i++) tabs[i] = make(L"BUTTON", views[i].tab, BS_OWNERDRAW, kLeft + kInner - 52 * (kViews - i) + 6, 24, 46, 26, kTab + i);
+    for (int i = 0; i < kViews; i++) tabs[i] = make(L"BUTTON", views[i].tab, BS_OWNERDRAW, kLeft + kInner - 52 * (kViews - i) + 6, 18, 46, 26, kTab + i);
     if (pcGame().empty()) ShowWindow(buttons[2], SW_HIDE);
 
     ShowWindow(window, showCommand);

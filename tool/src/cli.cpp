@@ -1,5 +1,6 @@
 // Command line front end, for Linux and for automated checks.
 #include "build.h"
+#include "crash.h"
 #include "audio.h"
 #include "decrypt.h"
 #include "iso.h"
@@ -20,6 +21,7 @@ static void run(const Options& o) {
 }
 
 int main(int argc, char** argv) {
+    reportCrashes();
     std::cerr.rdbuf(nullptr);   // the encoder reports every clipped sample
     try {
         const std::string mode = argc > 1 ? argv[1] : "";
@@ -39,13 +41,19 @@ int main(int argc, char** argv) {
             std::map<std::string, fs::path> found;   // new name -> original
             for (const auto& e : fs::directory_iterator(folder)) {
                 if (lower(pathText(e.path().extension())) != ".iso") continue;
-                try { const Disc d = identify(e.path()); if (!d.voiced) found[d.game->outputs[d.index]] = e.path(); } catch (const std::exception&) {}
+                try {
+                    const Disc d = identify(e.path());
+                    if (d.voiced) continue;
+                    // The Japanese and the translated image of a game can be together: the newest one is used.
+                    fs::path& iso = found[d.game->outputs[d.index]];
+                    if (iso.empty() || fs::last_write_time(iso) < fs::last_write_time(e.path())) iso = e.path();
+                } catch (const std::exception&) {}
             }
             if (found.empty()) throw Error("There are no supported original disc images in this folder.");
             for (const auto& [name, iso] : found) {
                 Options o; o.iso = iso; o.output = folder / name; o.voices = argv[3]; o.downloads = work;
                 o.cache = work / (std::string("voices-") + identify(iso).game->code + ".cache");
-                printf("%s\n", name.c_str());
+                printf("%s\n  from %s\n", name.c_str(), pathText(iso.filename()).c_str());
                 run(o);
             }
             return 0;
