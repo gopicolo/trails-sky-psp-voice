@@ -43,7 +43,14 @@ If the download is slow, get the files by hand: `fc.7z` or `sc.7z` from the Voic
 - **ARK-4:** set *Use Extra Memory* to *Forced* in the custom firmware settings, or add the line `ULUS10540, highmem, on` to its `SETTINGS.TXT` to turn it on for one game only (the IDs are in the table above).
 - **PRO:** turn on *Force High Memory Layout* in the recovery menu.
 
-Without it the game runs with no story voices. This has **not been tested on real hardware yet**; reports are welcome.
+Without it the game runs with no story voices.
+
+**PS Vita, with Adrenaline:** it also runs PSP games without the additional memory unless you turn it on. Restart the game after changing it:
+
+- **Adrenaline 8:** set *High memory layout* to *Force Stable* in the custom firmware settings or in the recovery menu. If the voices do not play, try *Force Max*.
+- **Older versions:** turn on the option to force the high memory layout.
+
+None of this has been **tested on real hardware yet**; reports are welcome.
 
 **PSP-1000:** not supported, because it does not have the additional memory.
 
