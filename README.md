@@ -7,12 +7,12 @@ Story dialogue plays the voices of the *Sora no Kiseki Evolution* games (PS Vita
 | Game | Disc | Status |
 | --- | --- | --- |
 | Trails in the Sky FC | `ULUS10540` | Working |
-| Trails in the Sky SC | `NPUH10191`, `NPUH10197` | In testing |
+| Trails in the Sky SC | `NPUH10191`, `NPUH10197` | Beta |
 | Trails in the Sky the 3rd | | Planned |
 
 This repository has no audio and no game files, only the few lines of text that it corrects. The program builds the voiced ISO on your computer from your own copy of the game.
 
-![The program window](docs/images/window.png)
+<img src="docs/images/window-fc.png" width="49%" alt="The program window with FC selected"> <img src="docs/images/window-sc.png" width="49%" alt="The program window with SC selected">
 
 ## What you need
 

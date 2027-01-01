@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 - 2027-01-01
 
-- Trails in the Sky SC, both discs: 29,357 story lines voiced, Japanese battle voices, and the names and terms of the PC release.
+- Trails in the Sky SC, both discs: 29,357 story lines voiced, Japanese battle voices, and the names and terms of the PC release. This is a beta: the opening was checked line by line, the rest of the story was not.
+- The program window has a tab for each game.
 
 ## 0.2.0 - 2026-12-30
 
