@@ -73,12 +73,9 @@ The battle voices of this disc are already Japanese. Please report translation m
 
 Without it the game runs with no story voices.
 
-**PS Vita, with Adrenaline:** it also runs PSP games without the additional memory unless you turn it on. Restart the game after changing it:
+This has **not been tested on a real PSP yet**; reports are welcome.
 
-- **Adrenaline 8:** set *High memory layout* to *Force Stable* in the custom firmware settings or in the recovery menu. If the voices do not play, try *Force Max*.
-- **Older versions:** turn on the option to force the high memory layout.
-
-None of this has been **tested on real hardware yet**; reports are welcome.
+**PS Vita, with Adrenaline:** not supported for now. In the first report (Adrenaline 6.7, high memory enabled) the game froze when the first voice started, and Adrenaline did not open again until the console was restarted. If that happens to you, restart the console and set the high memory option back to its default.
 
 **PSP-1000:** not supported, because it does not have the additional memory.
 
