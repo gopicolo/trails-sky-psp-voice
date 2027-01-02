@@ -12,7 +12,11 @@ Story dialogue plays the voices of the *Sora no Kiseki Evolution* games (PS Vita
 
 This repository has no audio and no game files, only the few lines of text that it corrects. The program builds the voiced ISO on your computer from your own copy of the game.
 
-<img src="docs/images/window-fc.png" width="32%" alt="The program window with FC selected"> <img src="docs/images/window-sc.png" width="32%" alt="The program window with SC selected"> <img src="docs/images/window-3rd.png" width="32%" alt="The program window with the 3rd selected">
+![The program window with FC selected](docs/images/window-fc.png)
+
+![The program window with SC selected](docs/images/window-sc.png)
+
+![The program window with the 3rd selected](docs/images/window-3rd.png)
 
 ## What you need
 
